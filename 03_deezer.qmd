@@ -1,0 +1,118 @@
+---
+title: "03 - Popularidad, fecha, explícito y BPM (Deezer)"
+format: html
+execute:
+  warning: false
+  message: false
+---
+
+## Paquetes
+
+```{r}
+library(dplyr)
+library(purrr)
+library(readr)
+library(stringr)
+library(tibble)
+source("R/utilidades.R")
+```
+
+## Canciones a consultar
+
+```{r}
+canciones <- read_csv(file.path(dir_proc, "canciones.csv"), col_types = cols(.default = "c"))
+audio <- read_csv(file.path(dir_proc, "audio_reccobeats.csv"), col_types = cols(.default = "c"))
+
+consulta <- canciones |>
+  mutate(id_consulta = coalesce(spotify_id, isrc_busqueda),
+         artista_principal = str_trim(str_split_i(artista, ",", 1))) |>
+  filter(!is.na(id_consulta)) |>
+  distinct(id_consulta, .keep_all = TRUE) |>
+  left_join(audio |> select(id_consulta, isrc), by = "id_consulta") |>
+  mutate(isrc = coalesce(isrc, isrc_busqueda)) |>
+  select(id_consulta, isrc, titulo, artista_principal)
+nrow(consulta)
+```
+
+## Consulta por canción
+
+```{r}
+leer_deezer <- function(id_consulta, isrc, titulo, artista_principal) {
+  clave <- nombre_archivo(id_consulta)
+  j <- NULL
+  metodo <- NA_character_
+  if (!is.na(isrc)) {
+    j <- obtener_json(paste0("https://api.deezer.com/track/isrc:", isrc),
+                      file.path(dir_raw, "deezer", paste0(clave, "_isrc.json")), pausa = 0.15)
+    if (!is.null(j) && is.null(j$error)) metodo <- "isrc" else j <- NULL
+  }
+  if (is.null(j)) {
+    q <- paste0('artist:"', artista_principal, '" track:"', titulo, '"')
+    b <- obtener_json(paste0("https://api.deezer.com/search?limit=1&q=", URLencode(q, reserved = TRUE)),
+                      file.path(dir_raw, "deezer", paste0(clave, "_busqueda.json")), pausa = 0.15)
+    id_dz <- campo(b, "data", 1, "id")
+    if (!is.na(id_dz)) {
+      j <- obtener_json(paste0("https://api.deezer.com/track/", id_dz),
+                        file.path(dir_raw, "deezer", paste0(clave, "_track.json")), pausa = 0.15)
+      metodo <- "busqueda"
+    }
+  }
+  if (is.null(j) || !is.null(j$error)) return(tibble(id_consulta))
+  album_id <- campo(j, "album", "id")
+  al <- if (is.na(album_id)) NULL else
+    obtener_json(paste0("https://api.deezer.com/album/", album_id),
+                 file.path(dir_raw, "deezer_album", paste0(album_id, ".json")), pausa = 0.15)
+  generos_album <- if (is.null(al) || is.null(al$genres$data)) NA_character_ else
+    paste(map_chr(al$genres$data, "name"), collapse = ";")
+  tibble(
+    id_consulta,
+    deezer_id = campo(j, "id"),
+    deezer_metodo = metodo,
+    popularidad_deezer = as.numeric(campo(j, "rank")),
+    explicito_deezer = as.logical(campo(j, "explicit_lyrics")),
+    fecha_lanzamiento = campo(j, "release_date"),
+    fecha_album = campo(j, "album", "release_date"),
+    bpm_deezer = as.numeric(campo(j, "bpm")),
+    duracion_s = as.numeric(campo(j, "duration")),
+    isrc_deezer = campo(j, "isrc"),
+    generos_deezer = generos_album
+  )
+}
+
+deezer <- consulta |> pmap(leer_deezer, .progress = TRUE) |> list_rbind()
+write_csv(deezer, file.path(dir_proc, "deezer.csv"))
+```
+
+## Completitud
+
+```{r}
+mean(!is.na(deezer$popularidad_deezer))
+count(deezer, deezer_metodo)
+```
+
+## Segunda consulta a ReccoBeats con el ISRC de Deezer
+
+```{r}
+rasgos <- c("acousticness", "danceability", "energy", "instrumentalness", "liveness",
+            "loudness", "speechiness", "tempo", "valence", "key", "mode")
+
+sin_rasgos <- audio |>
+  filter(is.na(energy)) |>
+  select(id_consulta) |>
+  inner_join(deezer |> filter(!is.na(isrc_deezer)) |> select(id_consulta, isrc_deezer), by = "id_consulta")
+nrow(sin_rasgos)
+
+leer_reccobeats_isrc <- function(id_consulta, isrc_deezer) {
+  j <- obtener_json(
+    paste0("https://api.reccobeats.com/v1/audio-features?ids=", isrc_deezer),
+    file.path(dir_raw, "reccobeats_isrc", paste0(isrc_deezer, ".json")), pausa = 0.35
+  )
+  x <- campo(j, "content", 1)
+  if (identical(x, NA)) return(tibble(id_consulta))
+  as_tibble(c(list(id_consulta = id_consulta, reccobeats_id = x$id, isrc = campo(x, "isrc")), x[rasgos]))
+}
+
+audio_isrc <- sin_rasgos |> pmap(leer_reccobeats_isrc, .progress = TRUE) |> list_rbind()
+write_csv(audio_isrc, file.path(dir_proc, "audio_reccobeats_isrc.csv"))
+mean(!is.na(audio_isrc$energy))
+```

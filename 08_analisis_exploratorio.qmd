@@ -1,0 +1,652 @@
+---
+title: "¿Cómo me caracteriza mi música preferida?"
+subtitle: "Análisis exploratorio de rasgos musicales y características socioeconómicas — Grupo 5"
+author:
+  - "Elías Mosquera Mosquera - elmosqueram@unal.edu.co"
+  - "José Manuel Castro Balbín - jcastroba@unal.edu.co"
+  - "Sofía Galeano Ocampo - sgaleanoo@unal.edu.co"
+  - "Nicolas Orozco Medina - norozcom@unal.edu.co"
+date: today
+lang: es
+format:
+  pdf:
+    toc: true
+    number-sections: true
+    papersize: letter
+    geometry: margin=2.5cm
+    fig-pos: "H"
+    colorlinks: true
+    linkcolor: black
+    toccolor: black
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+rm(list = ls())
+
+# Librerías principales
+library(dplyr)
+library(tidyr)
+library(stringr)
+library(readr)
+library(ggplot2)
+library(knitr)
+library(purrr)
+
+# Formato colombiano: punto de miles y coma decimal
+options(OutDec = ",")
+num <- function(x, d = 0) format(round(x, d), big.mark = ".", decimal.mark = ",",
+                                 nsmall = d, scientific = FALSE)
+
+# Funciones de momentos (curtosis en exceso)
+asimetria <- function(x) {
+  x <- na.omit(x)
+  mean((x - mean(x))^3) / mean((x - mean(x))^2)^(3/2)
+}
+curtosis <- function(x) {
+  x <- na.omit(x)
+  mean((x - mean(x))^4) / mean((x - mean(x))^2)^2 - 3
+}
+
+theme_set(theme_bw())
+```
+
+## Introducción
+El presente trabajo tiene como objetivo explorar y describir patrones que relacionen las métricas musicales de las canciones preferidas de una persona con sus características socioeconómicas y demográficas. Dado el diseño observacional y el tamaño muestral ($n = 30$ personas), el alcance es estrictamente exploratorio: buscamos identificar regularidades, contrastar subgrupos y formular hipótesis de trabajo sin pretender establecer relaciones causales.
+
+## Fuentes y estructura de los datos
+La información proviene de un flujo reproducible ejecutado previamente que integra:
+- Listas de reproducción: 30 listas recolectadas (combinando enlaces públicos de Spotify y listas declaradas/transcritas manualmente).
+- Rasgos de audio (ReccoBeats): acousticness, danceability, energy, instrumentalness, liveness, loudness, speechiness, tempo, valence, key y mode. (Nota: los valores provienen de ReccoBeats y no se presentan como métricas oficiales de la API de Spotify).
+- Metadatos comerciales (Deezer): popularidad (rank), indicador de contenido explícito, fecha de lanzamiento, BPM y duración.
+- Género y origen (MusicBrainz / respaldo Deezer): etiquetas de género y país del artista, complementadas con la codificación manual de idioma realizada por el grupo.
+- Encuesta socioeconómica: edad, estrato socioeconómico, nivel de ingresos, zona de residencia (urbana/rural), ocupación y frecuencia declarada de actualización de listas.
+
+```{r}
+#| label: carga-datos
+# Lectura de los archivos CSV procesados
+ruta_base <- if (file.exists("data/procesado/personas.csv")) "data/procesado/" else ""
+
+leer_csv <- function(archivo) {
+  read_csv(paste0(ruta_base, archivo), show_col_types = FALSE)
+}
+
+canciones_raw    <- leer_csv("canciones.csv")
+canciones        <- leer_csv("canciones_limpia.csv")
+personas         <- leer_csv("personas.csv")
+comp_persona     <- leer_csv("completitud_persona.csv")
+comp_fuentes     <- leer_csv("completitud_fuentes.csv")
+atipicos_df      <- leer_csv("calidad_atipicos.csv")
+faltantes_enc    <- leer_csv("calidad_faltantes_encuesta.csv")
+repetidas_df     <- leer_csv("calidad_repetidas.csv")
+rb_principal     <- leer_csv("audio_reccobeats.csv")
+rb_isrc          <- leer_csv("audio_reccobeats_isrc.csv")
+deezer_df        <- leer_csv("deezer.csv")
+generos_art_df   <- leer_csv("generos_artistas.csv")
+
+# Asegurar año de lanzamiento numérico si no viniera como entero
+if (!"anio_lanzamiento" %in% names(canciones) && "fecha_lanzamiento" %in% names(canciones)) {
+  canciones <- canciones |>
+    mutate(anio_lanzamiento = suppressWarnings(as.integer(substr(as.character(fecha_lanzamiento), 1, 4))))
+}
+
+# Orden jerárquico de ingresos si existe ingreso_ord
+niveles_ingreso <- personas |>
+  filter(!is.na(ingreso_hogar)) |>
+  distinct(ingreso_hogar, ingreso_ord) |>
+  arrange(ingreso_ord) |>
+  pull(ingreso_hogar)
+
+if (length(niveles_ingreso) > 0) {
+  personas <- personas |>
+    mutate(ingreso_hogar = factor(ingreso_hogar, levels = niveles_ingreso))
+}
+```
+
+```{r}
+#| label: calidad-resumen
+resumen_calidad <- tibble(
+  Indicador = c(
+    "Registros en canciones.csv (base inicial)",
+    "Registros en canciones_limpia.csv (base limpia)",
+    "Participantes en personas.csv",
+    "Registros en audio_reccobeats.csv / respaldo ISRC",
+    "Registros en deezer.csv",
+    "Artistas únicos en generos_artistas.csv",
+    "Canciones repetidas entre >= 2 personas (calidad_repetidas.csv)",
+    "Registros atípicos detectados (calidad_atipicos.csv)",
+    "Variables de encuesta con faltantes (calidad_faltantes_encuesta.csv)"
+  ),
+  Valor = c(
+    nrow(canciones_raw),
+    nrow(canciones),
+    nrow(personas),
+    paste0(nrow(rb_principal), " / ", nrow(rb_isrc)),
+    nrow(deezer_df),
+    nrow(generos_art_df),
+    nrow(repetidas_df),
+    nrow(atipicos_df),
+    nrow(faltantes_enc)
+  )
+)
+kable(resumen_calidad, col.names = c("Indicador de calidad / fuente", "Cantidad"))
+
+kable(comp_fuentes, digits = 1,
+      col.names = c("Fuente / variable (completitud_fuentes.csv)", "Proporción", "Completitud (%)"))
+
+kable(faltantes_enc, col.names = c("Variable de encuesta con faltantes", "Faltantes"))
+```
+
+```{r}
+#| label: completitud-por-persona
+#| fig-width: 8.5
+#| fig-height: 4
+comp_largo <- comp_persona |>
+  pivot_longer(cols = c(con_rasgos, con_popularidad, con_genero),
+               names_to = "fuente", values_to = "n_con_dato") |>
+  mutate(pct = 100 * n_con_dato / n_canciones,
+         fuente = recode(fuente,
+                         con_rasgos = "Rasgos de audio",
+                         con_popularidad = "Popularidad (Deezer)",
+                         con_genero = "Género"))
+
+ggplot(comp_largo, aes(x = reorder(codigo, n_canciones), y = pct, fill = fuente)) +
+  geom_col(position = "dodge") +
+  coord_flip() +
+  labs(title = "Completitud porcentual por persona según fuente (completitud_persona.csv)",
+       x = "Participante", y = "% de canciones con dato", fill = "Fuente")
+```
+
+## Análisis univariado
+
+### Rasgos de audio (nivel canción)
+
+Se analizan los 9 rasgos continuos de audio (danceability, energy, valence, acousticness, instrumentalness, speechiness, liveness, loudness, tempo).
+
+```{r}
+#| label: univariado-audio
+rasgos_audio <- c("danceability", "energy", "valence", "acousticness",
+                  "instrumentalness", "speechiness", "liveness", "loudness", "tempo")
+
+tabla_audio <- map_dfr(rasgos_audio, function(col_name) {
+  x <- na.omit(canciones[[col_name]])
+  n_rb_prin <- sum(!is.na(rb_principal[[col_name]]))
+  n_rb_isrc <- sum(!is.na(rb_isrc[[col_name]]))
+  tibble(
+    Rasgo = col_name,
+    n_limpio = length(x),
+    n_RB_prin = n_rb_prin,
+    n_RB_ISRC = n_rb_isrc,
+    Media = mean(x),
+    Mediana = median(x),
+    `Desv. est.` = sd(x),
+    RIC = IQR(x),
+    Mínimo = min(x),
+    Máximo = max(x),
+    Asimetría = asimetria(x),
+    Curtosis = curtosis(x)
+  )
+})
+
+kable(tabla_audio, digits = 2, format.args = list(big.mark = "."))
+```
+
+```{r}
+#| label: g-hist-densidad-audio
+#| fig-width: 9
+#| fig-height: 7.5
+audio_largo <- canciones |>
+  select(all_of(rasgos_audio)) |>
+  pivot_longer(everything(), names_to = "rasgo", values_to = "valor") |>
+  filter(!is.na(valor))
+
+ggplot(audio_largo, aes(x = valor)) +
+  geom_histogram(aes(y = after_stat(density)), bins = 20, fill = "grey80", color = "grey30") +
+  geom_density(color = "steelblue", linewidth = 0.85) +
+  facet_wrap(~ rasgo, scales = "free", ncol = 3) +
+  labs(title = "Histograma y densidad kernel de cada rasgo de audio",
+       x = NULL, y = "Densidad")
+```
+
+```{r}
+#| label: g-cajas-audio
+#| fig-width: 9
+#| fig-height: 5
+ggplot(audio_largo, aes(x = valor, y = "")) +
+  geom_boxplot(fill = "grey85", outlier.color = "firebrick", outlier.alpha = 0.45) +
+  facet_wrap(~ rasgo, scales = "free_x", ncol = 3) +
+  labs(title = "Diagramas de caja de cada rasgo de audio",
+       x = NULL, y = NULL)
+```
+
+### Variables socioeconómicas (nivel persona)
+
+```{r}
+#| label: univariado-socioeconomicas
+vars_cat <- c("estrato", "ingreso_hogar", "ocupacion", "zona", "frecuencia_agrega", "origen_lista")
+
+tabla_cat <- map_dfr(vars_cat, function(v) {
+  personas |>
+    mutate(categoria = if_else(is.na(.data[[v]]), "(Sin dato)", as.character(.data[[v]]))) |>
+    count(categoria, name = "n") |>
+    mutate(variable = v, pct = 100 * n / sum(n)) |>
+    select(variable, categoria, n, pct)
+})
+
+kable(tabla_cat, digits = 1,
+      col.names = c("Variable socioeconómica", "Categoría", "Personas", "%"))
+```
+
+```{r}
+#| label: g-barras-socioeconomicas
+#| fig-width: 9
+#| fig-height: 6.5
+ggplot(tabla_cat, aes(x = reorder(categoria, n), y = n)) +
+  geom_col(fill = "steelblue", alpha = 0.85) +
+  geom_text(aes(label = paste0(n, " (", num(pct, 1), "%)")), hjust = -0.08, size = 2.8) +
+  coord_flip() +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.28))) +
+  facet_wrap(~ variable, scales = "free_y", ncol = 2) +
+  labs(title = "Distribución de variables socioeconómicas y de origen (n = 30)",
+       x = NULL, y = "Número de personas")
+```
+
+### Variabilidad dentro de cada persona y confiabilidad
+Para cuantificar cuánto varía un rasgo dentro de la lista de cada persona frente a las diferencias entre personas, estimamos el Coeficiente de Correlación Intraclase a partir de un modelo ANOVA de un factor aleatorio, ajustando por el tamaño efectivo de grupo cuando el número de canciones por persona varía:
+$$\text{ICC}(1) = \frac{MS_{\text{entre}} - MS_{\text{dentro}}}{MS_{\text{entre}} + (k_0 - 1)\,MS_{\text{dentro}}}$$
+
+Apartir de esto, proyectamos la confiabilidad de la media individual para listas de m=30 y m=50 canciones con la fórmula Spearman-Brown:
+
+$$R_{SB}(m) = \frac{m \cdot \text{ICC}(1)}{1 + (m - 1)\,\text{ICC}(1)}$$
+
+Adicionalmente, en quienes tienen al menos 50 canciones, comparamos la media de las primeras 30 canciones frente a la media de las 50 canciones.
+```{r}
+#| label: variabilidad-intrapersonal
+calc_icc_sb <- function(df, col_rasgo) {
+  sub <- df |>
+    select(codigo, y = all_of(col_rasgo)) |>
+    filter(!is.na(y))
+
+  m_grupos <- n_distinct(sub$codigo)
+  ni <- sub |> count(codigo) |> pull(n)
+  N_obs <- sum(ni)
+  k0 <- (N_obs - sum(ni^2) / N_obs) / (m_grupos - 1)
+
+  fit <- aov(y ~ factor(codigo), data = sub)
+  ms <- summary(fit)[[1]][["Mean Sq"]]
+  ms_entre <- ms[1]
+  ms_dentro <- ms[2]
+
+  icc1 <- max(0, (ms_entre - ms_dentro) / (ms_entre + (k0 - 1) * ms_dentro))
+  sb30 <- (30 * icc1) / (1 + 29 * icc1)
+  sb50 <- (50 * icc1) / (1 + 49 * icc1)
+
+  tibble(
+    Rasgo = col_rasgo,
+    ICC_1 = icc1,
+    Spearman_Brown_30 = sb30,
+    Spearman_Brown_50 = sb50
+  )
+}
+
+res_icc <- map_dfr(rasgos_audio, ~ calc_icc_sb(canciones, .x))
+
+# Comparación de medias: primeras 30 vs 50 canciones en participantes con >= 50 canciones
+ids_50 <- canciones |>
+  count(codigo) |>
+  filter(n >= 50) |>
+  pull(codigo)
+
+comp_30_50 <- map_dfr(rasgos_audio, function(col_rasgo) {
+  df_p <- canciones |>
+    filter(codigo %in% ids_50) |>
+    arrange(codigo, posicion) |>
+    group_by(codigo) |>
+    summarise(
+      m30 = mean(.data[[col_rasgo]][posicion <= 30], na.rm = TRUE),
+      m50 = mean(.data[[col_rasgo]], na.rm = TRUE),
+      .groups = "drop"
+    )
+
+  tibble(
+    Rasgo = col_rasgo,
+    n_personas_50 = nrow(df_p),
+    Media_30 = mean(df_p$m30, na.rm = TRUE), Media_50 = mean(df_p$m50, na.rm = TRUE),
+    Dif_abs_media = mean(abs(df_p$m30 - df_p$m50), na.rm = TRUE),
+    Correlacion_30_50 = cor(df_p$m30, df_p$m50, use = "complete.obs")
+  )
+})
+
+tabla_variabilidad <- left_join(res_icc, comp_30_50, by = "Rasgo")
+kable(tabla_variabilidad, digits = 3,
+      col.names = c("Rasgo", "ICC(1)", "SB (30)", "SB (50)", "n (>=50)",
+                    "Media 30", "Media 50", "|Dif.| 30 vs 50", "r (30 vs 50)"))
+```
+
+```{r}
+#| label: g-30-vs-50
+#| fig-width: 8.5
+#| fig-height: 4.5
+ggplot(tabla_variabilidad, aes(x = Media_30, y = Media_50)) +
+  geom_abline(slope = 1, intercept = 0, linetype = "dashed", color = "grey50") +
+  geom_point(size = 2.8, color = "steelblue") +
+  geom_text(aes(label = Rasgo), vjust = -0.8, size = 2.8) +
+  facet_wrap(~ (Rasgo %in% c("tempo", "loudness")), scales = "free",
+             labeller = as_labeller(c(`FALSE` = "Rasgos en escala [0, 1]",
+                                      `TRUE` = "Loudness y tempo"))) +
+  labs(title = "Comparación de medias: primeras 30 vs. 50 canciones",
+       x = "Media con primeras 30 canciones", y = "Media con 50 canciones")
+```
+
+## Preguntas de investigación
+
+### 1. ¿Existe una tendencia en la energía y los géneros musicales según el nivel socioeconómico? (pregunta general)
+
+```{r}
+#| label: p1-estrato-ingreso
+#| fig-width: 9
+#| fig-height: 4.5
+p1_df <- canciones |>
+  left_join(personas |> select(codigo, estrato, ingreso_hogar, ingreso_ord), by = "codigo")
+
+p1_persona <- p1_df |>
+  group_by(codigo, estrato, ingreso_hogar) |>
+  summarise(energy_media = mean(energy, na.rm = TRUE), .groups = "drop")
+
+ggplot(p1_persona, aes(x = factor(estrato), y = energy_media)) +
+  geom_boxplot(fill = "grey85", outlier.shape = NA) +
+  geom_jitter(width = 0.12, color = "steelblue", size = 2) +
+  labs(title = "Energía promedio por persona según estrato socioeconómico",
+       x = "Estrato", y = "Energía media")
+
+p1_gen <- p1_df |>
+  filter(!is.na(estrato), !is.na(familia_genero)) |>
+  count(estrato = factor(estrato), familia_genero) |>
+  group_by(estrato) |>
+  mutate(pct = 100 * n / sum(n))
+
+ggplot(p1_gen, aes(x = estrato, y = pct, fill = familia_genero)) +
+  geom_col(position = "fill") +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Distribución de familias de género según estrato",
+       x = "Estrato", y = "Proporción", fill = "Familia de género")
+```
+
+### 2. ¿Varía, según la edad de la persona, la forma en que guarda canciones de distintas épocas? Es decir, ¿guarda de manera consecutiva canciones de años cercanos entre sí (por ejemplo 2020, 2021, 2020) o alterna entre canciones de épocas muy distantes (por ejemplo 1980, 2005, 1950, 2020)?
+Evaluamos si las personas tienden a guardar de forma consecutiva canciones de años cercanos o si alternan entre épocas distantes, y cómo varía este patrón según la edad.
+
+```{r}
+#| label: p2-epocas-edad
+#| fig-width: 8.5
+#| fig-height: 4
+p2_df <- canciones |>
+  filter(!is.na(anio_lanzamiento)) |>
+  arrange(codigo, posicion) |>
+  group_by(codigo) |>
+  summarise(
+    n_anios = n(),
+    salto_medio = if_else(n() > 1, mean(abs(diff(anio_lanzamiento))), NA_real_),
+    rango_anios = max(anio_lanzamiento) - min(anio_lanzamiento),
+    .groups = "drop"
+  ) |>
+  left_join(personas |> select(codigo, edad), by = "codigo")
+
+r_p_p2 <- cor(p2_df$edad, p2_df$salto_medio, use = "complete.obs")
+r_s_p2 <- cor(p2_df$edad, p2_df$salto_medio, method = "spearman", use = "complete.obs")
+
+ggplot(p2_df, aes(x = edad, y = salto_medio)) +
+  geom_point(size = 2.5, color = "steelblue") +
+  geom_smooth(method = "lm", se = FALSE, color = "black", linewidth = 0.8) +
+  geom_smooth(method = "loess", span = 0.8, se = FALSE, color = "firebrick", linetype = "dashed") +
+  labs(title = "Salto temporal medio entre canciones consecutivas vs. edad",
+       subtitle = paste0("Pearson r = ", num(r_p_p2, 2), " | Spearman rho = ", num(r_s_p2, 2)),
+       x = "Edad (años)", y = "Salto medio entre años consecutivos")
+
+```
+
+### 3. ¿Varía la popularidad de las canciones que escuchan las personas según su ingreso?
+
+```{r}
+#| label: p3-popularidad-ingreso
+#| fig-width: 8.5
+#| fig-height: 4
+p3_df <- personas |>
+  select(codigo, ingreso_hogar, ingreso_ord, popularidad_media, popularidad_mediana)
+
+ggplot(filter(p3_df, !is.na(ingreso_hogar)), aes(x = ingreso_hogar, y = popularidad_media)) +
+  geom_boxplot(fill = "grey85", outlier.shape = NA) +
+  geom_jitter(width = 0.12, color = "steelblue", size = 2) +
+  labs(title = "Popularidad promedio (Deezer) según ingreso del hogar",
+       x = "Ingreso del hogar", y = "Popularidad media por persona") +
+  theme(axis.text.x = element_text(angle = 25, hjust = 1))
+```
+
+### 4. ¿Varía la proporción de canciones con contenido explícito según el estrato y la edad?
+```{r}
+#| label: p4-explicito
+#| fig-width: 8.5
+#| fig-height: 4
+p4_df <- canciones |>
+  filter(!is.na(explicito)) |>
+  group_by(codigo) |>
+  summarise(pct_explicito = 100 * mean(as.logical(explicito)), .groups = "drop") |>
+  left_join(personas |> select(codigo, edad, estrato), by = "codigo")
+
+ggplot(p4_df, aes(x = edad, y = pct_explicito, color = factor(estrato))) +
+  geom_point(size = 2.8) +
+  geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "black", linewidth = 0.75) +
+  labs(title = "Porcentaje de canciones explícitas según edad y estrato",
+       x = "Edad (años)", y = "% de canciones explícitas", color = "Estrato")
+```
+
+### 5. ¿Varía la proporción de canciones en tonalidad menor según el estrato?
+
+```{r}
+#| label: p5-modo-menor
+#| fig-width: 8.5
+#| fig-height: 4
+p5_df <- canciones |>
+  filter(!is.na(modo_menor)) |>
+  group_by(codigo) |>
+  summarise(pct_menor = 100 * mean(as.logical(modo_menor)), .groups = "drop") |>
+  left_join(personas |> select(codigo, estrato), by = "codigo")
+
+p5_tabla <- p5_df |>
+  group_by(Estrato = factor(estrato)) |>
+  summarise(
+    Personas = n(),
+    `Media % menor` = mean(pct_menor),
+    `Mediana % menor` = median(pct_menor),
+    .groups = "drop"
+  )
+kable(p5_tabla, digits = 1)
+
+ggplot(p5_df, aes(x = factor(estrato), y = pct_menor)) +
+  geom_boxplot(fill = "grey85", outlier.shape = NA) +
+  geom_jitter(width = 0.12, color = "steelblue", size = 2) +
+  labs(title = "Proporción de canciones en tonalidad menor según estrato",
+       x = "Estrato", y = "% de canciones en tonalidad menor")
+```
+
+### 6. ¿Varía la proporción de canciones instrumentales, cantadas y de rap en las listas entre personas que viven en zonas rurales y urbanas?
+```{r}
+#| label: p6-rural-urbana
+p6_canciones <- canciones |>
+  mutate(
+    es_instr = (!is.na(instrumentalness) & instrumentalness > 0.5) | (idioma == "instrumental"),
+    es_rap   = !es_instr & ((!is.na(familia_genero) & familia_genero == "Rap y hip hop") |
+                              (!is.na(speechiness) & speechiness > 0.33)),
+    categoria_pista = case_when(
+      es_instr ~ "Instrumental",
+      es_rap   ~ "Rap / hablada",
+      TRUE     ~ "Cantada"
+    )
+  ) |>
+  left_join(personas |> select(codigo, zona), by = "codigo")
+
+p6_resumen <- p6_canciones |>
+  filter(!is.na(zona)) |>
+  count(zona, categoria_pista) |>
+  group_by(zona) |>
+  mutate(pct = 100 * n / sum(n)) |>
+  ungroup()
+
+kable(p6_resumen, digits = 1,
+      col.names = c("Zona", "Categoría", "Canciones", "% en la zona"))
+```
+
+### 7. ¿Varía la frecuencia con la que una persona agrega canciones nuevas a su lista según su ocupación (estudiante, empleado, independiente, desempleado)?
+```{r}
+#| label: p8-ocupacion-frecuencia
+#| fig-width: 8.5
+#| fig-height: 4
+p7_tabla <- personas |>
+  count(ocupacion, frecuencia_agrega) |>
+  group_by(ocupacion) |>
+  mutate(pct = 100 * n / sum(n)) |>
+  ungroup()
+
+kable(p7_tabla, digits = 1,
+      col.names = c("Ocupación", "Frecuencia de actualización", "Personas", "% en ocupación"))
+
+ggplot(p7_tabla, aes(x = ocupacion, y = n, fill = frecuencia_agrega)) +
+  geom_col(position = "fill") +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Frecuencia con la que agrega canciones nuevas según ocupación",
+       x = "Ocupación", y = "Proporción dentro de cada ocupación", fill = "Frecuencia") +
+  theme(axis.text.x = element_text(angle = 20, hjust = 1))
+```
+
+## Componentes principales y clúster de personas
+
+Construimos la matriz de perfiles individuales usando los promedios por persona de los rasgos de audio, estandarizamos las variables y aplicamos Análisis de Componentes Principales (ACP) y agrupamiento jerárquico de Ward (distancia euclidiana).
+
+```{r}
+#| label: acp-y-cluster
+#| fig-width: 9
+#| fig-height: 5
+cols_media_audio <- paste0(rasgos_audio, "_media")
+
+base_mult <- personas |>
+  select(codigo, edad, estrato, ocupacion, all_of(cols_media_audio)) |>
+  filter(if_all(all_of(cols_media_audio), ~ !is.na(.x)))
+
+mat_mult <- base_mult |>
+  select(all_of(cols_media_audio)) |>
+  as.matrix()
+rownames(mat_mult) <- base_mult$codigo
+
+acp_res <- prcomp(mat_mult, center = TRUE, scale. = TRUE)
+var_exp <- 100 * (acp_res$sdev^2) / sum(acp_res$sdev^2)
+
+cargas_1_3 <- as.data.frame(acp_res$rotation[, 1:3]) |>
+  tibble::rownames_to_column("Variable")
+
+kable(cargas_1_3, digits = 2,
+      col.names = c("Variable",
+                    paste0("CP1 (", num(var_exp[1], 1), "%)"),
+                    paste0("CP2 (", num(var_exp[2], 1), "%)"),
+                    paste0("CP3 (", num(var_exp[3], 1), "%)")))
+
+hc_res <- hclust(dist(scale(mat_mult), method = "euclidean"), method = "ward.D2")
+base_mult$cluster <- factor(cutree(hc_res, k = 3))
+
+scores_df <- as.data.frame(acp_res$x[, 1:2]) |>
+  mutate(codigo = rownames(mat_mult),
+         cluster = base_mult$cluster)
+
+flechas_df <- as.data.frame(acp_res$rotation[, 1:2]) |>
+  tibble::rownames_to_column("variable") |>
+  mutate(PC1 = PC1 * 4, PC2 = PC2 * 4)
+
+ggplot(scores_df, aes(x = PC1, y = PC2, color = cluster)) +
+  geom_hline(yintercept = 0, linetype = "dotted", color = "grey50") +
+  geom_vline(xintercept = 0, linetype = "dotted", color = "grey50") +
+  geom_point(size = 3) +
+  geom_text(aes(label = codigo), vjust = -0.8, size = 2.8, show.legend = FALSE) +
+  geom_segment(data = flechas_df, aes(x = 0, y = 0, xend = PC1, yend = PC2),
+               arrow = arrow(length = unit(0.2, "cm")), color = "grey30", inherit.aes = FALSE) +
+  geom_text(data = flechas_df, aes(x = PC1 * 1.12, y = PC2 * 1.12, label = variable),
+            size = 2.8, color = "grey20", inherit.aes = FALSE) +
+  labs(title = "Biplot del ACP y clústeres de personas (Ward, k = 3)",
+       x = paste0("CP1 (", num(var_exp[1], 1), "% varianza)"),
+       y = paste0("CP2 (", num(var_exp[2], 1), "% varianza)"),
+       color = "Clúster")
+```
+
+```{r}
+#| label: tabla-clusters
+perfil_clusters <- base_mult |>
+  group_by(Cluster = cluster) |>
+  summarise(
+    Personas = n(),
+    `Edad media` = mean(edad, na.rm = TRUE),
+    Energía = mean(energy_media, na.rm = TRUE),
+    Bailabilidad = mean(danceability_media, na.rm = TRUE),
+    Valencia = mean(valence_media, na.rm = TRUE),
+    Acústica = mean(acousticness_media, na.rm = TRUE),
+    Instrumental = mean(instrumentalness_media, na.rm = TRUE),
+    Speechiness = mean(speechiness_media, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+kable(perfil_clusters, digits = 2)
+```
+
+## Comparación entre listas de Spotify y listas declaradas
+
+Comparamos las canciones provenientes de listas de Spotify frente a las de listas declaradas tanto a nivel de canción como a nivel de perfil por participante.
+
+```{r}
+#| label: spotify-vs-declaradas
+#| fig-width: 8.5
+#| fig-height: 4.5
+comp_origen_cancion <- canciones |>
+  group_by(origen_lista) |>
+  summarise(
+    Canciones = n(),
+    `Popularidad media` = mean(popularidad_deezer, na.rm = TRUE),
+    `Energía media` = mean(energy, na.rm = TRUE),
+    `Bailabilidad media` = mean(danceability, na.rm = TRUE),
+    `Acústica media` = mean(acousticness, na.rm = TRUE),
+    `% Explícitas` = 100 * mean(as.logical(explicito), na.rm = TRUE),
+    .groups = "drop"
+  )
+
+kable(comp_origen_cancion, digits = 2,
+      col.names = c("Origen lista", "Canciones", "Popularidad", "Energía",
+                    "Bailabilidad", "Acústica", "% Explícitas"))
+
+comp_origen_persona <- canciones |>
+  group_by(codigo, origen_lista) |>
+  summarise(
+    n_canciones = n(),
+    energy = mean(energy, na.rm = TRUE),
+    danceability = mean(danceability, na.rm = TRUE),
+    popularidad_deezer = mean(popularidad_deezer, na.rm = TRUE),
+    .groups = "drop"
+  ) |>
+  pivot_longer(cols = c(energy, danceability, popularidad_deezer),
+               names_to = "metrica", values_to = "valor")
+
+ggplot(comp_origen_persona, aes(x = origen_lista, y = valor, fill = origen_lista)) +
+  geom_boxplot(alpha = 0.75, outlier.shape = NA) +
+  geom_jitter(width = 0.12, size = 1.8) +
+  facet_wrap(~ metrica, scales = "free_y", ncol = 3) +
+  labs(title = "Comparación por persona según origen de la lista",
+       x = "Origen de la lista", y = "Valor promedio") +
+  theme(legend.position = "none")
+```
+
+## Conclusiones
+
+## Anexo. Sesión de R
+
+```{r}
+#| label: session-info
+sessionInfo()
+```

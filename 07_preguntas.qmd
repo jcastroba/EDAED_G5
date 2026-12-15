@@ -1,0 +1,359 @@
+---
+title: "07 - Preguntas: relaciones bivariadas a nivel persona"
+format: html
+execute:
+  warning: false
+  message: false
+knitr:
+  opts_chunk:
+    dev: ragg_png
+---
+
+## Paquetes
+
+```{r}
+library(dplyr)
+library(tidyr)
+library(readr)
+library(stringr)
+library(ggplot2)
+library(purrr)
+source("R/utilidades.R")
+source("R/tema_poster.R")
+dir.create("figuras", showWarnings = FALSE)
+dir.create("resultados", showWarnings = FALSE)
+```
+
+## Datos
+
+```{r}
+personas <- read_csv(file.path(dir_proc, "personas.csv"), show_col_types = FALSE)
+canciones <- read_csv(file.path(dir_proc, "canciones_limpia.csv"), show_col_types = FALSE,
+                      col_types = cols(spotify_id = "c", isrc_busqueda = "c", isrc = "c", isrc_deezer = "c"))
+
+orden_ingreso_corto <- c("< 1 SMMLV", "1-2 SMMLV", "2-4 SMMLV", "4-6 SMMLV", "> 6 SMMLV")
+
+personas <- personas |>
+  mutate(
+    estrato_grupo = factor(case_when(estrato <= 2 ~ "Estrato 2",
+                                     estrato == 3 ~ "Estrato 3",
+                                     estrato >= 4 ~ "Estrato 4 a 6"),
+                           levels = c("Estrato 2", "Estrato 3", "Estrato 4 a 6")),
+    ingreso_corto = factor(orden_ingreso_corto[ingreso_ord], levels = orden_ingreso_corto)
+  )
+
+spearman <- function(x, y) {
+  ok <- complete.cases(x, y)
+  ct <- suppressWarnings(cor.test(x[ok], y[ok], method = "spearman", exact = FALSE))
+  tibble(rho = unname(ct$estimate), p_valor = ct$p.value, n = sum(ok))
+}
+
+v_cramer <- function(tabla) {
+  chi <- suppressWarnings(chisq.test(tabla, correct = FALSE))
+  sqrt(unname(chi$statistic) / (sum(tabla) * (min(dim(tabla)) - 1)))
+}
+
+resultados <- list()
+```
+
+## P1 - Energía según nivel socioeconómico
+
+```{r}
+resultados$p1_energia_estrato <- spearman(personas$estrato, personas$energy_media)
+resultados$p1_energia_ingreso <- spearman(personas$ingreso_ord, personas$energy_media)
+resultados$p1_energia_educacion <- spearman(personas$nivel_educativo_ord, personas$energy_media)
+bind_rows(resultados[c("p1_energia_estrato", "p1_energia_ingreso", "p1_energia_educacion")], .id = "relacion")
+
+personas |>
+  group_by(estrato_grupo) |>
+  summarise(n = n(), mediana_energia = median(energy_media), ric = IQR(energy_media))
+```
+
+```{r}
+#| fig-width: 7
+#| fig-height: 6
+r <- resultados$p1_energia_ingreso
+g1 <- ggplot(filter(personas, !is.na(ingreso_corto)), aes(ingreso_corto, energy_media)) +
+  geom_boxplot(fill = sp_verde, color = sp_negro, alpha = 0.75, width = 0.55,
+               outlier.shape = NA, linewidth = 0.9) +
+  geom_jitter(width = 0.12, height = 0, size = 4, color = sp_negro, alpha = 0.85) +
+  labs(title = "Más ingreso, listas con menos energía",
+       subtitle = sprintf("Energía media por persona (ReccoBeats) \nSpearman rho = %s · n = %d",
+                          formatC(r$rho, format = "f", digits = 2, decimal.mark = ","), r$n),
+       x = "Ingreso mensual del hogar", y = "Energía media de la lista") +
+  scale_x_discrete(labels = \(x) sub(" SMMLV", "\nSMMLV", x)) +
+  tema_poster()
+g1
+guardar_figura(g1, "fig1_energia_ingreso", 9, 7.2)
+```
+
+## P1 - Familias de género según nivel socioeconómico
+
+```{r}
+prop_familia <- canciones |>
+  filter(!is.na(familia_genero)) |>
+  mutate(familia = fct_otros(familia_genero, 6)) |>
+  count(codigo, familia) |>
+  group_by(codigo) |>
+  mutate(p = n / sum(n)) |>
+  ungroup() |>
+  complete(codigo, familia, fill = list(n = 0, p = 0)) |>
+  left_join(personas |> select(codigo, estrato_grupo, estrato), by = "codigo")
+
+familia_estrato <- prop_familia |>
+  group_by(estrato_grupo, familia) |>
+  summarise(p = mean(p), personas = n_distinct(codigo), .groups = "drop")
+familia_estrato |> pivot_wider(names_from = familia, values_from = p)
+
+predominante <- prop_familia |>
+  group_by(codigo) |>
+  slice_max(p, n = 1, with_ties = FALSE) |>
+  ungroup()
+tabla_predominante <- table(predominante$estrato_grupo, predominante$familia)
+tabla_predominante
+resultados$p1_genero_vcramer <- tibble(v_cramer = v_cramer(tabla_predominante), n = nrow(predominante))
+resultados$p1_genero_vcramer
+
+correlaciones_familia <- prop_familia |>
+  group_by(familia) |>
+  group_modify(\(d, k) spearman(d$estrato, d$p)) |>
+  ungroup()
+correlaciones_familia
+```
+
+```{r}
+#| fig-width: 7
+#| fig-height: 6
+g2 <- ggplot(familia_estrato, aes(estrato_grupo, p, fill = familia)) +
+  geom_col(width = 0.7, color = sp_blanco, linewidth = 0.8) +
+  scale_fill_manual(values = paleta_familias) +
+  scale_y_continuous(labels = \(x) paste0(round(100 * x), " %")) +
+  labs(title = "En estrato 2, casi la mitad es urbano latino",
+       subtitle = "Proporción media de canciones por familia de género\n(MusicBrainz y géneros del álbum en Deezer)",
+       x = NULL, y = "Proporción media de la lista", fill = NULL) +
+  tema_poster() +
+  theme(legend.position = "right")
+g2
+guardar_figura(g2, "fig2_generos_estrato", 9, 7.2)
+```
+
+## P1 - Comparación con estrato y nivel educativo
+
+```{r}
+personas |>
+  group_by(ingreso_corto) |>
+  summarise(n = n(), mediana_energia = median(energy_media), ric = IQR(energy_media))
+```
+
+## P2 - Edad y alternancia entre épocas
+
+```{r}
+saltos <- canciones |>
+  filter(!is.na(anio_lanzamiento)) |>
+  arrange(codigo, posicion) |>
+  group_by(codigo) |>
+  summarise(salto_medio = mean(abs(diff(anio_lanzamiento))),
+            salto_mediano = median(abs(diff(anio_lanzamiento))),
+            rango_anios = max(anio_lanzamiento) - min(anio_lanzamiento),
+            n_anios = n(), .groups = "drop") |>
+  left_join(personas |> select(codigo, edad, origen_lista), by = "codigo")
+saltos |> arrange(desc(salto_medio))
+
+resultados$p2_salto_edad <- spearman(saltos$edad, saltos$salto_medio)
+resultados$p2_salto_edad
+```
+
+```{r}
+#| fig-width: 7
+#| fig-height: 6
+r <- resultados$p2_salto_edad
+g3 <- ggplot(saltos, aes(edad, salto_medio)) +
+  geom_point(size = 4.5, color = sp_verde) +
+  geom_text(data = slice_max(saltos, salto_medio, n = 2), aes(label = codigo),
+            color = sp_negro, size = 5, nudge_y = 1.6, fontface = "bold", family = fuente_poster) +
+  labs(title = "Saltar entre épocas no depende de la edad",
+       subtitle = sprintf("Años de diferencia entre canciones consecutivas \nSpearman rho = %s · n = %d",
+                          formatC(r$rho, format = "f", digits = 2, decimal.mark = ","), r$n),
+       x = "Edad (años)", y = "Salto medio entre canciones (años)") +
+  tema_poster()
+g3
+guardar_figura(g3, "fig3_saltos_edad", 9, 7.2)
+```
+
+## P3 - Popularidad según ingreso
+
+```{r}
+resultados$p3_popularidad_ingreso <- spearman(personas$ingreso_ord, personas$popularidad_mediana)
+resultados$p3_popularidad_ingreso
+personas |>
+  group_by(ingreso_corto) |>
+  summarise(n = n(), mediana = median(popularidad_mediana), ric = IQR(popularidad_mediana))
+```
+
+```{r}
+#| fig-width: 7
+#| fig-height: 6
+r <- resultados$p3_popularidad_ingreso
+g4 <- ggplot(filter(personas, !is.na(ingreso_corto)), aes(ingreso_corto, popularidad_mediana / 1000)) +
+  geom_boxplot(fill = sp_lila, color = sp_negro, alpha = 0.75, width = 0.55,
+               outlier.shape = NA, linewidth = 0.9) +
+  geom_jitter(width = 0.12, height = 0, size = 4, color = sp_negro, alpha = 0.85) +
+  labs(title = "La popularidad apenas cambia con el ingreso",
+       subtitle = sprintf("Mediana del ranking de Deezer por persona \nSpearman rho = %s · n = %d",
+                          formatC(r$rho, format = "f", digits = 2, decimal.mark = ","), r$n),
+       x = "Ingreso mensual del hogar", y = "Popularidad mediana (miles, Deezer)") +
+  scale_x_discrete(labels = \(x) sub(" SMMLV", "\nSMMLV", x)) +
+  tema_poster()
+g4
+guardar_figura(g4, "fig4_popularidad_ingreso", 9, 7.2)
+```
+
+## P4 - Contenido explícito según estrato y edad
+
+```{r}
+resultados$p4_explicito_estrato <- spearman(personas$estrato, personas$prop_explicitas)
+resultados$p4_explicito_edad <- spearman(personas$edad, personas$prop_explicitas)
+bind_rows(resultados[c("p4_explicito_estrato", "p4_explicito_edad")], .id = "relacion")
+personas |>
+  group_by(estrato_grupo) |>
+  summarise(n = n(), mediana_explicitas = median(prop_explicitas, na.rm = TRUE))
+```
+
+```{r}
+#| fig-width: 7
+#| fig-height: 6
+r1 <- resultados$p4_explicito_edad
+r2 <- resultados$p4_explicito_estrato
+g5 <- ggplot(personas, aes(edad, prop_explicitas, color = estrato_grupo)) +
+  geom_point(size = 4.5) +
+  scale_color_manual(values = c(sp_verde, sp_azul, sp_rosa)) +
+  scale_y_continuous(labels = \(x) paste0(round(100 * x), " %")) +
+  labs(title = "Menos canciones explícitas a mayor edad",
+       subtitle = sprintf("Canciones explícitas (Deezer)\nrho con estrato = %s · rho con edad = %s · n = %d",
+                          formatC(r2$rho, format = "f", digits = 2, decimal.mark = ","),
+                          formatC(r1$rho, format = "f", digits = 2, decimal.mark = ","), r1$n),
+       x = "Edad (años)", y = "Canciones explícitas", color = NULL) +
+  tema_poster()
+g5
+guardar_figura(g5, "fig5_explicito_edad_estrato", 9, 7.2)
+```
+
+## P5 - Tonalidad menor según estrato
+
+```{r}
+resultados$p5_menor_estrato <- spearman(personas$estrato, personas$prop_modo_menor)
+resultados$p5_menor_estrato
+personas |>
+  group_by(estrato_grupo) |>
+  summarise(n = n(), mediana_menor = median(prop_modo_menor, na.rm = TRUE), ric = IQR(prop_modo_menor, na.rm = TRUE))
+```
+
+## P6 - Instrumental, cantada y rap según zona
+
+```{r}
+table(personas$zona)
+
+tipo_pista <- canciones |>
+  mutate(tipo = case_when(
+    (!is.na(idioma) & idioma == "instrumental") | (!is.na(instrumentalness) & instrumentalness > 0.5) ~ "Instrumental",
+    !is.na(familia_genero) & familia_genero == "Rap y hip hop" ~ "Rap",
+    TRUE ~ "Cantada"
+  ))
+
+prop_tipo <- tipo_pista |>
+  count(codigo, tipo) |>
+  complete(codigo, tipo, fill = list(n = 0)) |>
+  group_by(codigo) |>
+  mutate(p = n / sum(n)) |>
+  ungroup() |>
+  left_join(personas |> select(codigo, zona, municipio), by = "codigo")
+
+prop_tipo |>
+  group_by(zona, tipo) |>
+  summarise(mediana = median(p), media = mean(p), .groups = "drop")
+count(tipo_pista, tipo) |> mutate(p = n / sum(n))
+resultados$p6_zona <- tibble(personas_urbana = sum(personas$zona == "Urbana"), personas_rural = sum(personas$zona == "Rural"))
+```
+
+## P7 - Frecuencia con que agrega canciones según ocupación
+
+```{r}
+tabla_p7 <- table(personas$ocupacion, personas$frecuencia_agrega)
+tabla_p7
+resultados$p7_vcramer <- tibble(v_cramer = v_cramer(tabla_p7), n = sum(tabla_p7))
+resultados$p7_vcramer
+```
+
+## Exploración multivariada (misma especificación de la parte 3)
+
+```{r}
+rasgos_audio <- c("danceability", "energy", "valence", "acousticness",
+                  "instrumentalness", "speechiness", "liveness", "loudness", "tempo")
+mat <- personas |> select(codigo, all_of(paste0(rasgos_audio, "_media"))) |> tidyr::drop_na()
+m <- as.matrix(select(mat, -codigo))
+colnames(m) <- rasgos_audio
+rownames(m) <- mat$codigo
+acp <- prcomp(m, center = TRUE, scale. = TRUE)
+var_exp <- 100 * acp$sdev^2 / sum(acp$sdev^2)
+grupos <- cutree(hclust(dist(scale(m)), method = "ward.D2"), k = 3)
+round(acp$rotation[, 1:2], 2)
+round(var_exp[1:3], 1)
+
+aggregate(m, list(grupo = grupos), mean)
+
+puntos <- as_tibble(acp$x[, 1:2]) |>
+  mutate(codigo = rownames(m), grupo = factor(grupos)) |>
+  left_join(personas |> select(codigo, estrato_grupo), by = "codigo")
+flechas <- as_tibble(acp$rotation[, 1:2], rownames = "rasgo") |> mutate(PC1 = 4.5 * PC1, PC2 = 4.5 * PC2)
+resultados$multivariado <- tibble(var_cp1 = var_exp[1], var_cp2 = var_exp[2])
+table(puntos$grupo, puntos$estrato_grupo)
+```
+
+```{r}
+#| fig-width: 7
+#| fig-height: 6
+g6 <- ggplot(puntos, aes(PC1, PC2)) +
+  geom_hline(yintercept = 0, color = "#BDBDBD") +
+  geom_vline(xintercept = 0, color = "#BDBDBD") +
+  geom_segment(data = flechas, aes(x = 0, y = 0, xend = PC1, yend = PC2), inherit.aes = FALSE,
+               color = "#7A7A7A", arrow = arrow(length = unit(0.18, "cm")), linewidth = 0.6) +
+  geom_text(data = flechas, aes(PC1 * 1.15, PC2 * 1.15, label = rasgo), inherit.aes = FALSE,
+            color = sp_gris_txt, size = 4.2, family = fuente_poster, fontface = "bold") +
+  geom_point(aes(color = grupo), size = 4.5) +
+  scale_color_manual(values = c(sp_verde, sp_rosa, sp_azul),
+                     labels = c("1 Vocal y pausado", "2 Enérgico y bailable", "3 Instrumental")) +
+  labs(title = "Tres perfiles de oyente, no tres estratos",
+       subtitle = sprintf("Componentes principales de los rasgos medios por persona\nCP1 %s %% y CP2 %s %% de la varianza",
+                          formatC(var_exp[1], format = "f", digits = 1, decimal.mark = ","),
+                          formatC(var_exp[2], format = "f", digits = 1, decimal.mark = ",")),
+       x = "Componente principal 1", y = "Componente principal 2", color = NULL) +
+  tema_poster()
+g6
+guardar_figura(g6, "fig6_acp_perfiles", 9, 7.2)
+```
+
+## Persona que se sale del patrón
+
+```{r}
+atipicos_personas <- personas |>
+  select(codigo, edad, estrato, ingreso_hogar, ocupacion, energy_media, popularidad_mediana,
+         prop_explicitas, antiguedad_media, prop_modo_menor) |>
+  mutate(across(c(energy_media, popularidad_mediana, prop_explicitas, antiguedad_media),
+                \(x) as.numeric(scale(x)), .names = "z_{.col}")) |>
+  rowwise() |>
+  mutate(z_max = max(abs(c_across(starts_with("z_"))), na.rm = TRUE)) |>
+  ungroup() |>
+  arrange(desc(z_max))
+atipicos_personas |> head(5)
+```
+
+## Cifras para el póster
+
+```{r}
+cifras <- bind_rows(resultados, .id = "resultado")
+write_csv(cifras, "resultados/cifras_preguntas.csv")
+write_csv(saltos, "resultados/saltos_epocas.csv")
+write_csv(familia_estrato, "resultados/familias_por_estrato.csv")
+write_csv(atipicos_personas, "resultados/personas_atipicas.csv")
+cifras
+```

@@ -1,0 +1,433 @@
+codigo,posicion,titulo,artista,rasgo,valor,q1,q3,atipico
+G05-P01,7,Sport+ RMX,"Clarent, Myke Towers",liveness,0.481,0.0988,0.248,TRUE
+G05-P01,10,La de Bassy,Clarent,liveness,0.489,0.0988,0.248,TRUE
+G05-P01,17,Lolly (with Clarent),"Dei V, Clarent",liveness,0.7,0.0988,0.248,TRUE
+G05-P01,19,Quién es Dei V?,Dei V,liveness,0.666,0.0988,0.248,TRUE
+G05-P01,28,TATE QUIETA,"ROA, CDobleta",liveness,0.737,0.0988,0.248,TRUE
+G05-P01,31,111,Yan Block,instrumentalness,0.165,0,0.00149,TRUE
+G05-P01,32,18,"Yan Block, Young Martino",instrumentalness,0.0047,0,0.00149,TRUE
+G05-P01,33,3 Doritos,Yan Block,speechiness,0.386,0.044324999999999996,0.171,TRUE
+G05-P01,34,Religión,Yan Block,instrumentalness,0.13,0,0.00149,TRUE
+G05-P01,36,SUERTE,"Yan Block, RaiNao, Slow Jamz",instrumentalness,0.00722,0,0.00149,TRUE
+G05-P01,42,Caracol (feat. DimeWest),"Midnvght, Ñengo Flow, DimeWest",liveness,0.54,0.0988,0.248,TRUE
+G05-P01,42,Caracol (feat. DimeWest),"Midnvght, Ñengo Flow, DimeWest",speechiness,0.418,0.044324999999999996,0.171,TRUE
+G05-P01,50,Dame La Verde,"Luar La L, Dei V",liveness,0.493,0.0988,0.248,TRUE
+G05-P02,4,ROSAS & PELUCHES,"Kris R., Los Money Makers",speechiness,0.386,0.044324999999999996,0.171,TRUE
+G05-P02,9,A.gua,"Mañas Ru-Fino, Doble Porcion",speechiness,0.479,0.044324999999999996,0.171,TRUE
+G05-P02,11,M.úsica,"Mañas Ru-Fino, Doble Porcion, DeeJohend",instrumentalness,0.0711,0,0.00149,TRUE
+G05-P02,13,Superstars,Kidd Keo,loudness,-13.575,-7.9967500000000005,-4.80875,TRUE
+G05-P02,13,Superstars,Kidd Keo,speechiness,0.451,0.044324999999999996,0.171,TRUE
+G05-P02,14,Olvídate,Kidd Keo,speechiness,0.403,0.044324999999999996,0.171,TRUE
+G05-P02,25,RLNDT,Bad Bunny,liveness,0.588,0.0988,0.248,TRUE
+G05-P02,32,El Atico (Outro),"Métricas Frías, COQE, Doble Porcion",speechiness,0.408,0.044324999999999996,0.171,TRUE
+G05-P02,33,Mi Comedia,"Métricas Frías, COQE, Doble Porcion",speechiness,0.478,0.044324999999999996,0.171,TRUE
+G05-P02,36,Hawái,Maluma,speechiness,0.389,0.044324999999999996,0.171,TRUE
+G05-P03,1,In the Moment - Adriatique Remix,"RÜFÜS DU SOL, Adriatique",instrumentalness,0.681,0,0.00149,TRUE
+G05-P03,2,World Hold On (Children Of The Sky) - FISHER Rework,"Bob Sinclar, FISHER, Steve Edwards",instrumentalness,0.00579,0,0.00149,TRUE
+G05-P03,3,Innerbloom,RÜFÜS DU SOL,instrumentalness,0.338,0,0.00149,TRUE
+G05-P03,4,Alive - Anyma Remix,"RÜFÜS DU SOL, Anyma",instrumentalness,0.5,0,0.00149,TRUE
+G05-P03,5,Move,"Adam Port, Stryv, Keinemusik, Orso, Malachiii",instrumentalness,0.336,0,0.00149,TRUE
+G05-P03,6,Who Loves The Sun feat. Jo.Ke - Edit,"Nu, Jo.Ke",instrumentalness,0.462,0,0.00149,TRUE
+G05-P03,7,Hold Me,Lavern,instrumentalness,0.764,0,0.00149,TRUE
+G05-P03,8,Always,RÜFÜS DU SOL,instrumentalness,0.419,0,0.00149,TRUE
+G05-P03,9,Stereo Love - Original,"Edward Maya, Vika Jigulina",instrumentalness,0.0218,0,0.00149,TRUE
+G05-P03,13,Lady Love,"Oden & Fatzo, Camden Cox",instrumentalness,0.0198,0,0.00149,TRUE
+G05-P03,14,Jamaican (Bam Bam),"HUGEL, SOLTO (FR)",instrumentalness,0.247,0,0.00149,TRUE
+G05-P03,15,Free Your Mind,"Prospa, Cloonee, Sybil",instrumentalness,0.0198,0,0.00149,TRUE
+G05-P03,16,You & Me - Rivo Remix,"Disclosure, Rivo, Eliza Doolittle",instrumentalness,0.495,0,0.00149,TRUE
+G05-P03,17,Next to Me,RÜFÜS DU SOL,instrumentalness,0.127,0,0.00149,TRUE
+G05-P03,18,The Way It Goes,Swimming Paul,instrumentalness,0.169,0,0.00149,TRUE
+G05-P03,19,Do You Mind,"Gordo, Kyla",loudness,-12.821,-7.9967500000000005,-4.80875,TRUE
+G05-P03,20,Devotion,Lance Savali,instrumentalness,0.45,0,0.00149,TRUE
+G05-P03,21,LET'S GO,"Jaden Bojsen, Sami Brielle",instrumentalness,0.545,0,0.00149,TRUE
+G05-P03,22,WACUKA,"AVAION, Sofiya Nzau",instrumentalness,0.0687,0,0.00149,TRUE
+G05-P03,23,Say What,"Rampa, Adam Port, &ME, chuala, Keinemusik",instrumentalness,0.251,0,0.00149,TRUE
+G05-P03,26,On My Knees,RÜFÜS DU SOL,instrumentalness,0.0616,0,0.00149,TRUE
+G05-P03,27,I Adore You (feat. Daecolm),"HUGEL, Topic, Arash, Daecolm",instrumentalness,0.00538,0,0.00149,TRUE
+G05-P03,28,Your Body,Marten Lou,instrumentalness,0.507,0,0.00149,TRUE
+G05-P03,29,Fire Fire,"Shimza, AR/CO, Kasango",instrumentalness,0.00406,0,0.00149,TRUE
+G05-P03,30,Make Me Feel,oskar med k,instrumentalness,0.153,0,0.00149,TRUE
+G05-P03,31,Hit the Ground,Texture,instrumentalness,0.434,0,0.00149,TRUE
+G05-P03,32,Can't Help But Worry (Every Night Every Day),Soluna,instrumentalness,0.296,0,0.00149,TRUE
+G05-P04,10,BLANQUITA,"Kris R., Prodmonja",liveness,0.613,0.0988,0.248,TRUE
+G05-P04,12,Gangsters En La Disco,"Pirlo, Ovi, Blessd",speechiness,0.535,0.044324999999999996,0.171,TRUE
+G05-P04,13,CONDENADO AL EXITO II,Blessd,liveness,0.629,0.0988,0.248,TRUE
+G05-P04,14,SISAS NADA (feat. Kris R.) - Remix,"TURY, Ryan Castro, Blessd, Kris R.",liveness,0.94,0.0988,0.248,TRUE
+G05-P04,32,TATE QUIETA,"ROA, CDobleta",liveness,0.737,0.0988,0.248,TRUE
+G05-P04,49,Sport+ RMX,"Clarent, Myke Towers",liveness,0.481,0.0988,0.248,TRUE
+G05-P05,23,La Ocasión,"DJ Luian, Mambo Kingz, De La Ghetto, Arcángel, Ozuna, Anuel AA",liveness,0.477,0.0988,0.248,TRUE
+G05-P05,26,Delincuente,"Tokischa, Anuel AA, Ñengo Flow",instrumentalness,0.025,0,0.00149,TRUE
+G05-P05,34,Quiere Beber,Anuel AA,instrumentalness,0.00524,0,0.00149,TRUE
+G05-P06,2,La Boda,Aventura,liveness,0.741,0.0988,0.248,TRUE
+G05-P06,16,Sin Miedo,Reykon,liveness,0.74,0.0988,0.248,TRUE
+G05-P06,20,Gangsters En La Disco,"Pirlo, Ovi, Blessd",speechiness,0.535,0.044324999999999996,0.171,TRUE
+G05-P06,21,Amor De Bandidos,Dubosky,speechiness,0.471,0.044324999999999996,0.171,TRUE
+G05-P06,22,Amor,Zion,liveness,0.651,0.0988,0.248,TRUE
+G05-P06,32,CONDENADO AL EXITO II,Blessd,liveness,0.629,0.0988,0.248,TRUE
+G05-P06,38,badwine,Feid,instrumentalness,0.00568,0,0.00149,TRUE
+G05-P06,47,Martes de Galería,"El Roockie, De La Ghetto",liveness,0.689,0.0988,0.248,TRUE
+G05-P07,2,Slide Away - Remastered,Oasis,danceability,0.0668,0.588,0.786,TRUE
+G05-P07,4,Champagne Supernova - Remastered,Oasis,instrumentalness,0.0833,0,0.00149,TRUE
+G05-P07,9,Some Might Say - Remastered,Oasis,danceability,0.262,0.588,0.786,TRUE
+G05-P07,9,Some Might Say - Remastered,Oasis,instrumentalness,0.0206,0,0.00149,TRUE
+G05-P07,12,Bigmouth Strikes Again - 2011 Remaster,The Smiths,liveness,0.538,0.0988,0.248,TRUE
+G05-P07,13,"Please, Please, Please, Let Me Get What I Want - 2011 Remaster",The Smiths,danceability,0.241,0.588,0.786,TRUE
+G05-P07,16,The Adults Are Talking,The Strokes,instrumentalness,0.106,0,0.00149,TRUE
+G05-P07,19,Oblivius,The Strokes,instrumentalness,0.648,0,0.00149,TRUE
+G05-P07,20,Going Shopping,The Strokes,instrumentalness,0.00874,0,0.00149,TRUE
+G05-P07,21,Bad Decisions,The Strokes,instrumentalness,0.204,0,0.00149,TRUE
+G05-P07,22,I Can't Win,The Strokes,instrumentalness,0.663,0,0.00149,TRUE
+G05-P07,24,my mind is a mountain,Deftones,danceability,0.132,0.588,0.786,TRUE
+G05-P07,24,my mind is a mountain,Deftones,instrumentalness,0.0188,0,0.00149,TRUE
+G05-P07,28,Holiday / Boulevard of Broken Dreams,Green Day,danceability,0.29,0.588,0.786,TRUE
+G05-P07,30,They Don't Care About Us,Michael Jackson,instrumentalness,0.00837,0,0.00149,TRUE
+G05-P07,33,Billie Jean,Michael Jackson,instrumentalness,0.0436,0,0.00149,TRUE
+G05-P07,35,Smooth Criminal - 2012 Remaster,Michael Jackson,instrumentalness,0.468,0,0.00149,TRUE
+G05-P07,36,Bad - 2012 Remaster,Michael Jackson,instrumentalness,0.423,0,0.00149,TRUE
+G05-P07,37,Black or White,Michael Jackson,instrumentalness,0.0314,0,0.00149,TRUE
+G05-P07,39,Supersonic - Remastered,Oasis,instrumentalness,0.00752,0,0.00149,TRUE
+G05-P07,40,"""Heroes"" - 2017 Remaster",David Bowie,instrumentalness,0.49,0,0.00149,TRUE
+G05-P07,42,Listen Up - Remastered,Oasis,danceability,0.136,0.588,0.786,TRUE
+G05-P07,42,Listen Up - Remastered,Oasis,instrumentalness,0.0746,0,0.00149,TRUE
+G05-P07,44,Reptilia,The Strokes,instrumentalness,0.713,0,0.00149,TRUE
+G05-P07,45,You Only Live Once,The Strokes,instrumentalness,0.592,0,0.00149,TRUE
+G05-P07,49,Lovesong - Remastered,The Cure,instrumentalness,0.862,0,0.00149,TRUE
+G05-P07,50,Ode To The Mets,The Strokes,instrumentalness,0.181,0,0.00149,TRUE
+G05-P08,13,Milagros,KAROL G,speechiness,0.388,0.044324999999999996,0.171,TRUE
+G05-P08,43,Maquillaje,"Jay Wheeler, NOREH",liveness,0.605,0.0988,0.248,TRUE
+G05-P09,3,Felina,Hector & Tito,instrumentalness,0.0077,0,0.00149,TRUE
+G05-P09,3,Felina,Hector & Tito,loudness,-14.534,-7.9967500000000005,-4.80875,TRUE
+G05-P09,5,Permítame,"Tony Dize, Yandel",tempo,214.023,94.065,135.82425,TRUE
+G05-P09,7,Down,R.K.M & Ken-Y,instrumentalness,0.00425,0,0.00149,TRUE
+G05-P09,9,Camuflaje (Remix),"Alexis y Fido, Arcángel, De La Ghetto",liveness,0.697,0.0988,0.248,TRUE
+G05-P09,12,Candy,Plan B,liveness,0.529,0.0988,0.248,TRUE
+G05-P09,25,DILE A TU AMIGA,Dalmata,instrumentalness,0.00414,0,0.00149,TRUE
+G05-P09,37,La Ocasión,"DJ Luian, Mambo Kingz, De La Ghetto, Arcángel, Ozuna, Anuel AA",liveness,0.477,0.0988,0.248,TRUE
+G05-P10,15,SUERTE,"Yan Block, RaiNao, Slow Jamz",instrumentalness,0.00722,0,0.00149,TRUE
+G05-P10,20,REINA,ROA,liveness,0.684,0.0988,0.248,TRUE
+G05-P10,21,Religión,Yan Block,instrumentalness,0.13,0,0.00149,TRUE
+G05-P10,22,Juguete,"Yan Block, NTG, SAIKO, SHB",instrumentalness,0.233,0,0.00149,TRUE
+G05-P10,33,Kyoto,"Omar Courtz, De La Rose, Haze",liveness,0.568,0.0988,0.248,TRUE
+G05-P10,45,Darte Remix,"Alex Rose, Casper Magico, Miky Woodz, Myke Towers, JHAYCO, Ñengo Flow, Bryant Myers, Juhn, Noriel",liveness,0.532,0.0988,0.248,TRUE
+G05-P10,46,Me Prefieres A Mi,Arcángel,liveness,0.913,0.0988,0.248,TRUE
+G05-P10,49,Hola beba,Cosculluela,speechiness,0.367,0.044324999999999996,0.171,TRUE
+G05-P11,13,Gula,"Neton Vega, Chino Pacas",instrumentalness,0.00814,0,0.00149,TRUE
+G05-P11,25,PERO NO TE ENAMORES,Fuerza Regida,instrumentalness,0.0132,0,0.00149,TRUE
+G05-P11,34,M&M,Neton Vega,instrumentalness,0.00713,0,0.00149,TRUE
+G05-P11,42,TU TU TU,"Clave Especial, Edgardo Nuñez",liveness,0.477,0.0988,0.248,TRUE
+G05-P12,3,MÍRENME AHORA,Myke Towers,liveness,0.519,0.0988,0.248,TRUE
+G05-P12,10,BOOKER T,Bad Bunny,speechiness,0.37,0.044324999999999996,0.171,TRUE
+G05-P12,17,Balada,Gusttavo Lima,liveness,0.951,0.0988,0.248,TRUE
+G05-P12,18,Parte & Choke,"Jombriel, Alex Krack, Jøtta",speechiness,0.44,0.044324999999999996,0.171,TRUE
+G05-P12,25,Carta a Dios,Eladio Carrion,acousticness,0.96,0.0558,0.40975,TRUE
+G05-P12,26,Pa Jamaica (Remix),"El Alfa, Darell, Farruko, Big O, Myke Towers",liveness,0.692,0.0988,0.248,TRUE
+G05-P12,28,Parte & Choke (with Ryan Castro) - Remix,"Jombriel, Ryan Castro, Alex Krack",speechiness,0.44,0.044324999999999996,0.171,TRUE
+G05-P12,29,Dembow y Reggaeton,"El Alfa, Yandel, Myke Towers",instrumentalness,0.0168,0,0.00149,TRUE
+G05-P12,31,COMPETENCIA,Myke Towers,speechiness,0.419,0.044324999999999996,0.171,TRUE
+G05-P12,35,Y Que Fue?,Don Miguelo,instrumentalness,0.0165,0,0.00149,TRUE
+G05-P12,39,100 MILLONES,"Bad Bunny, Luar La L",speechiness,0.452,0.044324999999999996,0.171,TRUE
+G05-P12,41,PA QUE LO BAILES (BAILALO ROCKY),Lomiiel,speechiness,0.402,0.044324999999999996,0.171,TRUE
+G05-P12,49,Che Che,Chimbala,instrumentalness,0.0662,0,0.00149,TRUE
+G05-P13,2,Hawái,Maluma,speechiness,0.389,0.044324999999999996,0.171,TRUE
+G05-P13,3,Blanco,J Balvin,instrumentalness,0.00718,0,0.00149,TRUE
+G05-P13,4,Amarillo,J Balvin,instrumentalness,0.00534,0,0.00149,TRUE
+G05-P13,7,Verde,"J Balvin, Sky Rompiendo",instrumentalness,0.492,0,0.00149,TRUE
+G05-P13,12,Qué Pena,"Maluma, J Balvin",speechiness,0.364,0.044324999999999996,0.171,TRUE
+G05-P13,17,Safaera,"Bad Bunny, Jowell & Randy, Ñengo Flow",speechiness,0.379,0.044324999999999996,0.171,TRUE
+G05-P13,21,Negro,J Balvin,instrumentalness,0.196,0,0.00149,TRUE
+G05-P13,24,Candy,Plan B,liveness,0.529,0.0988,0.248,TRUE
+G05-P13,26,Mi Vecinita,Plan B,liveness,0.573,0.0988,0.248,TRUE
+G05-P13,30,Si No Le Contesto,Plan B,liveness,0.719,0.0988,0.248,TRUE
+G05-P13,34,MALAMENTE - Cap.1: Augurio,ROSALÍA,instrumentalness,0.0164,0,0.00149,TRUE
+G05-P13,42,Hooka,"Don Omar, Plan B",liveness,0.491,0.0988,0.248,TRUE
+G05-P13,43,Virtual Diva,Don Omar,liveness,0.754,0.0988,0.248,TRUE
+G05-P13,45,Salió El Sol,Don Omar,instrumentalness,0.00948,0,0.00149,TRUE
+G05-P13,47,Noche De Sexo,"Wisin & Yandel, Romeo Santos",liveness,0.493,0.0988,0.248,TRUE
+G05-P13,50,Hasta Abajo,Don Omar,instrumentalness,0.0208,0,0.00149,TRUE
+G05-P14,10,Free Your Mind,"Prospa, Cloonee, Sybil",instrumentalness,0.0198,0,0.00149,TRUE
+G05-P14,12,Feel Good Inc.,"Gorillaz, De La Soul",liveness,0.613,0.0988,0.248,TRUE
+G05-P14,13,Toxic,Britney Spears,instrumentalness,0.025,0,0.00149,TRUE
+G05-P14,14,The Less I Know The Better,Tame Impala,instrumentalness,0.00678,0,0.00149,TRUE
+G05-P14,19,Billie Jean,Michael Jackson,instrumentalness,0.0436,0,0.00149,TRUE
+G05-P14,20,Smooth Criminal - 2012 Remaster,Michael Jackson,instrumentalness,0.468,0,0.00149,TRUE
+G05-P14,22,Zombie - 2025 Remastered,The Cranberries,instrumentalness,0.00953,0,0.00149,TRUE
+G05-P14,25,"What Is Love - 7"" Mix",Haddaway,instrumentalness,0.0156,0,0.00149,TRUE
+G05-P14,28,In Da Club,50 Cent,speechiness,0.366,0.044324999999999996,0.171,TRUE
+G05-P14,29,Let Me Love You,"DJ Snake, Justin Bieber",tempo,199.892,94.065,135.82425,TRUE
+G05-P15,1,West Coast,Lana Del Rey,instrumentalness,0.0194,0,0.00149,TRUE
+G05-P15,4,Say Yes To Heaven,Lana Del Rey,instrumentalness,0.167,0,0.00149,TRUE
+G05-P15,5,Brooklyn Baby,Lana Del Rey,instrumentalness,0.00402,0,0.00149,TRUE
+G05-P15,7,Art Deco,Lana Del Rey,danceability,0.282,0.588,0.786,TRUE
+G05-P15,7,Art Deco,Lana Del Rey,instrumentalness,0.215,0,0.00149,TRUE
+G05-P15,9,Ultraviolence,Lana Del Rey,danceability,0.144,0.588,0.786,TRUE
+G05-P15,10,Stargirl Interlude,"The Weeknd, Lana Del Rey",instrumentalness,0.0923,0,0.00149,TRUE
+G05-P15,11,Video Games,Lana Del Rey,danceability,0.236,0.588,0.786,TRUE
+G05-P15,13,Streets,Doja Cat,instrumentalness,0.0382,0,0.00149,TRUE
+G05-P15,15,Yebba’s Heartbreak,"Drake, Yebba",acousticness,0.967,0.0558,0.40975,TRUE
+G05-P15,15,Yebba’s Heartbreak,"Drake, Yebba",energy,0.161,0.562,0.787,TRUE
+G05-P15,15,Yebba’s Heartbreak,"Drake, Yebba",instrumentalness,0.0381,0,0.00149,TRUE
+G05-P15,19,Unforgettable,"French Montana, Swae Lee",instrumentalness,0.0101,0,0.00149,TRUE
+G05-P15,24,ocean eyes,Billie Eilish,instrumentalness,0.0317,0,0.00149,TRUE
+G05-P15,31,Obsessed,Mariah Carey,liveness,0.826,0.0988,0.248,TRUE
+G05-P15,38,The Other Woman,Lana Del Rey,danceability,0.255,0.588,0.786,TRUE
+G05-P15,38,The Other Woman,Lana Del Rey,instrumentalness,0.248,0,0.00149,TRUE
+G05-P15,42,Stereo Love - Original,"Edward Maya, Vika Jigulina",instrumentalness,0.0218,0,0.00149,TRUE
+G05-P15,44,Girls Just Wanna Have Some,Chromatics,instrumentalness,0.116,0,0.00149,TRUE
+G05-P15,45,In This Darkness,Clara La San,loudness,-19.288,-7.9967500000000005,-4.80875,TRUE
+G05-P15,48,Like a Tattoo,Sade,energy,0.16,0.562,0.787,TRUE
+G05-P15,48,Like a Tattoo,Sade,loudness,-16.302,-7.9967500000000005,-4.80875,TRUE
+G05-P15,50,Cinnamon Girl,Lana Del Rey,instrumentalness,0.414,0,0.00149,TRUE
+G05-P16,1,EXCXSXS,Feid,speechiness,0.407,0.044324999999999996,0.171,TRUE
+G05-P16,20,BIG DREAMS,Ryan Castro,liveness,0.48,0.0988,0.248,TRUE
+G05-P17,3,Move,"Adam Port, Stryv, Keinemusik, Orso, Malachiii",instrumentalness,0.336,0,0.00149,TRUE
+G05-P17,4,Jamaican (Bam Bam),"HUGEL, SOLTO (FR)",instrumentalness,0.2,0,0.00149,TRUE
+G05-P17,6,You're in My System,TORYONTHEBEAT,instrumentalness,0.136,0,0.00149,TRUE
+G05-P17,7,Edge of Desire,"Jonas Blue, Malive",instrumentalness,0.827,0,0.00149,TRUE
+G05-P17,8,World Hold On (Children Of The Sky) - FISHER Rework,"Bob Sinclar, FISHER, Steve Edwards",instrumentalness,0.00579,0,0.00149,TRUE
+G05-P17,9,Yamore,"MoBlack, Salif Keita, Benja (NL), Franc Fala, Cesária Evora",instrumentalness,0.147,0,0.00149,TRUE
+G05-P17,10,Sing It Back (feat. Naila),"Ash, Naila",instrumentalness,0.0265,0,0.00149,TRUE
+G05-P17,11,So Many Times,"Gadjo, Alexandra Prince",instrumentalness,0.055,0,0.00149,TRUE
+G05-P17,16,Free Your Mind,"Prospa, Cloonee, Sybil",instrumentalness,0.0198,0,0.00149,TRUE
+G05-P17,19,The Rapture Pt.III,"&ME, Black Coffee, Keinemusik",instrumentalness,0.86,0,0.00149,TRUE
+G05-P17,20,I Adore You (feat. Daecolm),"HUGEL, Topic, Arash, Daecolm",instrumentalness,0.00538,0,0.00149,TRUE
+G05-P17,21,Sauti,"Francis Mercier, Faul & Wad, African Children's Choir",instrumentalness,0.253,0,0.00149,TRUE
+G05-P17,24,Push The Feeling On - Mk Dub Revisited Edit,"Nightcrawlers, MK",loudness,-13.108,-7.9967500000000005,-4.80875,TRUE
+G05-P17,30,Paradise,dentist,instrumentalness,0.787,0,0.00149,TRUE
+G05-P17,30,Paradise,dentist,loudness,-12.868,-7.9967500000000005,-4.80875,TRUE
+G05-P17,34,Positions,"Stryv, Malachiii, Adam Port",instrumentalness,0.484,0,0.00149,TRUE
+G05-P17,37,Homeless,Mr. Belt & Wezol,instrumentalness,0.114,0,0.00149,TRUE
+G05-P17,38,Move Your Body,"Marshall Jefferson, Solardo",instrumentalness,0.199,0,0.00149,TRUE
+G05-P17,38,Move Your Body,"Marshall Jefferson, Solardo",liveness,0.509,0.0988,0.248,TRUE
+G05-P17,40,Lady Love,"Oden & Fatzo, Camden Cox",instrumentalness,0.0198,0,0.00149,TRUE
+G05-P17,44,Missing - Todd Terry Club Mix,"Everything But The Girl, Todd Terry",instrumentalness,0.0864,0,0.00149,TRUE
+G05-P17,48,Say Goodbye,"LOSTBOYJAY, Billy Raffoul",instrumentalness,0.0262,0,0.00149,TRUE
+G05-P17,49,Young World,"A.D.O.R., Smokey Bubblin' B",instrumentalness,0.0129,0,0.00149,TRUE
+G05-P17,49,Young World,"A.D.O.R., Smokey Bubblin' B",speechiness,0.434,0.044324999999999996,0.171,TRUE
+G05-P18,6,Come Down,Anderson .Paak,instrumentalness,0.0151,0,0.00149,TRUE
+G05-P18,16,BOOKER T,Bad Bunny,speechiness,0.37,0.044324999999999996,0.171,TRUE
+G05-P18,19,Surf,Mac Miller,energy,0.182,0.562,0.787,TRUE
+G05-P18,19,Surf,Mac Miller,instrumentalness,0.0706,0,0.00149,TRUE
+G05-P18,19,Surf,Mac Miller,loudness,-13.066,-7.9967500000000005,-4.80875,TRUE
+G05-P18,20,Stay,Mac Miller,liveness,0.641,0.0988,0.248,TRUE
+G05-P18,21,What's the Use?,Mac Miller,instrumentalness,0.00989,0,0.00149,TRUE
+G05-P18,24,Dean Town,Vulfpeck,instrumentalness,0.887,0,0.00149,TRUE
+G05-P18,26,Blue World,Mac Miller,speechiness,0.419,0.044324999999999996,0.171,TRUE
+G05-P18,28,"I'll Go Crazy - Live At The Apollo Theater, 1962",James Brown,liveness,0.551,0.0988,0.248,TRUE
+G05-P18,31,Ladders,Mac Miller,instrumentalness,0.00531,0,0.00149,TRUE
+G05-P18,33,Soulmate,Mac Miller,speechiness,0.512,0.044324999999999996,0.171,TRUE
+G05-P18,34,Woods,Mac Miller,instrumentalness,0.206,0,0.00149,TRUE
+G05-P18,35,Jordan,Ryan Castro,speechiness,0.452,0.044324999999999996,0.171,TRUE
+G05-P18,36,Do Not Disturb,Drake,speechiness,0.45,0.044324999999999996,0.171,TRUE
+G05-P18,37,No Long Talk,"Drake, Giggs",liveness,0.533,0.0988,0.248,TRUE
+G05-P18,38,Passionfruit,Drake,instrumentalness,0.085,0,0.00149,TRUE
+G05-P18,39,Sangre en el Pool Party,"Crudo Means Raw, Juan Gabriel Quintero Tanga",speechiness,0.391,0.044324999999999996,0.171,TRUE
+G05-P18,40,No Te Preocupes por Mí,"Crudo Means Raw, Lianna, Manas, Vic Deal",liveness,0.499,0.0988,0.248,TRUE
+G05-P18,42,A Mí,Rels B,instrumentalness,0.0713,0,0.00149,TRUE
+G05-P18,45,Life Is Good (feat. Drake),"Future, Drake",speechiness,0.481,0.044324999999999996,0.171,TRUE
+G05-P18,46,Machu Picchu,The Strokes,instrumentalness,0.097,0,0.00149,TRUE
+G05-P19,2,No More Pain,2Pac,instrumentalness,0.0788,0,0.00149,TRUE
+G05-P19,5,Who Shot Ya? - 2005 Remaster,The Notorious B.I.G.,liveness,0.494,0.0988,0.248,TRUE
+G05-P19,11,Real Muthaphuckkin' G's,Eazy-E,liveness,0.65,0.0988,0.248,TRUE
+G05-P19,16,C.R.E.A.M. (Cash Rules Everything Around Me),Wu-Tang Clan,instrumentalness,0.00958,0,0.00149,TRUE
+G05-P19,16,C.R.E.A.M. (Cash Rules Everything Around Me),Wu-Tang Clan,speechiness,0.387,0.044324999999999996,0.171,TRUE
+G05-P19,22,In Da Club,50 Cent,speechiness,0.366,0.044324999999999996,0.171,TRUE
+G05-P19,26,Who Am I (What's My Name)?,Snoop Dogg,liveness,0.559,0.0988,0.248,TRUE
+G05-P19,32,Insane in the Brain,Cypress Hill,instrumentalness,0.186,0,0.00149,TRUE
+G05-P19,38,It Takes Scoop (feat. DJ Kool),"Fatman Scoop, DJ Kool",liveness,0.972,0.0988,0.248,TRUE
+G05-P19,44,8 Ball - Remix,N.W.A.,liveness,0.804,0.0988,0.248,TRUE
+G05-P19,44,8 Ball - Remix,N.W.A.,speechiness,0.386,0.044324999999999996,0.171,TRUE
+G05-P19,45,Old School,2Pac,instrumentalness,0.00381,0,0.00149,TRUE
+G05-P19,48,Many Men (Wish Death),50 Cent,speechiness,0.384,0.044324999999999996,0.171,TRUE
+G05-P19,50,Killing Me Softly With His Song,"Fugees, Ms. Lauryn Hill",liveness,0.562,0.0988,0.248,TRUE
+G05-P19,50,Killing Me Softly With His Song,"Fugees, Ms. Lauryn Hill",loudness,-17.125,-7.9967500000000005,-4.80875,TRUE
+G05-P20,4,Gangsters En La Disco,"Pirlo, Ovi, Blessd",speechiness,0.535,0.044324999999999996,0.171,TRUE
+G05-P20,6,DIFERENTE,"Blessd, Nicki Nicole, The Rudeboyz",liveness,0.651,0.0988,0.248,TRUE
+G05-P20,10,1 of 1,"Maluma, Blessd",liveness,0.507,0.0988,0.248,TRUE
+G05-P20,24,CONDENADO AL EXITO II,Blessd,liveness,0.629,0.0988,0.248,TRUE
+G05-P20,34,1000MPH (feat. Pirlo),"Juliito, Pirlo, The Essence",speechiness,0.423,0.044324999999999996,0.171,TRUE
+G05-P20,36,SISAS NADA (feat. Kris R.) - Remix,"TURY, Ryan Castro, Blessd, Kris R.",liveness,0.94,0.0988,0.248,TRUE
+G05-P20,42,WYA REMIX BLACK AND YELLOW (feat. Pirlo),"J Abdiel, Anuel AA, Blessd, iZaak, Pirlo",liveness,0.604,0.0988,0.248,TRUE
+G05-P21,3,Mr. Kill Myself,Sewerslvt,danceability,0.191,0.588,0.786,TRUE
+G05-P21,3,Mr. Kill Myself,Sewerslvt,instrumentalness,0.901,0,0.00149,TRUE
+G05-P21,4,E t h e r e a l,TOKYOPILL,instrumentalness,0.185,0,0.00149,TRUE
+G05-P21,7,FINAL FANTASY,black balloons,instrumentalness,0.639,0,0.00149,TRUE
+G05-P21,8,EMERALD HANDS,black balloons,instrumentalness,0.246,0,0.00149,TRUE
+G05-P21,10,Dreamer,Goreshit,instrumentalness,0.79,0,0.00149,TRUE
+G05-P21,10,Dreamer,Goreshit,liveness,0.643,0.0988,0.248,TRUE
+G05-P21,11,Level Select,Pizza Hotline,instrumentalness,0.9,0,0.00149,TRUE
+G05-P21,12,save file 2,"optic core, shamana",instrumentalness,0.843,0,0.00149,TRUE
+G05-P21,12,save file 2,"optic core, shamana",loudness,-14.75,-7.9967500000000005,-4.80875,TRUE
+G05-P21,14,mirror/uoıxǝןɟǝɹ,Xxtarlit⚸,instrumentalness,0.894,0,0.00149,TRUE
+G05-P21,17,EARTHBOUND,black balloons,instrumentalness,0.046,0,0.00149,TRUE
+G05-P21,18,Final wish,ooxygen,instrumentalness,0.927,0,0.00149,TRUE
+G05-P21,19,CODE,Nedaj,instrumentalness,0.607,0,0.00149,TRUE
+G05-P21,20,Jpeg,Nedaj,instrumentalness,0.935,0,0.00149,TRUE
+G05-P21,20,Jpeg,Nedaj,liveness,0.632,0.0988,0.248,TRUE
+G05-P21,22,blooming,snafu,danceability,0.205,0.588,0.786,TRUE
+G05-P21,22,blooming,snafu,instrumentalness,0.884,0,0.00149,TRUE
+G05-P21,23,Break This The Breaking Point 2,"Vertigoaway, Schizoscriptures",instrumentalness,0.755,0,0.00149,TRUE
+G05-P21,24,exactly nothing,Rory in early 20s,instrumentalness,0.0455,0,0.00149,TRUE
+G05-P21,26,BLOOD X,SAGEISKAMI,instrumentalness,0.701,0,0.00149,TRUE
+G05-P21,27,143 ways to lose urself,usedcvnt,instrumentalness,0.927,0,0.00149,TRUE
+G05-P21,28,Is your online persona an untamed unfiltered version of yourself?,Pisca,instrumentalness,0.725,0,0.00149,TRUE
+G05-P21,29,Fuji,Nedaj,instrumentalness,0.93,0,0.00149,TRUE
+G05-P21,33,decomposition,aak3,instrumentalness,0.802,0,0.00149,TRUE
+G05-P21,34,Amethyst Sex Magick,Windowshopping,instrumentalness,0.869,0,0.00149,TRUE
+G05-P21,36,'BIMMER',Passing Currents,instrumentalness,0.813,0,0.00149,TRUE
+G05-P21,36,'BIMMER',Passing Currents,loudness,-17.269,-7.9967500000000005,-4.80875,TRUE
+G05-P21,37,Fantazumu,Xxtarlit⚸,instrumentalness,0.941,0,0.00149,TRUE
+G05-P21,37,Fantazumu,Xxtarlit⚸,loudness,-13.965,-7.9967500000000005,-4.80875,TRUE
+G05-P21,38,My Final Wish,Eden FM,instrumentalness,0.636,0,0.00149,TRUE
+G05-P21,38,My Final Wish,Eden FM,loudness,-15.698,-7.9967500000000005,-4.80875,TRUE
+G05-P21,39,Buffalo,Jeron Braxton,instrumentalness,0.846,0,0.00149,TRUE
+G05-P21,41,let me be your fantasy,Ангелочек,instrumentalness,0.792,0,0.00149,TRUE
+G05-P21,42,Blacklight,Sewerslvt,instrumentalness,0.924,0,0.00149,TRUE
+G05-P21,42,Blacklight,Sewerslvt,speechiness,0.411,0.044324999999999996,0.171,TRUE
+G05-P21,43,Ruined Snowy Day,Sewerslvt,instrumentalness,0.93,0,0.00149,TRUE
+G05-P21,44,Acid 3D,TOKYOPILL,instrumentalness,0.566,0,0.00149,TRUE
+G05-P21,45,Antidepressant,Sewerslvt,instrumentalness,0.0288,0,0.00149,TRUE
+G05-P21,45,Antidepressant,Sewerslvt,speechiness,0.395,0.044324999999999996,0.171,TRUE
+G05-P21,47,edge,mikura,instrumentalness,0.954,0,0.00149,TRUE
+G05-P21,50,death exists?,Rory in early 20s,danceability,0.254,0.588,0.786,TRUE
+G05-P21,50,death exists?,Rory in early 20s,instrumentalness,0.804,0,0.00149,TRUE
+G05-P22,1,Todo Lo Bueno Tarda,Alcolirykoz,liveness,0.546,0.0988,0.248,TRUE
+G05-P22,2,El Tour de Sing Sing,"Alcolirykoz, ToteKing",liveness,0.542,0.0988,0.248,TRUE
+G05-P22,3,Piñata en el 301,Alcolirykoz,speechiness,0.386,0.044324999999999996,0.171,TRUE
+G05-P22,6,Tom Solle,"Zof Ziro, ZetaZeta",speechiness,0.402,0.044324999999999996,0.171,TRUE
+G05-P22,7,Tráteme Suave - Bonus Track,"Zof Ziro, ZetaZeta",speechiness,0.48,0.044324999999999996,0.171,TRUE
+G05-P22,8,Fatality,"Zof Ziro, ZetaZeta",speechiness,0.419,0.044324999999999996,0.171,TRUE
+G05-P22,10,Síndrome de Estocolmo,"Zof Ziro, ZetaZeta, Gambeta",liveness,0.817,0.0988,0.248,TRUE
+G05-P22,10,Síndrome de Estocolmo,"Zof Ziro, ZetaZeta, Gambeta",loudness,-13.299,-7.9967500000000005,-4.80875,TRUE
+G05-P22,10,Síndrome de Estocolmo,"Zof Ziro, ZetaZeta, Gambeta",speechiness,0.441,0.044324999999999996,0.171,TRUE
+G05-P22,12,De Pe a Pa,Granuja,speechiness,0.375,0.044324999999999996,0.171,TRUE
+G05-P22,19,Magia Negra,"Doble Porcion, Métricas Frías, Mañas Ru-Fino",loudness,-12.799,-7.9967500000000005,-4.80875,TRUE
+G05-P22,19,Magia Negra,"Doble Porcion, Métricas Frías, Mañas Ru-Fino",speechiness,0.364,0.044324999999999996,0.171,TRUE
+G05-P22,20,Ak 47,"Granuja, Rapiphero",instrumentalness,0.00531,0,0.00149,TRUE
+G05-P22,22,Mango Biche,Granuja,speechiness,0.411,0.044324999999999996,0.171,TRUE
+G05-P22,23,Benny Blanco,Crudo Means Raw,liveness,0.527,0.0988,0.248,TRUE
+G05-P22,27,Sangre en el Pool Party,"Crudo Means Raw, Juan Gabriel Quintero Tanga",speechiness,0.391,0.044324999999999996,0.171,TRUE
+G05-P22,28,No Te Preocupes por Mí,"Crudo Means Raw, Lianna, Manas, Vic Deal",liveness,0.499,0.0988,0.248,TRUE
+G05-P22,31,Antes del Meridiano,Alcolirykoz,liveness,0.766,0.0988,0.248,TRUE
+G05-P22,33,La Ley del Bandido,"ZetaZeta, Granuja",speechiness,0.662,0.044324999999999996,0.171,TRUE
+G05-P22,34,Saturnalia,"Buhodermia 夜, Noritsu",instrumentalness,0.00776,0,0.00149,TRUE
+G05-P22,47,Cerbero,Noiseferatu,speechiness,0.416,0.044324999999999996,0.171,TRUE
+G05-P22,50,Papele$,Noiseferatu,speechiness,0.412,0.044324999999999996,0.171,TRUE
+G05-P23,4,Pétalo De Sal (feat. Marlango),"Fito Paez, Marlango",liveness,0.94,0.0988,0.248,TRUE
+G05-P23,8,Siempre me quedará,Bebe,instrumentalness,0.00552,0,0.00149,TRUE
+G05-P23,11,Tu Recuerdo (feat. Chambao & Tommy Torres) - MTV Unplugged Version,"Ricky Martin, Chambao, Tommy Torres",liveness,0.712,0.0988,0.248,TRUE
+G05-P23,12,Mi soledad y yo,Alejandro Sanz,danceability,0.281,0.588,0.786,TRUE
+G05-P23,18,Rolling in the Deep - Live,Linkin Park,liveness,0.76,0.0988,0.248,TRUE
+G05-P23,18,Rolling in the Deep - Live,Linkin Park,loudness,-13.266,-7.9967500000000005,-4.80875,TRUE
+G05-P23,31,Te Busco,Celia Cruz,energy,0.193,0.562,0.787,TRUE
+G05-P23,31,Te Busco,Celia Cruz,loudness,-16.238,-7.9967500000000005,-4.80875,TRUE
+G05-P23,35,Paloma,Andrés Calamaro,danceability,0.233,0.588,0.786,TRUE
+G05-P24,4,Delincuente,"Tokischa, Anuel AA, Ñengo Flow",instrumentalness,0.025,0,0.00149,TRUE
+G05-P24,10,Coqueta,"Ms Nina, Kabasaki",instrumentalness,0.179,0,0.00149,TRUE
+G05-P24,14,"Villano Antillano: Bzrp Music Sessions, Vol. 51/66","Bizarrap, Villano Antillano",instrumentalness,0.00417,0,0.00149,TRUE
+G05-P24,14,"Villano Antillano: Bzrp Music Sessions, Vol. 51/66","Bizarrap, Villano Antillano",liveness,0.628,0.0988,0.248,TRUE
+G05-P24,15,"Nathy Peluso: Bzrp Music Sessions, Vol. 36/66","Bizarrap, NATHY PELUSO",speechiness,0.405,0.044324999999999996,0.171,TRUE
+G05-P24,17,Resaca,"Ms Nina, King Dou Dou",instrumentalness,0.22,0,0.00149,TRUE
+G05-P24,18,KÁRMIKA,"KAROL G, Bad Gyal, Sean Paul",speechiness,0.386,0.044324999999999996,0.171,TRUE
+G05-P24,21,LA COMBI VERSACE,"ROSALÍA, Tokischa",speechiness,0.522,0.044324999999999996,0.171,TRUE
+G05-P24,22,SAOKO,ROSALÍA,liveness,0.497,0.0988,0.248,TRUE
+G05-P24,28,Riri,Young Miko,liveness,0.479,0.0988,0.248,TRUE
+G05-P24,32,mañana,"Tainy, Young Miko, The Marías",instrumentalness,0.0277,0,0.00149,TRUE
+G05-P24,32,mañana,"Tainy, Young Miko, The Marías",liveness,0.671,0.0988,0.248,TRUE
+G05-P24,37,Yo Tengo un Novio,Villano Antillano,instrumentalness,0.399,0,0.00149,TRUE
+G05-P24,38,Culo,Villano Antillano,speechiness,0.372,0.044324999999999996,0.171,TRUE
+G05-P24,44,GATÚBELA,"KAROL G, Maldy",speechiness,0.386,0.044324999999999996,0.171,TRUE
+G05-P24,46,Guess featuring billie eilish,"Charli xcx, Billie Eilish",instrumentalness,0.206,0,0.00149,TRUE
+G05-P25,3,Jugo De Piña,El Super Show De Los Vaskez,instrumentalness,0.0541,0,0.00149,TRUE
+G05-P25,4,Lucerito,Gabriel Mesa,instrumentalness,0.396,0,0.00149,TRUE
+G05-P25,9,Cumbia Sampuesana,Aniceto Molina,instrumentalness,0.0264,0,0.00149,TRUE
+G05-P25,12,Zúmbalo,Los Melódicos,instrumentalness,0.00473,0,0.00149,TRUE
+G05-P25,14,Yo Quiero Verla Esta Noche,"Victor Pineiro, Los Melódicos",instrumentalness,0.166,0,0.00149,TRUE
+G05-P25,14,Yo Quiero Verla Esta Noche,"Victor Pineiro, Los Melódicos",loudness,-14.144,-7.9967500000000005,-4.80875,TRUE
+G05-P25,16,Dame Cantinero,Los Blanco,tempo,199.025,94.065,135.82425,TRUE
+G05-P25,17,Cumbia de mi Tierra,Los Blanco,instrumentalness,0.00583,0,0.00149,TRUE
+G05-P25,17,Cumbia de mi Tierra,Los Blanco,loudness,-14.888,-7.9967500000000005,-4.80875,TRUE
+G05-P25,34,Por Las Buenas,Billo's Caracas Boys,tempo,201.353,94.065,135.82425,TRUE
+G05-P26,1,Porcelain,The Agnes Circle,instrumentalness,0.633,0,0.00149,TRUE
+G05-P26,3,Avoiding The Light,Buzz Kull,instrumentalness,0.0113,0,0.00149,TRUE
+G05-P26,4,Alcoolémie,Blind Delon,instrumentalness,0.157,0,0.00149,TRUE
+G05-P26,5,Lesson One,Figure Study,instrumentalness,0.0151,0,0.00149,TRUE
+G05-P26,6,Elle,Blind Delon,instrumentalness,0.842,0,0.00149,TRUE
+G05-P26,8,Στο Σκοτάδι - In the Darkness,Selofan,instrumentalness,0.758,0,0.00149,TRUE
+G05-P26,9,Covergirl,The Actor,instrumentalness,0.561,0,0.00149,TRUE
+G05-P26,11,Doron Doron,Martin Dupont,instrumentalness,0.226,0,0.00149,TRUE
+G05-P26,12,Native State,Kontravoid,instrumentalness,0.388,0,0.00149,TRUE
+G05-P26,13,Destination,Buzz Kull,instrumentalness,0.461,0,0.00149,TRUE
+G05-P26,15,He Sabine,Guyer's Connection,instrumentalness,0.0495,0,0.00149,TRUE
+G05-P26,18,Jazz Suite No. 2: VI. Waltz 2,Dmitri Shostakovich,acousticness,0.976,0.0558,0.40975,TRUE
+G05-P26,18,Jazz Suite No. 2: VI. Waltz 2,Dmitri Shostakovich,danceability,0.185,0.588,0.786,TRUE
+G05-P26,18,Jazz Suite No. 2: VI. Waltz 2,Dmitri Shostakovich,energy,0.212,0.562,0.787,TRUE
+G05-P26,18,Jazz Suite No. 2: VI. Waltz 2,Dmitri Shostakovich,instrumentalness,0.89,0,0.00149,TRUE
+G05-P26,18,Jazz Suite No. 2: VI. Waltz 2,Dmitri Shostakovich,loudness,-15.771,-7.9967500000000005,-4.80875,TRUE
+G05-P26,19,Don't Call My Name,Skinshape,instrumentalness,0.74,0,0.00149,TRUE
+G05-P26,20,Whatcha Gonna Do,The Valdons,instrumentalness,0.179,0,0.00149,TRUE
+G05-P26,21,"Paint It, Black",The Rolling Stones,instrumentalness,0.00434,0,0.00149,TRUE
+G05-P26,22,Time in a Bottle,Jim Croce,energy,0.157,0.562,0.787,TRUE
+G05-P26,22,Time in a Bottle,Jim Croce,loudness,-16.838,-7.9967500000000005,-4.80875,TRUE
+G05-P26,23,Un Nuevo Amor,Trio Los Jaibos,loudness,-16.638,-7.9967500000000005,-4.80875,TRUE
+G05-P26,30,Stayin' Alive,Bee Gees,instrumentalness,0.00871,0,0.00149,TRUE
+G05-P27,1,Butterfly,UMI,loudness,-14.457,-7.9967500000000005,-4.80875,TRUE
+G05-P27,3,Traingazing,"Sam Wills, Honey Mooncie",instrumentalness,0.00536,0,0.00149,TRUE
+G05-P27,4,Violet,Daniel Caesar,instrumentalness,0.00548,0,0.00149,TRUE
+G05-P27,5,Flight 99,"Ta-ku, Please Wait, matt mcwaters, Masego",instrumentalness,0.0317,0,0.00149,TRUE
+G05-P27,6,Went Away,The Maccabees,instrumentalness,0.0709,0,0.00149,TRUE
+G05-P27,9,Caminito,Bomba Estéreo,instrumentalness,0.919,0,0.00149,TRUE
+G05-P27,10,A Thing For Me,"Metronomy, Breakbot",instrumentalness,0.0172,0,0.00149,TRUE
+G05-P27,11,Fingerprints,Hiatus Kaiyote,instrumentalness,0.0466,0,0.00149,TRUE
+G05-P27,15,Si Me Voy (with The Marías),"Cuco, The Marías",instrumentalness,0.172,0,0.00149,TRUE
+G05-P27,17,LA Hex,The Kills,instrumentalness,0.0106,0,0.00149,TRUE
+G05-P27,18,Dunes,Alabama Shakes,instrumentalness,0.0201,0,0.00149,TRUE
+G05-P27,19,Funky Fiesta,"Rawayana, Cheo",instrumentalness,0.0201,0,0.00149,TRUE
+G05-P27,21,Lastimame,Azul de Viena,instrumentalness,0.076,0,0.00149,TRUE
+G05-P27,22,El Brillo de Tu Ausencia,Azul de Viena,instrumentalness,0.617,0,0.00149,TRUE
+G05-P27,23,"Si sobrevivo, nos vemos mañana","AKA Matador, Dromedarios Mágicos",instrumentalness,0.0788,0,0.00149,TRUE
+G05-P27,25,Loading,James Blake,instrumentalness,0.129,0,0.00149,TRUE
+G05-P27,26,Cortes Modernos,CLUBZ,instrumentalness,0.771,0,0.00149,TRUE
+G05-P27,27,Popscuro,CLUBZ,instrumentalness,0.684,0,0.00149,TRUE
+G05-P27,28,Dejar de Fumar,Nicolás y los Fumadores,instrumentalness,0.12,0,0.00149,TRUE
+G05-P27,29,Visions of You,LEISURE,instrumentalness,0.705,0,0.00149,TRUE
+G05-P27,30,All the Good Times Never Die,"LEISURE, Night Tapes",instrumentalness,0.173,0,0.00149,TRUE
+G05-P28,2,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,instrumentalness,0.00899,0,0.00149,TRUE
+G05-P28,4,Corny,Rema,instrumentalness,0.0911,0,0.00149,TRUE
+G05-P28,5,Yamore,"MoBlack, Salif Keita, Benja (NL), Franc Fala, Cesária Evora",instrumentalness,0.147,0,0.00149,TRUE
+G05-P28,7,Move,"Adam Port, Stryv, Keinemusik, Orso, Malachiii",instrumentalness,0.336,0,0.00149,TRUE
+G05-P28,10,Pra Nao Dizer,"HUGEL, Jude & Frank",instrumentalness,0.0613,0,0.00149,TRUE
+G05-P28,14,EoO,Bad Bunny,instrumentalness,0.859,0,0.00149,TRUE
+G05-P28,14,EoO,Bad Bunny,loudness,-29.598,-7.9967500000000005,-4.80875,TRUE
+G05-P29,14,Sorbet,Kelela,energy,0.192,0.562,0.787,TRUE
+G05-P29,14,Sorbet,Kelela,instrumentalness,0.0458,0,0.00149,TRUE
+G05-P29,14,Sorbet,Kelela,loudness,-16.996,-7.9967500000000005,-4.80875,TRUE
+G05-P29,19,"Mind Loaded (feat. Caroline Polachek, Lorde & Mustafa)","Blood Orange, Caroline Polachek, Lorde, Mustafa",instrumentalness,0.0311,0,0.00149,TRUE
+G05-P29,21,Eusexua,FKA twigs,instrumentalness,0.162,0,0.00149,TRUE
+G05-P29,21,Eusexua,FKA twigs,loudness,-14.292,-7.9967500000000005,-4.80875,TRUE
+G05-P29,26,Movies,Weyes Blood,danceability,0.086,0.588,0.786,TRUE
+G05-P29,26,Movies,Weyes Blood,instrumentalness,0.404,0,0.00149,TRUE
+G05-P30,1,Scary Love,The Neighbourhood,instrumentalness,0.0529,0,0.00149,TRUE
+G05-P30,2,Stuck with Me,The Neighbourhood,instrumentalness,0.014,0,0.00149,TRUE
+G05-P30,3,Nervous,The Neighbourhood,instrumentalness,0.165,0,0.00149,TRUE
+G05-P30,4,Afraid,The Neighbourhood,instrumentalness,0.309,0,0.00149,TRUE
+G05-P30,5,I Feel Like I'm Drowning,Two Feet,instrumentalness,0.00422,0,0.00149,TRUE
+G05-P30,6,Sweater Weather,The Neighbourhood,instrumentalness,0.0177,0,0.00149,TRUE
+G05-P30,7,W.D.Y.W.F.M?,The Neighbourhood,instrumentalness,0.00851,0,0.00149,TRUE
+G05-P30,8,Daddy Issues,The Neighbourhood,instrumentalness,0.149,0,0.00149,TRUE
+G05-P30,10,You?,Two Feet,instrumentalness,0.0283,0,0.00149,TRUE
+G05-P30,12,Pretty Boy,The Neighbourhood,instrumentalness,0.0453,0,0.00149,TRUE
+G05-P30,14,Devil's Advocate,The Neighbourhood,instrumentalness,0.139,0,0.00149,TRUE
+G05-P30,14,Devil's Advocate,The Neighbourhood,liveness,0.508,0.0988,0.248,TRUE
+G05-P30,17,BBY,Two Feet,instrumentalness,0.491,0,0.00149,TRUE
+G05-P30,18,Maria,Two Feet,instrumentalness,0.147,0,0.00149,TRUE
+G05-P30,22,Apocalypse,Cigarettes After Sex,instrumentalness,0.566,0,0.00149,TRUE
+G05-P30,23,Sweet,Cigarettes After Sex,instrumentalness,0.761,0,0.00149,TRUE
+G05-P30,27,Devil,Two Feet,instrumentalness,0.199,0,0.00149,TRUE
+G05-P30,29,Tonight You Are Mine,The Technicolors,instrumentalness,0.00569,0,0.00149,TRUE
+G05-P30,32,Woman,Harry Styles,instrumentalness,0.0038,0,0.00149,TRUE
+G05-P30,36,Cherry Flavoured,The Neighbourhood,instrumentalness,0.0105,0,0.00149,TRUE
+G05-P30,37,lost cause// (feat. Jesse),"KennyHoopla, Jesse®",instrumentalness,0.0711,0,0.00149,TRUE
+G05-P30,38,After Dark,Mr.Kitty,instrumentalness,0.266,0,0.00149,TRUE
+G05-P30,39,She,Harry Styles,instrumentalness,0.371,0,0.00149,TRUE
+G05-P30,46,Play The Part,Two Feet,instrumentalness,0.948,0,0.00149,TRUE
+G05-P30,48,You Say,Two Feet,instrumentalness,0.682,0,0.00149,TRUE

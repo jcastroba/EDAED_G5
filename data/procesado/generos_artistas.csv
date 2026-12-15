@@ -1,0 +1,524 @@
+artista_principal,mb_nombre,mb_score,pais_artista,mb_etiquetas,coincide,lastfm_etiquetas,etiquetas,fuente_genero,genero,familia_genero
+Clarent,Clarent,100,PR,,TRUE,NA,NA,NA,NA,NA
+iZaak,iZaak,100,PR,reggaeton,TRUE,NA,reggaeton,musicbrainz,reggaeton,Urbano latino
+Los Ballers,Los Ballers,100,NA,,TRUE,NA,NA,NA,NA,NA
+Dei V,Dei V,100,NA,reggaeton,TRUE,NA,reggaeton,musicbrainz,reggaeton,Urbano latino
+ROA,Roa,100,KR,k-pop,TRUE,NA,k-pop,musicbrainz,k-pop,Pop asiático
+Yan Block,Yan Block,100,NA,,TRUE,NA,NA,NA,NA,NA
+Midnvght,Midnvght,100,PR,,TRUE,NA,NA,NA,NA,NA
+TRM Ent.,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+SOMBRA PR,SOMBRA PR,100,NA,,TRUE,NA,NA,NA,NA,NA
+J Abdiel,J Abdiel,100,NA,,TRUE,NA,NA,NA,NA,NA
+Hades66,Hades66,100,NA,,TRUE,NA,NA,NA,NA,NA
+YOVNGCHIMI,YOVNGCHIMI,100,NA,,TRUE,NA,NA,NA,NA,NA
+Luar La L,Luar la L,100,NA,latin;reggaeton;trap latino,TRUE,NA,latin;reggaeton;trap latino,musicbrainz,latin,Latino (otros)
+Bad Bunny,Bad Bunny,100,PR,reggaeton;trap latino;latin;latin trap;hip hop;pop;spanish;english;latin urban,TRUE,NA,reggaeton;trap latino;latin;latin trap;hip hop;pop;spanish;english;latin urban,musicbrainz,reggaeton,Urbano latino
+Anuel AA,Anuel AA,100,PR,trap latino;latin;reggaeton,TRUE,NA,trap latino;latin;reggaeton,musicbrainz,trap latino,Urbano latino
+JHAYCO,JHAYCO,100,PR,reggaeton;hip hop;trap latino;latin,TRUE,NA,reggaeton;hip hop;trap latino;latin,musicbrainz,reggaeton,Urbano latino
+Kris R.,Kris R.,100,CO,trap;latin trap;trap latino;detroit trap;trap colombiano,TRUE,NA,trap;latin trap;trap latino;detroit trap;trap colombiano,musicbrainz,trap,Rap y hip hop
+Doble Porcion,Doble Porción,100,CO,,TRUE,NA,NA,NA,NA,NA
+Mora,Mora Träsk,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Mañas Ru-Fino,Mañas Ru-Fino,100,CO,,TRUE,NA,NA,NA,NA,NA
+Trueno,Trueno,100,AR,trap latino,TRUE,NA,trap latino,musicbrainz,trap latino,Urbano latino
+Kidd Keo,Kidd Keo,100,ES,,TRUE,NA,NA,NA,NA,NA
+Rels B,Rels B,100,ES,,TRUE,NA,NA,NA,NA,NA
+Blessd,Blessd,100,CO,reggaeton;trap;latin,TRUE,NA,reggaeton;trap;latin,musicbrainz,reggaeton,Urbano latino
+Rauw Alejandro,Rauw Alejandro,100,PR,latin urban;latin;hip hop;reggaeton;trap latino,TRUE,NA,latin urban;latin;hip hop;reggaeton;trap latino,musicbrainz,latin urban,Urbano latino
+Lockbnja,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Tainy,Tainy,100,PR,reggaeton;latin;latin urban;spanish;english,TRUE,NA,reggaeton;latin;latin urban;spanish;english,musicbrainz,reggaeton,Urbano latino
+Omar Courtz,Omar Courtz,100,PR,reggaeton;trap latino,TRUE,NA,reggaeton;trap latino,musicbrainz,reggaeton,Urbano latino
+Métricas Frías,Métricas Frías,100,CO,,TRUE,NA,NA,NA,NA,NA
+Andrés Cepeda,Andrés Cepeda,100,CO,latin;latin pop;singer-songwriter,TRUE,NA,latin;latin pop;singer-songwriter,musicbrainz,latin,Latino (otros)
+Maluma,Maluma,100,CO,reggaeton;latin;latin urban;latin pop;trap latino;spanish;pop rock;english;urbano;trap music;urbano latino;urbano music,TRUE,NA,reggaeton;latin;latin urban;latin pop;trap latino;spanish;pop rock;english;urbano;trap music;urbano latino;urbano music,musicbrainz,reggaeton,Urbano latino
+Feid,Feid,100,CO,reggaeton;latin urban;latin;trap latino,TRUE,NA,reggaeton;latin urban;latin;trap latino,musicbrainz,reggaeton,Urbano latino
+RÜFÜS DU SOL,RÜFÜS DU SOL,100,AU,alternative dance;house;dance-pop;edm;dance;indie electronic;electronic;pop;electro;deep house;electronica;indie dance;progressive house;indietronica;melodic techno;melodic house,TRUE,NA,alternative dance;house;dance-pop;edm;dance;indie electronic;electronic;pop;electro;deep house;electronica;indie dance;progressive house;indietronica;melodic techno;melodic house,musicbrainz,alternative dance,Electrónica
+Bob Sinclar,Bob Sinclar,100,FR,house;electro house;french house;dance-pop;hip house;funky house;singstimme;discjockey;musikproduzent;electronic;dance and electronica,TRUE,NA,house;electro house;french house;dance-pop;hip house;funky house;singstimme;discjockey;musikproduzent;electronic;dance and electronica,musicbrainz,house,Electrónica
+Adam Port,Adam Port,100,NA,house,TRUE,NA,house,musicbrainz,house,Electrónica
+Nu,Ñu,100,ES,progressive rock;heavy metal;folk rock;celtic rock;metal;hard rock;progressive folk;rock;rock urbano,TRUE,NA,progressive rock;heavy metal;folk rock;celtic rock;metal;hard rock;progressive folk;rock;rock urbano,musicbrainz,progressive rock,Rock y metal
+Lavern,LaVern Baker,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Edward Maya,Edward Maya,100,RO,dance;romanian;deep house;romanian singer,TRUE,NA,dance;romanian;deep house;romanian singer,musicbrainz,dance,Electrónica
+Tim Sanders,Tim Sanders,100,NA,,TRUE,NA,NA,NA,NA,NA
+Kyla,Kyla,100,PH,singer;rnb;philippines;pop;ballad;opm;pop soul;contemporary r&b;p-pop,TRUE,NA,singer;rnb;philippines;pop;ballad;opm;pop soul;contemporary r&b;p-pop,musicbrainz,rnb,R&B y soul
+Evanescence,Evanescence,100,US,alternative metal;metal;alternative rock;rock;symphonic metal;symphonic rock;gothic metal;heavy metal;piano rock;gothic;post-grunge;gothic rock;industrial rock;hard rock;hard alternative;american;nu metal;new metal;pop rock;pop and chart;n2,TRUE,NA,alternative metal;metal;alternative rock;rock;symphonic metal;symphonic rock;gothic metal;heavy metal;piano rock;gothic;post-grunge;gothic rock;industrial rock;hard rock;hard alternative;american;nu metal;new metal;pop rock;pop and chart;n2,musicbrainz,alternative metal,Rock y metal
+Oden & Fatzo,Oden & Fatzo,100,FR,dance;deep house;breakbeat;breaks;bassline;pop;house;electronica;tech house;uk garage;edm;melodic techno;melodic house;deep tech,TRUE,NA,dance;deep house;breakbeat;breaks;bassline;pop;house;electronica;tech house;uk garage;edm;melodic techno;melodic house;deep tech,musicbrainz,dance,Electrónica
+HUGEL,HUGEL,100,FR,dance;house;edm;latin house,TRUE,NA,dance;house;edm;latin house,musicbrainz,dance,Electrónica
+Prospa,Prospa,100,NA,electronic;house,TRUE,NA,electronic;house,musicbrainz,electronic,Electrónica
+Disclosure,Disclosure,100,GB,house;uk garage;electronic;future garage;dubstep;deep house;uk funky;rock;trance;pop;drum and bass;dance;bass;electronica;breakbeat;disco;breaks;tech house;dance-pop;club;garage;edm;bassline;house music;afro house;melodic techno;bass house;melodic house;synthpop,TRUE,NA,house;uk garage;electronic;future garage;dubstep;deep house;uk funky;rock;trance;pop;drum and bass;dance;bass;electronica;breakbeat;disco;breaks;tech house;dance-pop;club;garage;edm;bassline;house music;afro house;melodic techno;bass house;melodic house;synthpop,musicbrainz,house,Electrónica
+Swimming Paul,Swimming Paul,100,NA,dance;french house;melodic house,TRUE,NA,dance;french house;melodic house,musicbrainz,dance,Electrónica
+Gordo,Gordo,100,US,trap edm,TRUE,NA,trap edm,musicbrainz,trap edm,Rap y hip hop
+Lance Savali,Lance Savali,100,NA,,TRUE,NA,NA,NA,NA,NA
+Jaden Bojsen,Jaden Bojsen,100,DE,,TRUE,NA,NA,NA,NA,NA
+AVAION,AVAION,100,DE,pop;dance;house,TRUE,NA,pop;dance;house,musicbrainz,pop,Pop
+Rampa,Rampa,100,NA,,TRUE,NA,NA,NA,NA,NA
+Matt Sassari,Matt Sassari,100,FR,house;techno;tech house;deep tech;minimal tech;peak time techno,TRUE,NA,house;techno;tech house;deep tech;minimal tech;peak time techno,musicbrainz,house,Electrónica
+Lucas Dekker,Lucas Dekker,100,NA,,TRUE,NA,NA,NA,NA,NA
+Marten Lou,Marten Lou,100,NA,house;edm,TRUE,NA,house;edm,musicbrainz,house,Electrónica
+Shimza,Shimza,100,ZA,,TRUE,NA,NA,NA,NA,NA
+oskar med k,oskar med k,100,NO,house;deep house;edm,TRUE,NA,house;deep house;edm,musicbrainz,house,Electrónica
+Texture,Texture,100,GB,,TRUE,NA,NA,NA,NA,NA
+Soluna,Soluna,100,AR,rock;folk rock,TRUE,NA,rock;folk rock,musicbrainz,rock,Rock y metal
+Ñejo,Ñejo,100,PR,trap latino;latin;reggaeton;latin urban,TRUE,NA,trap latino;latin;reggaeton;latin urban,musicbrainz,trap latino,Urbano latino
+Kenny Die,Kenny Die,100,NA,,TRUE,NA,NA,NA,NA,NA
+Ryan Castro,Ryan Castro,100,CO,latin;reggaeton,TRUE,NA,latin;reggaeton,musicbrainz,latin,Latino (otros)
+Pirlo,Pirlo,100,CO,colombia;trap;trap latino;detroit trap;trap colombiano,TRUE,NA,colombia;trap;trap latino;detroit trap;trap colombiano,musicbrainz,trap,Rap y hip hop
+TURY,TURY,100,CO,,TRUE,NA,NA,NA,NA,NA
+El Clooy,El Clooy,100,CO,,TRUE,NA,NA,NA,NA,NA
+J Balvin,J Balvin,100,CO,reggaeton;hip hop;latin;latin pop;pop;dance-pop;pop rap;reggaetón;latin rap;trap;spanish;columbia;rnb;latin urban;spanisch;kolumbien,TRUE,NA,reggaeton;hip hop;latin;latin pop;pop;dance-pop;pop rap;reggaetón;latin rap;trap;spanish;columbia;rnb;latin urban;spanisch;kolumbien,musicbrainz,reggaeton,Urbano latino
+Eladio Carrion,Eladio Carrión,100,PR,latin;hip hop;reggaeton;trap latino,TRUE,NA,latin;hip hop;reggaeton;trap latino,musicbrainz,latin,Latino (otros)
+W Sound,W Sound,100,NA,,TRUE,NA,NA,NA,NA,NA
+Yomo,Yomo,100,US,reggaeton;latin urban,TRUE,NA,reggaeton;latin urban,musicbrainz,reggaeton,Urbano latino
+"Héctor ""El Father""",Héctor el Father,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Zion,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Ovy On The Drums,Ovy on the Drums,100,CO,latin;reggaeton,TRUE,NA,latin;reggaeton,musicbrainz,latin,Latino (otros)
+Amaro,Amaro,100,NA,,TRUE,NA,NA,NA,NA,NA
+Jay Wheeler,Jay Wheeler,100,PR,latin pop;reggaeton;latin,TRUE,NA,latin pop;reggaeton;latin,musicbrainz,latin pop,Pop
+Lary Over,Lary Over,100,PR,trap latino;reggaeton;trap,TRUE,NA,trap latino;reggaeton;trap,musicbrainz,trap latino,Urbano latino
+Becky G,Becky G,100,US,latin;reggaeton;hip hop;latin pop;pop;pop rap;latin urban;reggae;dance-pop;cumbia;teen pop;contemporary r&b;stage & screen;mexican traditions,TRUE,NA,latin;reggaeton;hip hop;latin pop;pop;pop rap;latin urban;reggae;dance-pop;cumbia;teen pop;contemporary r&b;stage & screen;mexican traditions,musicbrainz,latin,Latino (otros)
+Bryant Myers,Bryant Myers,100,PR,reggaeton;trap latino;latin urban;trap,TRUE,NA,reggaeton;trap latino;latin urban;trap,musicbrainz,reggaeton,Urbano latino
+Pepe Quintana,Pepe Quintana,100,PR,latin urban,TRUE,NA,latin urban,musicbrainz,latin urban,Urbano latino
+Trap Capos,Trap Capos,100,PR,,TRUE,NA,NA,NA,NA,NA
+Daddy Yankee,Daddy Yankee,100,PR,reggaeton;latin;latin urban;hip hop;puerto rico;reggae;latin pop;electronic;rap;dance;english;hip hop rnb and dance hall;latin rap;urbano;urbano latino;latin hip-hop;englisch,TRUE,NA,reggaeton;latin;latin urban;hip hop;puerto rico;reggae;latin pop;electronic;rap;dance;english;hip hop rnb and dance hall;latin rap;urbano;urbano latino;latin hip-hop;englisch,musicbrainz,reggaeton,Urbano latino
+Brray,Brray,100,PR,latin;reggaeton;latin urban;trap latino,TRUE,NA,latin;reggaeton;latin urban;trap latino,musicbrainz,latin,Latino (otros)
+DJ Luian,DJ Luian,100,PR,reggaeton;latin urban;trap latino,TRUE,NA,reggaeton;latin urban;trap latino,musicbrainz,reggaeton,Urbano latino
+KAROL G,KAROL G,100,CO,reggaeton;spanish;latin urban;latin;r&b;pop;english,TRUE,NA,reggaeton;spanish;latin urban;latin;r&b;pop;english,musicbrainz,reggaeton,Urbano latino
+El Dios Del Trap,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Tokischa,Tokischa,100,DO,pop rap;reggaeton;dembow;trap latino,TRUE,NA,pop rap;reggaeton;dembow;trap latino,musicbrainz,pop rap,Rap y hip hop
+Nio Garcia,Nio García,100,PR,reggaeton;latin urban;latin;trap latino,TRUE,NA,reggaeton;latin urban;latin;trap latino,musicbrainz,reggaeton,Urbano latino
+Farruko,Farruko,100,PR,latin;reggaeton;latin urban;trap latino,TRUE,NA,latin;reggaeton;latin urban;trap latino,musicbrainz,latin,Latino (otros)
+Fuerza Regida,Fuerza Regida,100,US,regional mexicano,TRUE,NA,regional mexicano,musicbrainz,regional mexicano,Regional y popular
+Aventura,Aventura,100,US,latin;bachata;wisin y yandel,TRUE,NA,latin;bachata;wisin y yandel,musicbrainz,latin,Latino (otros)
+Tony Dize,Tony Dize,100,PR,latin;reggaeton;latin urban,TRUE,NA,latin;reggaeton;latin urban,musicbrainz,latin,Latino (otros)
+Reykon,Reykon,100,CO,latin;latin urban;reggaeton,TRUE,NA,latin;latin urban;reggaeton,musicbrainz,latin,Latino (otros)
+Nova y Jory,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Nicky Jam,Nicky Jam,100,PR,reggaeton;latin;latin urban,TRUE,NA,reggaeton;latin;latin urban,musicbrainz,reggaeton,Urbano latino
+Sammy & Falsetto,Sammy & Falsetto,100,PR,latin urban;reggaeton,TRUE,NA,latin urban;reggaeton,musicbrainz,latin urban,Urbano latino
+Dubosky,Dubosky,100,NA,latin urban;reggaeton,TRUE,NA,latin urban;reggaeton,musicbrainz,latin urban,Urbano latino
+Yampi,Yampi,100,PR,latin urban;reggaeton,TRUE,NA,latin urban;reggaeton,musicbrainz,latin urban,Urbano latino
+KEVIN ROLDAN,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Chris G,Chris G,100,CO,latin;reggaeton,TRUE,NA,latin;reggaeton,musicbrainz,latin,Latino (otros)
+De La Ghetto,De La Ghetto,100,PR,latin urban;reggaeton;latin,TRUE,NA,latin urban;reggaeton;latin,musicbrainz,latin urban,Urbano latino
+Super Yei,Super Yei,100,PR,latin urban;reggaeton,TRUE,NA,latin urban;reggaeton,musicbrainz,latin urban,Urbano latino
+Cheka,Cheka,100,PR,latin urban;latin;reggaeton,TRUE,NA,latin urban;latin;reggaeton,musicbrainz,latin urban,Urbano latino
+Ñengo Flow,Ñengo Flow,100,PR,trap latino;reggaeton,TRUE,NA,trap latino;reggaeton,musicbrainz,trap latino,Urbano latino
+El Roockie,El Roockie,100,PA,latin;latin urban;reggaeton;dancehall;reggae,TRUE,NA,latin;latin urban;reggaeton;dancehall;reggae,musicbrainz,latin,Latino (otros)
+Randy Nota Loca,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+J Alvarez,J Alvarez,100,PR,reggaeton;latin,TRUE,NA,reggaeton;latin,musicbrainz,reggaeton,Urbano latino
+Oasis,Oasis,100,GB,britpop;alternative rock;rock;british;indie rock;neo-psychedelia;madchester;hard rock;psychedelic rock;90s;indie;indie pop;acoustic rock;noise pop;pop rock;favoritos;shoegaze;uk;britannique;power pop;manchester;rock and indie;post-britpop;england,TRUE,NA,britpop;alternative rock;rock;british;indie rock;neo-psychedelia;madchester;hard rock;psychedelic rock;90s;indie;indie pop;acoustic rock;noise pop;pop rock;favoritos;shoegaze;uk;britannique;power pop;manchester;rock and indie;post-britpop;england,musicbrainz,britpop,Pop
+My Chemical Romance,My Chemical Romance,100,US,pop punk;alternative rock;emo;rock;alternative;post-hardcore;hard rock;indie rock;power pop;post-punk revival;rock opera;emo pop;pop screamo;punk;punk rock;pop and chart;matthew edward hall,TRUE,NA,pop punk;alternative rock;emo;rock;alternative;post-hardcore;hard rock;indie rock;power pop;post-punk revival;rock opera;emo pop;pop screamo;punk;punk rock;pop and chart;matthew edward hall,musicbrainz,pop punk,Rock y metal
+The Smiths,The Smiths,100,GB,jangle pop;indie pop;post-punk;indie rock;rock;alternative rock;new wave;british;pop;britpop;alternative;indie folk;alternative rock music;rough trade;rock groups;synthpop;80s;uk;madchester;indie;interview;english;manchester;permanent wave;uk post-punk;_spam;rock and indie;ozymandias_;england,TRUE,NA,jangle pop;indie pop;post-punk;indie rock;rock;alternative rock;new wave;british;pop;britpop;alternative;indie folk;alternative rock music;rough trade;rock groups;synthpop;80s;uk;madchester;indie;interview;english;manchester;permanent wave;uk post-punk;_spam;rock and indie;ozymandias_;england,musicbrainz,jangle pop,Pop
+The Strokes,The Strokes,100,US,indie rock;garage rock revival;post-punk revival;rock;new wave;synth-pop;garage rock;alternative rock music;pop;alternative rock;alternative;rock music;alternative/indie rock;garage rock music;american;usa;américain;rock and indie,TRUE,NA,indie rock;garage rock revival;post-punk revival;rock;new wave;synth-pop;garage rock;alternative rock music;pop;alternative rock;alternative;rock music;alternative/indie rock;garage rock music;american;usa;américain;rock and indie,musicbrainz,indie rock,Rock y metal
+Deftones,Deftones,100,US,alternative metal;nu metal;alternative rock;metal;shoegaze;heavy metal;rock;american;hard alternative;stoner rock;usa;alternative;new metal;américain;art rock;stoner metal;experimental rock;post-metal;rock and indie,TRUE,NA,alternative metal;nu metal;alternative rock;metal;shoegaze;heavy metal;rock;american;hard alternative;stoner rock;usa;alternative;new metal;américain;art rock;stoner metal;experimental rock;post-metal;rock and indie,musicbrainz,alternative metal,Rock y metal
+Green Day,Green Day,100,US,punk rock;pop punk;alternative rock;rock;punk;queer;american;power pop;pop;alternative;pop rock;bay area punk;grunge;post-punk;ska punk;pop-punk;américain;post-grunge;skate punk;alternative pop;punk pop;california;bay area;pop and chart;united states;classic pop punk;california punk;classic punk;punk revival;pop/rock;alternative/indie rock;usa;2240665859492,TRUE,NA,punk rock;pop punk;alternative rock;rock;punk;queer;american;power pop;pop;alternative;pop rock;bay area punk;grunge;post-punk;ska punk;pop-punk;américain;post-grunge;skate punk;alternative pop;punk pop;california;bay area;pop and chart;united states;classic pop punk;california punk;classic punk;punk revival;pop/rock;alternative/indie rock;usa;2240665859492,musicbrainz,punk rock,Rock y metal
+Olivia Rodrigo,Olivia Rodrigo,100,US,pop;pop rock;pop punk;singer-songwriter;power pop;2020s;rock;folk pop;female vocalists;female vocals;new jack swing;musical;freestyle;teen pop;r&b;gen z;indie pop;2010s;alternative rock;punk rock;synth-pop;dance-pop;dance-punk;indietronica;folktronica;emo pop;dance-rock;bubblegum pop,TRUE,NA,pop;pop rock;pop punk;singer-songwriter;power pop;2020s;rock;folk pop;female vocalists;female vocals;new jack swing;musical;freestyle;teen pop;r&b;gen z;indie pop;2010s;alternative rock;punk rock;synth-pop;dance-pop;dance-punk;indietronica;folktronica;emo pop;dance-rock;bubblegum pop,musicbrainz,pop,Pop
+Michael Jackson,Michael Jackson,100,US,pop;dance-pop;disco;contemporary r&b;pop soul;soul;r&b;pop rock;new jack swing;post-disco;dance;rock;american;hip hop;funk;vocal;ballad;pop rap;boogie;michael jackson;blues;folk pop;motown;death by drug overdose;cultural icon;singer;usa;rnb;composer;américain;lyricist;rhythm and blues;parolier;chanteur;compositeur;classic pop and rock;cool;united states;michael-jackson;contemporary rnb,TRUE,NA,pop;dance-pop;disco;contemporary r&b;pop soul;soul;r&b;pop rock;new jack swing;post-disco;dance;rock;american;hip hop;funk;vocal;ballad;pop rap;boogie;michael jackson;blues;folk pop;motown;death by drug overdose;cultural icon;singer;usa;rnb;composer;américain;lyricist;rhythm and blues;parolier;chanteur;compositeur;classic pop and rock;cool;united states;michael-jackson;contemporary rnb,musicbrainz,pop,Pop
+David Bowie,David Bowie,100,NA,glam rock;art rock;pop;alternative rock;rock;art pop;british;uk;new wave;pop rock;classic rock;actors;rock music;composers;singers;rock musicians;arrangers;sound recording executives and producers;glam rock music;glam rock musicians;permanent wave;electronic;80s;experimental;singer-songwriter;funk;alternative;soul;psychedelic pop;experimental rock;blue-eyed soul;post-disco;avant-garde pop;aln-sh;britannique;english;classic pop and rock;pop/rock;server name;death by liver cancer;killed by 2016!,TRUE,NA,glam rock;art rock;pop;alternative rock;rock;art pop;british;uk;new wave;pop rock;classic rock;actors;rock music;composers;singers;rock musicians;arrangers;sound recording executives and producers;glam rock music;glam rock musicians;permanent wave;electronic;80s;experimental;singer-songwriter;funk;alternative;soul;psychedelic pop;experimental rock;blue-eyed soul;post-disco;avant-garde pop;aln-sh;britannique;english;classic pop and rock;pop/rock;server name;death by liver cancer;killed by 2016!,musicbrainz,glam rock,Rock y metal
+The Beatles,The Beatles,100,GB,rock;pop;pop rock;british;psychedelic pop;merseybeat;british invasion;psychedelic rock;60s;classic rock;rock and roll;folk rock;experimental rock;britpop;beat;rock music;liverpool;europe;film soundtrack;psychedelia;mainstream rock;n.;popular music;rock groups;vyrzukhisuc-artiest;uk;1960s;english;british psychedelia;male vocalists;am pop;boys band;abbey road;contemporary pop/rock;early pop/rock;traditional folk music;reino unido;hard rock;blues rock;art rock;baroque pop;europop;united kingdom;bbc;classic pop and rock;singer songwriter;instrumental pop;adult alternative pop rock;orchestral pop;rock & roll;pop/rock;psychedelic/garage;british rhythm & blues;beat music;get back;the beatles - primal colours;psychedelic;folk-rock;folk pop;1;classical pop;overrated;art pop;one beatles;favoritos;progressive rock;80s;pop-rock;experimental;sunshine pop;tribute albums;pop-metal;rhythm & blues;indie rock;rock roll;parlophone;hair metal;the-beatles;a filk artist;orchestral;heavy metal,TRUE,NA,rock;pop;pop rock;british;psychedelic pop;merseybeat;british invasion;psychedelic rock;60s;classic rock;rock and roll;folk rock;experimental rock;britpop;beat;rock music;liverpool;europe;film soundtrack;psychedelia;mainstream rock;n.;popular music;rock groups;vyrzukhisuc-artiest;uk;1960s;english;british psychedelia;male vocalists;am pop;boys band;abbey road;contemporary pop/rock;early pop/rock;traditional folk music;reino unido;hard rock;blues rock;art rock;baroque pop;europop;united kingdom;bbc;classic pop and rock;singer songwriter;instrumental pop;adult alternative pop rock;orchestral pop;rock & roll;pop/rock;psychedelic/garage;british rhythm & blues;beat music;get back;the beatles - primal colours;psychedelic;folk-rock;folk pop;1;classical pop;overrated;art pop;one beatles;favoritos;progressive rock;80s;pop-rock;experimental;sunshine pop;tribute albums;pop-metal;rhythm & blues;indie rock;rock roll;parlophone;hair metal;the-beatles;a filk artist;orchestral;heavy metal,musicbrainz,rock,Rock y metal
+The Cure,The Cure,100,GB,post-punk;new wave;gothic rock;alternative rock;british;goth;rock;dark;english;synthpop;punk;uk;alternative;gothic;pop rock;80s;britannique;synth-pop;1985;vyrzukhisuc-artiest;pop;indie rock;jangle pop;classic pop and rock;dance-rock,TRUE,NA,post-punk;new wave;gothic rock;alternative rock;british;goth;rock;dark;english;synthpop;punk;uk;alternative;gothic;pop rock;80s;britannique;synth-pop;1985;vyrzukhisuc-artiest;pop;indie rock;jangle pop;classic pop and rock;dance-rock,musicbrainz,post-punk,Rock y metal
+Manuel Turizo,Manuel Turizo,100,CO,latin;latin pop;latin urban;reggaeton,TRUE,NA,latin;latin pop;latin urban;reggaeton,musicbrainz,latin,Latino (otros)
+Beéle,Beéle,100,CO,latin;reggaeton;trap latino,TRUE,NA,latin;reggaeton;trap latino,musicbrainz,latin,Latino (otros)
+Alleh,Alleh,100,NA,,TRUE,NA,NA,NA,NA,NA
+Danny Ocean,Danny Ocean,100,US,reggaeton;latin,TRUE,NA,reggaeton;latin,musicbrainz,reggaeton,Urbano latino
+Zhamira,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+ARIA VEGA,ARIA VEGA,100,CO,latin pop,TRUE,NA,latin pop,musicbrainz,latin pop,Pop
+Boza,Boza,100,PA,dancehall;reggaeton,TRUE,NA,dancehall;reggaeton,musicbrainz,dancehall,Electrónica
+Kapo,Kapo!,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Piso 21,Piso 21,100,CO,latin pop;reggaeton;latin,TRUE,NA,latin pop;reggaeton;latin,musicbrainz,latin pop,Pop
+Jerry Di,Jerry Di,100,VE,,TRUE,NA,NA,NA,NA,NA
+Romeo Santos,Romeo Santos,100,US,bachata;latin;música tropical;bookmark,TRUE,NA,bachata;latin;música tropical;bookmark,musicbrainz,bachata,Tropical
+Ozuna,Ozuna,100,PR,reggaeton;trap latino;latin;latin urban;latin trap,TRUE,NA,reggaeton;trap latino;latin;latin urban;latin trap,musicbrainz,reggaeton,Urbano latino
+Tego Calderón,Tego Calderón,100,PR,reggaeton;latin urban;latin;rap,TRUE,NA,reggaeton;latin urban;latin;rap,musicbrainz,reggaeton,Urbano latino
+Hector & Tito,Héctor & Tito,100,PR,latin urban;latin;reggaeton,TRUE,NA,latin urban;latin;reggaeton,musicbrainz,latin urban,Urbano latino
+R.K.M & Ken-Y,RKM & Ken‐Y,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Yandel,Yandel,100,PR,reggaeton;latin;hip-hop,TRUE,NA,reggaeton;latin;hip-hop,musicbrainz,reggaeton,Urbano latino
+Alexis y Fido,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Don Omar,Don Omar,100,PR,reggaeton;latin urban;latin;reggaetón,TRUE,NA,reggaeton;latin urban;latin;reggaetón,musicbrainz,reggaeton,Urbano latino
+Plan B,Plan B,100,GB,british;hip hop;uk;pop soul;uk hip hop;r&b;dubstep;hip-hop;acoustic;soul;rapper;hiphop;hip hop rnb and dance hall,TRUE,NA,british;hip hop;uk;pop soul;uk hip hop;r&b;dubstep;hip-hop;acoustic;soul;rapper;hiphop;hip hop rnb and dance hall,musicbrainz,hip hop,Rap y hip hop
+Wisin & Yandel,Wisin & Yandel,100,PR,reggaeton;latin urban;latin;reggaetón,TRUE,NA,reggaeton;latin urban;latin;reggaetón,musicbrainz,reggaeton,Urbano latino
+Ñejo & Dálmata,Ñejo & Dálmata,100,PR,latin urban;reggaeton,TRUE,NA,latin urban;reggaeton,musicbrainz,latin urban,Urbano latino
+Alex Gargolas,Alex Gárgolas,100,PR,latin;reggaeton,TRUE,NA,latin;reggaeton,musicbrainz,latin,Latino (otros)
+Arcángel,Arcángel,100,PR,latin;reggaeton;latin urban;trap latino,TRUE,NA,latin;reggaeton;latin urban;trap latino,musicbrainz,latin,Latino (otros)
+Ñejo & Dalmata,Ñejo & Dálmata,100,PR,latin urban;reggaeton,TRUE,NA,latin urban;reggaeton,musicbrainz,latin urban,Urbano latino
+Dalmata,Dálmata,100,PR,reggaeton;latin urban;latin,TRUE,NA,reggaeton;latin urban;latin,musicbrainz,reggaeton,Urbano latino
+Justin Quiles,Justin Quiles,100,PR,latin urban;reggaeton;latin,TRUE,NA,latin urban;reggaeton;latin,musicbrainz,latin urban,Urbano latino
+Cosculluela,Cosculluela,100,PR,reggaeton;trap latino;hip hop;el principe,TRUE,NA,reggaeton;trap latino;hip hop;el principe,musicbrainz,reggaeton,Urbano latino
+CARABIN3,CARABIN3,100,CO,,TRUE,NA,NA,NA,NA,NA
+Young Fatty,Young Fatty,100,CO,,TRUE,NA,NA,NA,NA,NA
+Quevedo,Quevedo,100,NA,latin trap;reggaeton,TRUE,NA,latin trap;reggaeton,musicbrainz,latin trap,Urbano latino
+Luis Miguel Del Amargue,Luis Miguel del Amargue,100,DO,latin;bachata,TRUE,NA,latin;bachata,musicbrainz,latin,Latino (otros)
+Myke Towers,Myke Towers,100,PR,reggaeton;latin urban;latin;trap latino,TRUE,NA,reggaeton;latin urban;latin;trap latino,musicbrainz,reggaeton,Urbano latino
+De La Rose,De La Rose,100,PR,latin;reggaeton,TRUE,NA,latin;reggaeton,musicbrainz,latin,Latino (otros)
+Slayter,Slayter,100,NA,,TRUE,NA,NA,NA,NA,NA
+Alex Rose,Alex Rose,100,NA,latin;reggaeton;latin trap;2020s;dembow;2010s;trap latino,TRUE,NA,latin;reggaeton;latin trap;2020s;dembow;2010s;trap latino,musicbrainz,latin,Latino (otros)
+Jon Z,Jon Z,100,PR,hip hop;latin urban;latin,TRUE,NA,hip hop;latin urban;latin,musicbrainz,hip hop,Rap y hip hop
+Jimmy Guzman,Jimmy Guzman,100,MX,,TRUE,NA,NA,NA,NA,NA
+Alan Arrieta,Alan Arrieta,100,MX,,TRUE,NA,NA,NA,NA,NA
+Omar Camacho,Omar Camacho,100,NA,,TRUE,NA,NA,NA,NA,NA
+El Bogueto,El Bogueto,100,MX,,TRUE,NA,NA,NA,NA,NA
+Natanael Cano,Natanael Cano,100,NA,regional mexicano;trap latino;corrido tumbado,TRUE,NA,regional mexicano;trap latino;corrido tumbado,musicbrainz,regional mexicano,Regional y popular
+Calle 24,Calle 24,100,NA,pa querer cualquiera,TRUE,NA,pa querer cualquiera,musicbrainz,NA,NA
+Neton Vega,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Junior H,Junior H,100,MX,corrido tumbado;regional mexicano,TRUE,NA,corrido tumbado;regional mexicano,musicbrainz,corrido tumbado,Regional y popular
+Joan Y Su Elite,Joan Y Su Elite,100,MX,,TRUE,NA,NA,NA,NA,NA
+Eden Muñoz,Edén Muñoz,100,NA,latin pop;latin;norteño;regional mexicano;corrido;serrieno-banda;corrido tumbado;música mexicana contemporánea,TRUE,NA,latin pop;latin;norteño;regional mexicano;corrido;serrieno-banda;corrido tumbado;música mexicana contemporánea,musicbrainz,latin pop,Pop
+Oscar Maydon,Óscar Maydon,100,MX,,TRUE,NA,NA,NA,NA,NA
+Chuyin,Chuyin,100,NA,,TRUE,NA,NA,NA,NA,NA
+Marcos Villalobos,Marcos Villalobos,100,MX,,TRUE,NA,NA,NA,NA,NA
+Jasiel Nuñez,Jasiel Nuñez,100,NA,,TRUE,NA,NA,NA,NA,NA
+Tito Double P,Tito Double P,100,MX,latin;regional mexicano;corrido,TRUE,NA,latin;regional mexicano;corrido,musicbrainz,latin,Latino (otros)
+Peso Pluma,Peso Pluma,100,MX,regional mexicano;corrido tumbado,TRUE,NA,regional mexicano;corrido tumbado,musicbrainz,regional mexicano,Regional y popular
+Clave Especial,Clave Especial,100,NA,,TRUE,NA,NA,NA,NA,NA
+Bizarrap,Bizarrap,100,AR,trap latino;pop;hip hop;latin;reggaeton;latin dance;trap;trap edm;urbano latino;argentine trap;trap (latin),TRUE,NA,trap latino;pop;hip hop;latin;reggaeton;latin dance;trap;trap edm;urbano latino;argentine trap;trap (latin),musicbrainz,trap latino,Urbano latino
+Carín León,Carin León,100,NA,latin;norteño;mariachi;regional mexicano;sierreño;americana;contemporary folk;alternative country;latin pop;reggaeton;latin music;bolero;vallenato;ranchera;corrido;banda sinaloense;cumbia norteña mexicana;música mexicana contemporánea;regional mexican;norteño-banda;campirano;campirano-banda;sierreño-banda,TRUE,NA,latin;norteño;mariachi;regional mexicano;sierreño;americana;contemporary folk;alternative country;latin pop;reggaeton;latin music;bolero;vallenato;ranchera;corrido;banda sinaloense;cumbia norteña mexicana;música mexicana contemporánea;regional mexican;norteño-banda;campirano;campirano-banda;sierreño-banda,musicbrainz,latin,Latino (otros)
+Los Dareyes De La Sierra,Los Dareyes de la Sierra,100,NA,,TRUE,NA,NA,NA,NA,NA
+Los Wachiturros,Los Wachiturros,100,NA,,TRUE,NA,NA,NA,NA,NA
+Duki,Duki,100,AR,trap latino;hip hop;latin;argentine trap;pop rock;pop rap;reggaeton;latin rap;freestyle rap;trap;latin freestyle;latin hip-hop;trap (latin),TRUE,NA,trap latino;hip hop;latin;argentine trap;pop rock;pop rap;reggaeton;latin rap;freestyle rap;trap;latin freestyle;latin hip-hop;trap (latin),musicbrainz,trap latino,Urbano latino
+Gusttavo Lima,Gusttavo Lima,100,BR,sertanejo;latin;sertanejo universitário;singer-songwriter,TRUE,NA,sertanejo;latin;sertanejo universitário;singer-songwriter,musicbrainz,sertanejo,Brasileña
+Jombriel,Jombriel,100,NA,trap latino;trap dancehall,TRUE,NA,trap latino;trap dancehall,musicbrainz,trap latino,Urbano latino
+Lomiiel,Lomiiel,100,NA,,TRUE,NA,NA,NA,NA,NA
+El Alfa,El Alfa,100,DO,dembow;latin;reggaeton,TRUE,NA,dembow;latin;reggaeton,musicbrainz,dembow,Urbano latino
+Don Miguelo,Don Miguelo,100,DO,latin;latin urban;reggaeton,TRUE,NA,latin;latin urban;reggaeton,musicbrainz,latin,Latino (otros)
+Ponte Perro,Ponte Perro,100,AR,,TRUE,NA,NA,NA,NA,NA
+La T y La M,La T y La M,100,AR,latin;cumbia;cuarteto;rkt;turreo,TRUE,NA,latin;cumbia;cuarteto;rkt;turreo,musicbrainz,latin,Latino (otros)
+Residente,Residente,100,PR,hip hop;pop rap;latin;conscious hip hop,TRUE,NA,hip hop;pop rap;latin;conscious hip hop,musicbrainz,hip hop,Rap y hip hop
+Kendrick Lamar,Kendrick Lamar,100,US,hip hop;conscious hip hop;jazz rap;west coast hip hop;hardcore hip hop;rap;pop;alternative hip hop;jazz;house;gangsta rap;pop rap;r&b;2010s;trap;2020s;progressive rap;contemporary rap;dance;disco;future bass;conscious rapper;funk;neo soul;experimental hip hop;boom bap;political hip hop;relic inn,TRUE,NA,hip hop;conscious hip hop;jazz rap;west coast hip hop;hardcore hip hop;rap;pop;alternative hip hop;jazz;house;gangsta rap;pop rap;r&b;2010s;trap;2020s;progressive rap;contemporary rap;dance;disco;future bass;conscious rapper;funk;neo soul;experimental hip hop;boom bap;political hip hop;relic inn,musicbrainz,hip hop,Rap y hip hop
+Chimbala,Chimbala,100,DO,latin,TRUE,NA,latin,musicbrainz,latin,Latino (otros)
+ROSALÍA,ROSALÍA,100,ES,flamenco;reggaeton;spanish;female vocals;latin pop;latin;english;flamenco pop;pop;singer-songwriter;hip hop,TRUE,NA,flamenco;reggaeton;spanish;female vocals;latin pop;latin;english;flamenco pop;pop;singer-songwriter;hip hop,musicbrainz,reggaeton,Urbano latino
+Lunay,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Queen,Queen,100,GB,rock;glam rock;hard rock;art rock;british;pop rock;classic rock;progressive rock;symphonic rock;uk;glorious;pop;beholder;70's;80s;heavy metal;disco;baroque pop;album rock;united kingdom;film soundtrack;eclectic;british metal;queer;medley;contemporary pop/rock;dance-rock;80's;afro house;heavy metal music;deep tech;traditional heavy metal;vyrzukhisuc-artiest;70s;90s;band;britannique;melodic;fantasy;arena rock;english;england;awesome;queen;energetic;playful;anthemic;mainstream rock;90's;kind of magic;sa-town anthem;server name;rx27;uplifting;queen family;classic pop and rock;platinum;pop/rock;rhythmic;langham 1 studio bbc;bombastic;awe︎some;pop-rock,TRUE,NA,rock;glam rock;hard rock;art rock;british;pop rock;classic rock;progressive rock;symphonic rock;uk;glorious;pop;beholder;70's;80s;heavy metal;disco;baroque pop;album rock;united kingdom;film soundtrack;eclectic;british metal;queer;medley;contemporary pop/rock;dance-rock;80's;afro house;heavy metal music;deep tech;traditional heavy metal;vyrzukhisuc-artiest;70s;90s;band;britannique;melodic;fantasy;arena rock;english;england;awesome;queen;energetic;playful;anthemic;mainstream rock;90's;kind of magic;sa-town anthem;server name;rx27;uplifting;queen family;classic pop and rock;platinum;pop/rock;rhythmic;langham 1 studio bbc;bombastic;awe︎some;pop-rock,musicbrainz,rock,Rock y metal
+Brandy,Brandy,100,US,pop;teen pop;r&b;contemporary r&b;american;hip hop;southern hip hop;deep soul;neo soul;hip hop soul;pop soul;sxsw;underground hip hop;top 100;top 10;austin city limits;top 5;best female emcee;best female singer;top 50;rnb;hip hop rnb and dance hall,TRUE,NA,pop;teen pop;r&b;contemporary r&b;american;hip hop;southern hip hop;deep soul;neo soul;hip hop soul;pop soul;sxsw;underground hip hop;top 100;top 10;austin city limits;top 5;best female emcee;best female singer;top 50;rnb;hip hop rnb and dance hall,musicbrainz,pop,Pop
+Nelly,Nelly,100,US,hip hop;southern hip hop;pop rap;pop;r&b;midwest hip hop;rap;southern soul;dirty south;god;hip hop soul;pop soul;sxsw;underground hip hop;beyonce;nellyville;top 100;dilemma;contemporary r&b;ashanti;trap soul;kelly rowland;austin city limits;hip-hop;rnb;hip hop rnb and dance hall;pro trump,TRUE,NA,hip hop;southern hip hop;pop rap;pop;r&b;midwest hip hop;rap;southern soul;dirty south;god;hip hop soul;pop soul;sxsw;underground hip hop;beyonce;nellyville;top 100;dilemma;contemporary r&b;ashanti;trap soul;kelly rowland;austin city limits;hip-hop;rnb;hip hop rnb and dance hall;pro trump,musicbrainz,hip hop,Rap y hip hop
+Twenty One Pilots,Twenty One Pilots,100,US,alternative rock;indie pop;alternative rap;alternative hip hop;rap;electropop;pop rap;indietronica;hip hop;indie;piano rock;rock;alternative pop;alternative electronic;columbus [oh];lore-heavy;pop;indie rock;emo;pop rock;rap rock;hip-hop;hip-hop/rap,TRUE,NA,alternative rock;indie pop;alternative rap;alternative hip hop;rap;electropop;pop rap;indietronica;hip hop;indie;piano rock;rock;alternative pop;alternative electronic;columbus [oh];lore-heavy;pop;indie rock;emo;pop rock;rap rock;hip-hop;hip-hop/rap,musicbrainz,alternative rock,Rock y metal
+Ariana Grande,Ariana Grande,100,US,pop;r&b;dance-pop;contemporary r&b;dance;soul;new jack swing;trap soul;2020s;blue-eyed soul;pop soul;2010s;trap;nuno;electropop;english;ag4;awful;female vocals;electro house,TRUE,NA,pop;r&b;dance-pop;contemporary r&b;dance;soul;new jack swing;trap soul;2020s;blue-eyed soul;pop soul;2010s;trap;nuno;electropop;english;ag4;awful;female vocals;electro house,musicbrainz,pop,Pop
+Gorillaz,Gorillaz,100,NA,electronic;alternative rock;trip hop;hip hop;electropop;virtual band;alternative dance;art pop;british;rock;fictional;fictitious artist;electronica;synth-pop;trip rock;pop;fictitious-artist;dance;experimental;indie rock;alternative;breakbeat;disco;breaks;tech house;pop rock;alternative pop;uk garage;latin;african;alternative hip hop;bassline;alternative/indie rock;trap;future bass;fabloo;vyrzukhisuc-artiest;trip-hop;hip-hop;uk;producer;art rock;leftfield;alternative hip-hop;english;parlophone;producteur;rock and indie;gorillaz,TRUE,NA,electronic;alternative rock;trip hop;hip hop;electropop;virtual band;alternative dance;art pop;british;rock;fictional;fictitious artist;electronica;synth-pop;trip rock;pop;fictitious-artist;dance;experimental;indie rock;alternative;breakbeat;disco;breaks;tech house;pop rock;alternative pop;uk garage;latin;african;alternative hip hop;bassline;alternative/indie rock;trap;future bass;fabloo;vyrzukhisuc-artiest;trip-hop;hip-hop;uk;producer;art rock;leftfield;alternative hip-hop;english;parlophone;producteur;rock and indie;gorillaz,musicbrainz,electronic,Electrónica
+Gotye,Gotye,100,AU,rock;pop;indie rock;indie pop;trip hop;art pop;chamber pop;indietronica;trip-hop;electronic;downtempo;synthpop;alternative rock;singer-songwriter;one-hit wonder;electronica;alternative;alternative pop;indie electronic;alternative/indie rock,TRUE,NA,rock;pop;indie rock;indie pop;trip hop;art pop;chamber pop;indietronica;trip-hop;electronic;downtempo;synthpop;alternative rock;singer-songwriter;one-hit wonder;electronica;alternative;alternative pop;indie electronic;alternative/indie rock,musicbrainz,rock,Rock y metal
+Britney Spears,Britney Spears,100,US,pop;teen pop;american;dance-pop;electropop;2000s;electro house;y2k;dance;usa;urban pop;pop and chart;contemporary r&b;américain;female vocals;if you seek amy,TRUE,NA,pop;teen pop;american;dance-pop;electropop;2000s;electro house;y2k;dance;usa;urban pop;pop and chart;contemporary r&b;américain;female vocals;if you seek amy,musicbrainz,pop,Pop
+Tame Impala,Tame Impala,100,AU,psychedelic rock;neo-psychedelia;psychedelic pop;alternative rock;indie rock;dream pop;synth-pop;australia;psychedelic;indietronica;neo-psychedelic;rock;pop;australian;perth;remix;indie;alternative;leftfield;space rock;alternative dance;cover;chill;dance music;alternative/indie rock;psychedellic rock;left-field pop;neo-disco;synthpop;favourite;psicodelic rock,TRUE,NA,psychedelic rock;neo-psychedelia;psychedelic pop;alternative rock;indie rock;dream pop;synth-pop;australia;psychedelic;indietronica;neo-psychedelic;rock;pop;australian;perth;remix;indie;alternative;leftfield;space rock;alternative dance;cover;chill;dance music;alternative/indie rock;psychedellic rock;left-field pop;neo-disco;synthpop;favourite;psicodelic rock,musicbrainz,psychedelic rock,Rock y metal
+Eminem,Eminem,100,US,hip hop;rap;detroit;pop rap;hardcore hip hop;midwest hip hop;detroit hip hop;hip-hop;boom bap;conscious hip hop;midwestern hip-hop;pop;actor;songwriter;singer;gangsta rap;record producer;horrorcore;trap;2008 universal fire victim;music trade;90s;american;2000s;midwest hip-hop;detroit hip-hop;english;rapper;us;eminem;v;relic inn;midwestern hip hop;rap god;hiphop;pop and chart;8 mile;comedy rap;kun;turkish,TRUE,NA,hip hop;rap;detroit;pop rap;hardcore hip hop;midwest hip hop;detroit hip hop;hip-hop;boom bap;conscious hip hop;midwestern hip-hop;pop;actor;songwriter;singer;gangsta rap;record producer;horrorcore;trap;2008 universal fire victim;music trade;90s;american;2000s;midwest hip-hop;detroit hip-hop;english;rapper;us;eminem;v;relic inn;midwestern hip hop;rap god;hiphop;pop and chart;8 mile;comedy rap;kun;turkish,musicbrainz,hip hop,Rap y hip hop
+Lady Gaga,Lady Gaga,100,US,pop;dance-pop;electropop;pop rock;synth-pop;electronic;dance;synthpop;female vocals;rock;jazz;singer-songwriter;americana;electro house;edm;film soundtrack;2010s;art pop;millennial;industrial pop;late 2000s;disco;2000s;adult contemporary;europop;server name;2020s;nuno;american;usa;américain;britney spears;gata rahe mera dil;saxx dreams;united states;the fame;edge of glory,TRUE,NA,pop;dance-pop;electropop;pop rock;synth-pop;electronic;dance;synthpop;female vocals;rock;jazz;singer-songwriter;americana;electro house;edm;film soundtrack;2010s;art pop;millennial;industrial pop;late 2000s;disco;2000s;adult contemporary;europop;server name;2020s;nuno;american;usa;américain;britney spears;gata rahe mera dil;saxx dreams;united states;the fame;edge of glory,musicbrainz,pop,Pop
+Arctic Monkeys,Arctic Monkeys,100,GB,indie rock;alternative rock;garage rock revival;post-punk revival;british;baroque pop;garage rock;rock;uk;psychedelic rock;neo-psychedelia;sheffield;pop;dance;house;electronica;alternative;art rock;psychedelic pop;alternative/indie rock;britannique;2007;soft rock;english;domino;epic;rock and indie;cool;gamer;tumblr;indie,TRUE,NA,indie rock;alternative rock;garage rock revival;post-punk revival;british;baroque pop;garage rock;rock;uk;psychedelic rock;neo-psychedelia;sheffield;pop;dance;house;electronica;alternative;art rock;psychedelic pop;alternative/indie rock;britannique;2007;soft rock;english;domino;epic;rock and indie;cool;gamer;tumblr;indie,musicbrainz,indie rock,Rock y metal
+Katy Perry,Katy Perry,100,US,"pop;pop rock;electropop;dance-pop;bubblegum pop;female vocals;dance;synth-pop;disco;teen pop;gospel music;dance music;camp;contemporary pop/rock;2010s;homophobe;rock;house;usa;multiple ipi;nope still fail;still fail;megafail;‟ur so fail”;total fail;american;américain;united states;cute;katy perry;bubblegum;california gurls;ur so fail;fail;trap;lame;her expression is like shes thinking something dumb;lolol trap?;failfail;""ur so fail"";ur so faaaail;chesty;ur so lame;i'm gay if i am shut up;katy perry is gay;megalmaestupiddumb;also fail;what's wrong with being gay? gay;uncool;srsly i'm gay if i am shut up;srsly what's wrong with beign gay;gaaaaaayyyyyyyyy;gaymeme;katy pery is dumb;lame lame lame lame;i'm gay if i am⸲ shut up",TRUE,NA,"pop;pop rock;electropop;dance-pop;bubblegum pop;female vocals;dance;synth-pop;disco;teen pop;gospel music;dance music;camp;contemporary pop/rock;2010s;homophobe;rock;house;usa;multiple ipi;nope still fail;still fail;megafail;‟ur so fail”;total fail;american;américain;united states;cute;katy perry;bubblegum;california gurls;ur so fail;fail;trap;lame;her expression is like shes thinking something dumb;lolol trap?;failfail;""ur so fail"";ur so faaaail;chesty;ur so lame;i'm gay if i am shut up;katy perry is gay;megalmaestupiddumb;also fail;what's wrong with being gay? gay;uncool;srsly i'm gay if i am shut up;srsly what's wrong with beign gay;gaaaaaayyyyyyyyy;gaymeme;katy pery is dumb;lame lame lame lame;i'm gay if i am⸲ shut up",musicbrainz,pop,Pop
+The Cranberries,The Cranberries,100,IE,alternative rock;rock;jangle pop;pop rock;dream pop;soft rock;acoustic rock;ethereal wave;celtic rock;chamber pop;pop;irish;grunge;post-punk;indie rock;female vocalists;classic pop and rock;big music;british;ireland;alternative;eire;limerick,TRUE,NA,alternative rock;rock;jangle pop;pop rock;dream pop;soft rock;acoustic rock;ethereal wave;celtic rock;chamber pop;pop;irish;grunge;post-punk;indie rock;female vocalists;classic pop and rock;big music;british;ireland;alternative;eire;limerick,musicbrainz,alternative rock,Rock y metal
+The Weeknd,The Weeknd,100,CA,r&b;contemporary r&b;alternative r&b;dance-pop;synth-pop;pop;2010s;2020s;hip hop;electronic;dubstep;dance;soul;electropop;hypnagogic pop;funk brasileiro;rnb;pbr&b,TRUE,NA,r&b;contemporary r&b;alternative r&b;dance-pop;synth-pop;pop;2010s;2020s;hip hop;electronic;dubstep;dance;soul;electropop;hypnagogic pop;funk brasileiro;rnb;pbr&b,musicbrainz,r&b,R&B y soul
+KISS,KISS,100,US,hard rock;glam rock;rock;glam metal;heavy metal;classic rock;pop rock;arena rock;aor;glam;metal;american;grunge;disco;alternative metal;server name;estados unidos;vyrzukhisuc-artiest;acoustic rock;classic pop and rock;super;3a46633b-26ed-4418-a029-ab77de3ccfae,TRUE,NA,hard rock;glam rock;rock;glam metal;heavy metal;classic rock;pop rock;arena rock;aor;glam;metal;american;grunge;disco;alternative metal;server name;estados unidos;vyrzukhisuc-artiest;acoustic rock;classic pop and rock;super;3a46633b-26ed-4418-a029-ab77de3ccfae,musicbrainz,hard rock,Rock y metal
+Haddaway,Haddaway,100,DE,eurodance;pop;trinidadian;trinidad and tobago;trinidadiens;trinité-et-tobago,TRUE,NA,eurodance;pop;trinidadian;trinidad and tobago;trinidadiens;trinité-et-tobago,musicbrainz,eurodance,Electrónica
+Michael Bublé,Michael Bublé,100,CA,jazz;pop;canadian;swing;big band;jazz pop;easy listening;vocal jazz;easy listening soundtracks and musicals;crazy love;music for soccer moms,TRUE,NA,jazz;pop;canadian;swing;big band;jazz pop;easy listening;vocal jazz;easy listening soundtracks and musicals;crazy love;music for soccer moms,musicbrainz,jazz,Jazz y blues
+Aaron Smith,Aaron Smith,100,US,2000s;electro house;future house;house,TRUE,NA,2000s;electro house;future house;house,musicbrainz,electro house,Electrónica
+50 Cent,50 Cent,100,US,hip hop;gangsta rap;east coast hip hop;rap;pop rap;hardcore hip hop;southern hip hop;film;tv;sxsw;eminem;top 100;dr dre;trap;g-unit;top 10;tyler perry;tony yayo;amerie;self made millionaire;get rich or die tryin';many men;top 5;best rapper;top 50;hip-hop;seen live;2000s;english;hip hop rnb and dance hall;gangster rap;hip-hop/rap;relic inn;criminal;2008 universal fire victim,TRUE,NA,hip hop;gangsta rap;east coast hip hop;rap;pop rap;hardcore hip hop;southern hip hop;film;tv;sxsw;eminem;top 100;dr dre;trap;g-unit;top 10;tyler perry;tony yayo;amerie;self made millionaire;get rich or die tryin';many men;top 5;best rapper;top 50;hip-hop;seen live;2000s;english;hip hop rnb and dance hall;gangster rap;hip-hop/rap;relic inn;criminal;2008 universal fire victim,musicbrainz,hip hop,Rap y hip hop
+DJ Snake,DJ Snake,100,FR,dance;hip hop;edm;moombahton;trap;pop;electropop;contemporary r&b;electronic;drum and bass;dubstep;hardcore;deep house;electronica;breakbeat;breaks;tech house;latin;african;2010s;afro house;alternative r&b;future bass;bass house;amapiano;edm trap music;rap;split me up,TRUE,NA,dance;hip hop;edm;moombahton;trap;pop;electropop;contemporary r&b;electronic;drum and bass;dubstep;hardcore;deep house;electronica;breakbeat;breaks;tech house;latin;african;2010s;afro house;alternative r&b;future bass;bass house;amapiano;edm trap music;rap;split me up,musicbrainz,dance,Electrónica
+Mark Ronson,Mark Ronson,100,GB,pop;synth funk;electropop;pop soul;hip hop;synth-pop;dance-pop;english;united kingdom;nu disco;rock;alternative rock;dance;hip-hop;funk;soul;pop rap;turntablism;jazz pop;club;pop and chart;party rap;contemporary pop/rock;stage & screen;retro-soul,TRUE,NA,pop;synth funk;electropop;pop soul;hip hop;synth-pop;dance-pop;english;united kingdom;nu disco;rock;alternative rock;dance;hip-hop;funk;soul;pop rap;turntablism;jazz pop;club;pop and chart;party rap;contemporary pop/rock;stage & screen;retro-soul,musicbrainz,pop,Pop
+Lana Del Rey,Lana Del Rey,100,US,indie pop;pop;dream pop;alternative;electronic;trip hop;singer-songwriter;chamber pop;alternative pop;art pop;neo-psychedelia;sad girl pop;rock;dance;house;indie rock;country;electronica;baroque pop;ballad;psychedelic pop;slowcore;edm;sadcore;r&b;alternative/indie rock;adult alternative pop/rock;contemporary singer/songwriter;alternative singer/songwriter;2010s;trap;melodic techno;future bass;melodic house;tumblr;millennial;left-field pop;2020s;hawaiian glam metal;american;singer;remix;next;karen;question for the culture;americana;alternative country;film soundtrack;pop. alternative;indie/dream-pop;+usa (new york:manhatten),TRUE,NA,indie pop;pop;dream pop;alternative;electronic;trip hop;singer-songwriter;chamber pop;alternative pop;art pop;neo-psychedelia;sad girl pop;rock;dance;house;indie rock;country;electronica;baroque pop;ballad;psychedelic pop;slowcore;edm;sadcore;r&b;alternative/indie rock;adult alternative pop/rock;contemporary singer/songwriter;alternative singer/songwriter;2010s;trap;melodic techno;future bass;melodic house;tumblr;millennial;left-field pop;2020s;hawaiian glam metal;american;singer;remix;next;karen;question for the culture;americana;alternative country;film soundtrack;pop. alternative;indie/dream-pop;+usa (new york:manhatten),musicbrainz,indie pop,Indie y alternativo
+Doja Cat,Doja Cat,100,US,hip hop;pop;pop rap;west coast hip hop;rock;alternative rock;rap;grunge;power pop;post-grunge;trap;2020s;nuno;r&b,TRUE,NA,hip hop;pop;pop rap;west coast hip hop;rock;alternative rock;rap;grunge;power pop;post-grunge;trap;2020s;nuno;r&b,musicbrainz,hip hop,Rap y hip hop
+Kaash Paige,Kaash Paige,100,US,r&b;contemporary r&b;alternative r&b,TRUE,NA,r&b;contemporary r&b;alternative r&b,musicbrainz,r&b,R&B y soul
+Drake,Drake,100,CA,hip hop;r&b;pop rap;contemporary r&b;alternative r&b;pop;hip-hop;trap;top 100;hardcore hip hop;trap rap;top 5;rap;southern hip hop;latin;sxsw;trap music;top 10;contemporary rap;rapper;2010s;canadian hip hop;luxury rap;relic inn;2020s;pedophilia;lesbian;rap us;hardcore hip;cotm candidate,TRUE,NA,hip hop;r&b;pop rap;contemporary r&b;alternative r&b;pop;hip-hop;trap;top 100;hardcore hip hop;trap rap;top 5;rap;southern hip hop;latin;sxsw;trap music;top 10;contemporary rap;rapper;2010s;canadian hip hop;luxury rap;relic inn;2020s;pedophilia;lesbian;rap us;hardcore hip;cotm candidate,musicbrainz,hip hop,Rap y hip hop
+Kali Uchis,Kali Uchis,100,US,neo soul;latin pop;r&b;alternative r&b,TRUE,NA,neo soul;latin pop;r&b;alternative r&b,musicbrainz,neo soul,R&B y soul
+Rihanna,Rihanna,100,US,pop;r&b;dance-pop;contemporary r&b;hip hop;influential pop star;dance;electropop;barbadian;dancehall;pop soul;pop culture;reggae;electro house;pop star;female vocal;contemporary r b;rnb;female vocals;icon;edm;pop and chart;rihanna;barbadien;barbados;barbade;rehab,TRUE,NA,pop;r&b;dance-pop;contemporary r&b;hip hop;influential pop star;dance;electropop;barbadian;dancehall;pop soul;pop culture;reggae;electro house;pop star;female vocal;contemporary r b;rnb;female vocals;icon;edm;pop and chart;rihanna;barbadien;barbados;barbade;rehab,musicbrainz,pop,Pop
+French Montana,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Selena Gomez,Selena Gomez,100,US,pop;dance-pop;teen pop;electropop;rock;dance;electro house;contemporary r&b;alternative r&b;spanish;pop rock;alternative pop;latin pop;latin;english;club;2010s;brostep;art pop;electro-disco;2020s;electronic;electro;hip hop;reggae;ballad;europop;dance pop;dancehall;englisch,TRUE,NA,pop;dance-pop;teen pop;electropop;rock;dance;electro house;contemporary r&b;alternative r&b;spanish;pop rock;alternative pop;latin pop;latin;english;club;2010s;brostep;art pop;electro-disco;2020s;electronic;electro;hip hop;reggae;ballad;europop;dance pop;dancehall;englisch,musicbrainz,pop,Pop
+Lewis OfMan,Lewis OfMan,100,FR,,TRUE,NA,NA,NA,NA,NA
+Billie Eilish,Billie Eilish,100,US,electropop;alternative pop;pop;dark pop;alternative r&b;art pop;pity pop;indie pop;alt-pop;contemporary r&b;bedroom pop;singer-songwriter;2010s;2020s;electronic;electronica;alternative;female vocals;pop rock;queer;pop soul;gen z;downtempo;usa;lo-fi;leftfield;english;indietronica;los angeles;teen pop;progressive pop;trap;sad girl pop;late 2010s;nepo baby;englisch,TRUE,NA,electropop;alternative pop;pop;dark pop;alternative r&b;art pop;pity pop;indie pop;alt-pop;contemporary r&b;bedroom pop;singer-songwriter;2010s;2020s;electronic;electronica;alternative;female vocals;pop rock;queer;pop soul;gen z;downtempo;usa;lo-fi;leftfield;english;indietronica;los angeles;teen pop;progressive pop;trap;sad girl pop;late 2010s;nepo baby;englisch,musicbrainz,electropop,Electrónica
+Summer Walker,Summer Walker,100,US,soul;r&b;hip hop;neo soul;contemporary r&b;pop;rap;southern soul;deep soul;hip hop soul;pop soul;sxsw;top 100;smooth soul;trap;j. cole;trap soul;anti vax;best female artist,TRUE,NA,soul;r&b;hip hop;neo soul;contemporary r&b;pop;rap;southern soul;deep soul;hip hop soul;pop soul;sxsw;top 100;smooth soul;trap;j. cole;trap soul;anti vax;best female artist,musicbrainz,soul,R&B y soul
+Christina Aguilera,Christina Aguilera,100,US,pop;soul;electropop;dance-pop;teen pop;contemporary r&b;adult contemporary;rock;female vocals;pop and chart,TRUE,NA,pop;soul;electropop;dance-pop;teen pop;contemporary r&b;adult contemporary;rock;female vocals;pop and chart,musicbrainz,pop,Pop
+Mariah Carey,Mariah Carey,100,US,pop;contemporary r&b;soul;dance-pop;christmas music;1990s;2000s;english;r&b;dance;singer-songwriter;hip hop;easy listening;female vocals;quiet storm;pop soul;90s;american;rnb;adult contemporary;girl;whistle register;pop and chart,TRUE,NA,pop;contemporary r&b;soul;dance-pop;christmas music;1990s;2000s;english;r&b;dance;singer-songwriter;hip hop;easy listening;female vocals;quiet storm;pop soul;90s;american;rnb;adult contemporary;girl;whistle register;pop and chart,musicbrainz,pop,Pop
+Cassie,Cassie,100,US,pop;dance;hip hop;hip hop rnb and dance hall;r&b,TRUE,NA,pop;dance;hip hop;hip hop rnb and dance hall;r&b,musicbrainz,pop,Pop
+For K,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Melanie Martinez,Melanie Martinez,100,US,indie pop;pop;alternative pop;creepy pop;indie;alternative;female vocalists;dark pop;2010s;art pop;millennial;2020s;alternative rock;folk;emo pop;abuser;rapist,TRUE,NA,indie pop;pop;alternative pop;creepy pop;indie;alternative;female vocalists;dark pop;2010s;art pop;millennial;2020s;alternative rock;folk;emo pop;abuser;rapist,musicbrainz,indie pop,Indie y alternativo
+Sean Paul,Sean Paul,100,JM,dancehall;pop;ragga;reggae;electropop;dance-pop;hip hop;dance;rnb;reggaeton;hip hop rnb and dance hall;caribbean;r&b;pop reggae;gg,TRUE,NA,dancehall;pop;ragga;reggae;electropop;dance-pop;hip hop;dance;rnb;reggaeton;hip hop rnb and dance hall;caribbean;r&b;pop reggae;gg,musicbrainz,dancehall,Electrónica
+Demi Lovato,Demi Lovato,100,US,pop;pop rock;teen pop;dance-pop;electropop;female vocals;english;queer;rock;synthpop;dance;2010s;alien lives matter;vyrzukhisuc-artiest,TRUE,NA,pop;pop rock;teen pop;dance-pop;electropop;female vocals;english;queer;rock;synthpop;dance;2010s;alien lives matter;vyrzukhisuc-artiest,musicbrainz,pop,Pop
+Chromatics,Chromatics,100,US,electronic;synth-pop;dream pop;pop,TRUE,NA,electronic;synth-pop;dream pop;pop,musicbrainz,electronic,Electrónica
+Clara La San,Clara La San,100,GB,r&b,TRUE,NA,r&b,musicbrainz,r&b,R&B y soul
+Tyler,Bonnie Tyler,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Sade,Sade,100,GB,smooth jazz;soul;jazz pop;female singer;contemporary r&b;smooth soul;sophisti-pop;jazz;trip hop;downtempo;pop;british;uk;quiet storm;english;am;r&b;classic pop and rock,TRUE,NA,smooth jazz;soul;jazz pop;female singer;contemporary r&b;smooth soul;sophisti-pop;jazz;trip hop;downtempo;pop;british;uk;quiet storm;english;am;r&b;classic pop and rock,musicbrainz,smooth jazz,Jazz y blues
+GeezyDee,GeezyDee,100,CO,trap;trap latino;trap colombiano,TRUE,NA,trap;trap latino;trap colombiano,musicbrainz,trap,Rap y hip hop
+Alcolirykoz,Alcolirykoz,100,NA,,TRUE,NA,NA,NA,NA,NA
+"Gotay ""El Autentiko""",NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Y1EF,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Robin S,Robin S,100,US,nuno;vocal house;hip hop rnb and dance hall,TRUE,NA,nuno;vocal house;hip hop rnb and dance hall,musicbrainz,vocal house,Electrónica
+ANOTR,ANOTR,100,NA,house,TRUE,NA,house,musicbrainz,house,Electrónica
+TORYONTHEBEAT,TORYONTHEBEAT,100,NA,,TRUE,NA,NA,NA,NA,NA
+Jonas Blue,Jonas Blue,100,GB,house;tropical house;electronic;dance;electronica;dance-pop;edm,TRUE,NA,house;tropical house;electronic;dance;electronica;dance-pop;edm,musicbrainz,house,Electrónica
+MoBlack,MoBlack,100,IT,afro house,TRUE,NA,afro house,musicbrainz,afro house,Electrónica
+Ash,Ash,100,GB,alternative rock;britpop;indie rock;power pop;pop punk;rock;post-britpop;soundtrack;punk;punk rock;uk;game;video game;indie pop;noise pop;northern irish;vgm;rock and indie;northern ireland,TRUE,NA,alternative rock;britpop;indie rock;power pop;pop punk;rock;post-britpop;soundtrack;punk;punk rock;uk;game;video game;indie pop;noise pop;northern irish;vgm;rock and indie;northern ireland,musicbrainz,alternative rock,Rock y metal
+Gadjo,Gadjo,100,DE,electronic;house,TRUE,NA,electronic;house,musicbrainz,electronic,Electrónica
+Dj Johnny By,Dj Johnny By,100,NA,,TRUE,NA,NA,NA,NA,NA
+Enam,Enam,100,NL,,TRUE,NA,NA,NA,NA,NA
+WizTheMc,WizTheMc,100,NA,pop rap,TRUE,NA,pop rap,musicbrainz,pop rap,Rap y hip hop
+Mr. Belt & Wezol,Mr. Belt & Wezol,100,NL,,TRUE,NA,NA,NA,NA,NA
+&ME,&ME,100,NA,house,TRUE,NA,house,musicbrainz,house,Electrónica
+Francis Mercier,Francis Mercier,100,NA,,TRUE,NA,NA,NA,NA,NA
+SELKER,Selker,100,NA,,TRUE,NA,NA,NA,NA,NA
+Lizwi,Lizwi,100,NA,,TRUE,NA,NA,NA,NA,NA
+Nightcrawlers,Nightcrawlers,100,GB,scottish;british;euro house;house;electronic;pop and chart;uk,TRUE,NA,scottish;british;euro house;house;electronic;pop and chart;uk,musicbrainz,euro house,Electrónica
+HAVEN.,Haven,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+JACK MARLOW,Jack Marlow,100,GB,,TRUE,NA,NA,NA,NA,NA
+Kerri Chandler,Kerri Chandler,100,US,deep house;dance;house;garage house;garage music,TRUE,NA,deep house;dance;house;garage house;garage music,musicbrainz,deep house,Electrónica
+Adeva,Adeva,100,US,house;garage music,TRUE,NA,house;garage music,musicbrainz,house,Electrónica
+LOSTBOYJAY,LOSTBOYJAY,100,NA,,TRUE,NA,NA,NA,NA,NA
+dentist,Dentist,100,NA,,TRUE,NA,NA,NA,NA,NA
+Linho,LINHO,100,DE,,TRUE,NA,NA,NA,NA,NA
+Layo & Bushwacka!,Layo & Bushwacka!,100,GB,dance and electronica,TRUE,NA,dance and electronica,musicbrainz,dance and electronica,Electrónica
+Kristine W,Kristine W,100,US,vocal house,TRUE,NA,vocal house,musicbrainz,vocal house,Electrónica
+Stryv,STRYV,100,NA,,TRUE,NA,NA,NA,NA,NA
+Toman,Toman,100,NL,house;minimal techno;tech house;deep tech,TRUE,NA,house;minimal techno;tech house;deep tech,musicbrainz,house,Electrónica
+Marshall Jefferson,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Zara Muzzic,Zara Muzzic,100,NA,,TRUE,NA,NA,NA,NA,NA
+Danny Tenaglia,Danny Tenaglia,100,US,techno;progressive house;tribal house;garage music,TRUE,NA,techno;progressive house;tribal house;garage music,musicbrainz,techno,Electrónica
+Whitney Mkok,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Dualshock,Lil Dualshock 2,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Everything But The Girl,Everything but the Girl,100,GB,electronic;dance;jazz pop;sophisti-pop;downtempo;house;electronica;pop;british;alternative dance;rock music;club;popular music;neo-acoustic;uk;english;chill;pop and chart,TRUE,NA,electronic;dance;jazz pop;sophisti-pop;downtempo;house;electronica;pop;british;alternative dance;rock music;club;popular music;neo-acoustic;uk;english;chill;pop and chart,musicbrainz,electronic,Electrónica
+Miró Evander,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Zerb,Zerb,100,BR,house;tropical house,TRUE,NA,house;tropical house,musicbrainz,house,Electrónica
+A.D.O.R.,A.D.O.R.,100,US,,TRUE,NA,NA,NA,NA,NA
+Anderson .Paak,Anderson .Paak,100,US,r&b;soul;alternative hip hop;hip hop;alternative r&b;funk;alternative;neo soul;contemporary r&b;indie r&b;rap,TRUE,NA,r&b;soul;alternative hip hop;hip hop;alternative r&b;funk;alternative;neo soul;contemporary r&b;indie r&b;rap,musicbrainz,r&b,R&B y soul
+Bruno Mars,Bruno Mars,100,US,pop;funk;r&b;hip hop;contemporary r&b;rock;new wave;reggae;soul;new jack swing;contemporary pop/rock;2010s;relic inn;music for soccer moms;pop rock;pop soul;synth funk;a filk artist,TRUE,NA,pop;funk;r&b;hip hop;contemporary r&b;rock;new wave;reggae;soul;new jack swing;contemporary pop/rock;2010s;relic inn;music for soccer moms;pop rock;pop soul;synth funk;a filk artist,musicbrainz,pop,Pop
+Mac Miller,Mac Miller,100,US,hip hop;pennsylvania;abstract hip hop;jazz rap;pop rap;neo soul;alternative hip hop;underground hip hop;east coast hip hop,TRUE,NA,hip hop;pennsylvania;abstract hip hop;jazz rap;pop rap;neo soul;alternative hip hop;underground hip hop;east coast hip hop,musicbrainz,hip hop,Rap y hip hop
+dvsn,dvsn,100,CA,r&b;contemporary r&b;alternative r&b,TRUE,NA,r&b;contemporary r&b;alternative r&b,musicbrainz,r&b,R&B y soul
+Vulfpeck,Vulfpeck,100,US,funk;indie;indie pop,TRUE,NA,funk;indie;indie pop,musicbrainz,funk,R&B y soul
+James Brown,James Brown,100,US,soul;funk;film soundtrack;disco;rhythm & blues;blues;christmas music;american;rnb;rhythm and blues;rock and indie,TRUE,NA,soul;funk;film soundtrack;disco;rhythm & blues;blues;christmas music;american;rnb;rhythm and blues;rock and indie,musicbrainz,soul,R&B y soul
+Crudo Means Raw,Crudo Means Raw,100,NA,,TRUE,NA,NA,NA,NA,NA
+A$AP Rocky,A$AP Rocky,100,US,hip hop;east coast hip hop;cloud rap;experimental hip hop;trap;pop rap;underground hip hop;hardcore hip hop;rap;nigo,TRUE,NA,hip hop;east coast hip hop;cloud rap;experimental hip hop;trap;pop rap;underground hip hop;hardcore hip hop;rap;nigo,musicbrainz,hip hop,Rap y hip hop
+Future,Future,100,US,hip hop;trap;trap rap;southern hip hop;dirty south;english;2010s;2020s;rap;usa;contemporary r&b;englisch;relic inn,TRUE,NA,hip hop;trap;trap rap;southern hip hop;dirty south;english;2010s;2020s;rap;usa;contemporary r&b;englisch;relic inn,musicbrainz,hip hop,Rap y hip hop
+2Pac,2Pac,100,US,gangsta rap;hip hop;west coast hip hop;political hip hop;conscious hip hop;g-funk;death by murder;90s;electronic;pop rap;horrorcore;hardcore hip hop;bay area rap;old school hip hop;bay area hip hop;american;hip-hop;1990s;west coast hip-hop;death by gun;2 pac;temor a la muerte;2008 universal fire victim;eastcoast killa;in the air;unil the end of time;hip hop rnb and dance hall;above the rim,TRUE,NA,gangsta rap;hip hop;west coast hip hop;political hip hop;conscious hip hop;g-funk;death by murder;90s;electronic;pop rap;horrorcore;hardcore hip hop;bay area rap;old school hip hop;bay area hip hop;american;hip-hop;1990s;west coast hip-hop;death by gun;2 pac;temor a la muerte;2008 universal fire victim;eastcoast killa;in the air;unil the end of time;hip hop rnb and dance hall;above the rim,musicbrainz,gangsta rap,Rap y hip hop
+Nas,Nas,100,US,hip hop;east coast hip hop;boom bap;east coast hip-hop;rap musicians;pop;rap;rnb;deep soul;gangsta rap;god;hip hop soul;pop soul;conscious rap;top 100;smooth soul;r&b;jazz rap;top 10;trap soul;top 5;top 50;hiphop;pop rap;us;hardcore hip hop;relic inn;hip hop rnb and dance hall;the lost prophecy;conscious hip hop,TRUE,NA,hip hop;east coast hip hop;boom bap;east coast hip-hop;rap musicians;pop;rap;rnb;deep soul;gangsta rap;god;hip hop soul;pop soul;conscious rap;top 100;smooth soul;r&b;jazz rap;top 10;trap soul;top 5;top 50;hiphop;pop rap;us;hardcore hip hop;relic inn;hip hop rnb and dance hall;the lost prophecy;conscious hip hop,musicbrainz,hip hop,Rap y hip hop
+The Notorious B.I.G.,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+N.W.A.,N.W.A,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Cypress Hill,Cypress Hill,100,US,hip hop;west coast hip hop;rapcore;gangsta rap;alternative rap;hardcore rap;rap rock;chicano rap;boom bap;hardcore hip hop;rap-rock;latin rap;gangster rap;west coast rap;psychedelic rap;american;hip-hop;nu metal;hiphop;rap metal;us;rock and indie;alternative hip hop;brostep,TRUE,NA,hip hop;west coast hip hop;rapcore;gangsta rap;alternative rap;hardcore rap;rap rock;chicano rap;boom bap;hardcore hip hop;rap-rock;latin rap;gangster rap;west coast rap;psychedelic rap;american;hip-hop;nu metal;hiphop;rap metal;us;rock and indie;alternative hip hop;brostep,musicbrainz,hip hop,Rap y hip hop
+Lil Jon & The East Side Boyz,Lil Jon & The East Side Boyz,100,NA,hip hop;crunk;pop rap;contemporary r&b;hardcore hip hop;atlanta bass;hip hop rnb and dance hall,TRUE,NA,hip hop;crunk;pop rap;contemporary r&b;hardcore hip hop;atlanta bass;hip hop rnb and dance hall,musicbrainz,hip hop,Rap y hip hop
+Eazy-E,Eazy‐E,100,US,hip hop;gangsta rap;g-funk;west coast hip hop,TRUE,NA,hip hop;gangsta rap;g-funk;west coast hip hop,musicbrainz,hip hop,Rap y hip hop
+Ice Cube,Ice Cube,100,US,hip hop;gangsta rap;west coast hip hop;hardcore hip hop;political hip hop;g-funk;american;hip-hop;west coast hip-hop;pop rap;political rap;boom bap;relic inn;hip hop rnb and dance hall,TRUE,NA,hip hop;gangsta rap;west coast hip hop;hardcore hip hop;political hip hop;g-funk;american;hip-hop;west coast hip-hop;pop rap;political rap;boom bap;relic inn;hip hop rnb and dance hall,musicbrainz,hip hop,Rap y hip hop
+Snoop Dogg,Snoop Dogg,100,US,hip hop;gangsta rap;g-funk;west coast hip hop;rock;pop;drum and bass;rap;dance;house;funk;electronica;pop rap;california;god;christian rap;religious;contemporary gospel;sxsw;top 100;christian hip hop;r&b;afro house;gospel rap;old school hip hop;california music;funk brasileiro;self made millionaire;austin city limits;reggae;contemporary christian;hip hop rnb and dance hall;relic inn;criminal;2008 universal fire victim;kevin haden;pro trump;american;hip-hop;west coast hip-hop,TRUE,NA,hip hop;gangsta rap;g-funk;west coast hip hop;rock;pop;drum and bass;rap;dance;house;funk;electronica;pop rap;california;god;christian rap;religious;contemporary gospel;sxsw;top 100;christian hip hop;r&b;afro house;gospel rap;old school hip hop;california music;funk brasileiro;self made millionaire;austin city limits;reggae;contemporary christian;hip hop rnb and dance hall;relic inn;criminal;2008 universal fire victim;kevin haden;pro trump;american;hip-hop;west coast hip-hop,musicbrainz,hip hop,Rap y hip hop
+Wu-Tang Clan,Wu‐Tang Clan,100,US,hip hop;boom bap;east coast hip hop;hardcore hip hop;rap;hip-hop;usa;new york;hiphop;gangsta rap;wu-tang;us;instrumental hip hop;conscious hip hop;hip hop rnb and dance hall,TRUE,NA,hip hop;boom bap;east coast hip hop;hardcore hip hop;rap;hip-hop;usa;new york;hiphop;gangsta rap;wu-tang;us;instrumental hip hop;conscious hip hop;hip hop rnb and dance hall,musicbrainz,hip hop,Rap y hip hop
+Dr. Dre,Dr. Dre,100,US,hip hop;west coast hip hop;gangsta rap;g-funk;pop rap;hardcore hip hop;instrumental hip hop;rap;producer;rapper;classic pop and rock;relic inn;alliteration;ai slop,TRUE,NA,hip hop;west coast hip hop;gangsta rap;g-funk;pop rap;hardcore hip hop;instrumental hip hop;rap;producer;rapper;classic pop and rock;relic inn;alliteration;ai slop,musicbrainz,hip hop,Rap y hip hop
+Compton's Most Wanted,Compton’s Most Wanted,100,NA,hip hop;gangsta rap;west coast hip hop,TRUE,NA,hip hop;gangsta rap;west coast hip hop,musicbrainz,hip hop,Rap y hip hop
+Big Pun,Big Pun,100,US,hip hop;gangsta rap;east coast hip hop;hardcore hip hop,TRUE,NA,hip hop;gangsta rap;east coast hip hop;hardcore hip hop,musicbrainz,hip hop,Rap y hip hop
+Fatman Scoop,Fatman Scoop,100,US,hip hop;pop;drum and bass;dubstep;dance;house;electro;bass;techno;electronica;disco;tech house;funky house;progressive house;uk garage;latin;club;edm;alternative hip hop;bassline;caribbean;r&b;trap;future bass;bass house;jackin house,TRUE,NA,hip hop;pop;drum and bass;dubstep;dance;house;electro;bass;techno;electronica;disco;tech house;funky house;progressive house;uk garage;latin;club;edm;alternative hip hop;bassline;caribbean;r&b;trap;future bass;bass house;jackin house,musicbrainz,hip hop,Rap y hip hop
+Ocean Wisdom,Ocean Wisdom,100,GB,hip hop;grime,TRUE,NA,hip hop;grime,musicbrainz,hip hop,Rap y hip hop
+The D.O.C.,The D.O.C.,100,US,hip hop;west coast hip hop;gangsta rap;hardcore hip hop;g-funk;g funk;old school hip hop;boom bap;conscious hip hop,TRUE,NA,hip hop;west coast hip hop;gangsta rap;hardcore hip hop;g-funk;g funk;old school hip hop;boom bap;conscious hip hop,musicbrainz,hip hop,Rap y hip hop
+Fugees,Fugees,100,US,hip hop;alternative hip hop;contemporary r&b;neo-soul;neo soul;pop soul;boom bap;conscious hip hop;east coast hip hop;progressive hip hop;new jersey rap;soul;american;hip-hop;rnb;alternative hip-hop;hip hop rnb and dance hall;hardcore hip hop,TRUE,NA,hip hop;alternative hip hop;contemporary r&b;neo-soul;neo soul;pop soul;boom bap;conscious hip hop;east coast hip hop;progressive hip hop;new jersey rap;soul;american;hip-hop;rnb;alternative hip-hop;hip hop rnb and dance hall;hardcore hip hop,musicbrainz,hip hop,Rap y hip hop
+Gera MX,Gera MX,100,MX,,TRUE,NA,NA,NA,NA,NA
+Krist on the Beat,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Plex,Maceo Plex,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+RobGz,RobGz,100,NA,,TRUE,NA,NA,NA,NA,NA
+Anonimus,Anonimus,100,NA,hip hop,TRUE,NA,hip hop,musicbrainz,hip hop,Rap y hip hop
+Tove Lo,Tove Lo,100,SE,electropop;dance-pop;female vocals;pop;indie pop;alternative pop;contemporary r&b;electronic;top 40,TRUE,NA,electropop;dance-pop;female vocals;pop;indie pop;alternative pop;contemporary r&b;electronic;top 40,musicbrainz,electropop,Electrónica
+Juliito,Juliito,100,NA,,TRUE,NA,NA,NA,NA,NA
+YSY A,YSY A,100,AR,trap latino;argentina;musica argentina;trap argentino,TRUE,NA,trap latino;argentina;musica argentina;trap argentino,musicbrainz,trap latino,Urbano latino
+Star Trash,Star Trash,100,NA,,TRUE,NA,NA,NA,NA,NA
+Blksmiith,BLKSMIITH,100,NA,electronic;jungle;breakcore,TRUE,NA,electronic;jungle;breakcore,musicbrainz,electronic,Electrónica
+Sewerslvt,Sewerslvt,100,NA,drum and bass;breakcore;atmospheric drum and bass;alliteration;electronic;jungle;experimental;speedcore;hyperpop;noise;_download mixes,TRUE,NA,drum and bass;breakcore;atmospheric drum and bass;alliteration;electronic;jungle;experimental;speedcore;hyperpop;noise;_download mixes,musicbrainz,drum and bass,Electrónica
+TOKYOPILL,TOKYOPILL,100,NA,rapecore,TRUE,NA,rapecore,musicbrainz,rapecore,Rap y hip hop
+black balloons,black balloons,100,NA,jungle;trip hop;electronic;breakcore;dance;drum and bass,TRUE,NA,jungle;trip hop;electronic;breakcore;dance;drum and bass,musicbrainz,electronic,Electrónica
+Goreshit,goreshit,100,NA,breakcore;lolicore;electronic;gabber;noise;speedcore;jungle;hardcore;ambient;rave;idm;breakbeat;breaks;schranz;hyperpop;terrorcore;_merge recordings,TRUE,NA,breakcore;lolicore;electronic;gabber;noise;speedcore;jungle;hardcore;ambient;rave;idm;breakbeat;breaks;schranz;hyperpop;terrorcore;_merge recordings,musicbrainz,electronic,Electrónica
+Pizza Hotline,Pizza Hotline,100,NA,drum and bass;jungle;vaporwave,TRUE,NA,drum and bass;jungle;vaporwave,musicbrainz,drum and bass,Electrónica
+optic core,optic core,100,NA,trance;electronic;downtempo;drum and bass;jungle;breakcore;ambient;idm;breakbeat;glitch;cybercore;nostalgic;liquid dnb;atmospheric drum and bass;y2k;ambient jungle;intelligent dnb;atmospheric breakcore,TRUE,NA,trance;electronic;downtempo;drum and bass;jungle;breakcore;ambient;idm;breakbeat;glitch;cybercore;nostalgic;liquid dnb;atmospheric drum and bass;y2k;ambient jungle;intelligent dnb;atmospheric breakcore,musicbrainz,trance,Electrónica
+Xxtarlit⚸,Xxtarlit⚸,100,NA,breakcore,TRUE,NA,breakcore,musicbrainz,NA,NA
+strxwberrymilk,strxwberrymilk,100,DE,drum and bass;breakcore;breakbeat,TRUE,NA,drum and bass;breakcore;breakbeat,musicbrainz,drum and bass,Electrónica
+ooxygen,ooxygen,100,NA,,TRUE,NA,NA,NA,NA,NA
+Nedaj,Nedaj,100,NA,drum and bass,TRUE,NA,drum and bass,musicbrainz,drum and bass,Electrónica
+snafu,Snafu,100,GB,rock;progressive rock,TRUE,NA,rock;progressive rock,musicbrainz,rock,Rock y metal
+Vertigoaway,vertigoaway,100,US,,TRUE,NA,NA,NA,NA,NA
+Rory in early 20s,Rory in early 20s,100,UA,breakcore,TRUE,NA,breakcore,musicbrainz,NA,NA
+SAGEISKAMI,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+usedcvnt,usedcvnt,100,LV,breakcore;jungle;_dl,TRUE,NA,breakcore;jungle;_dl,musicbrainz,NA,NA
+Pisca,pisca,100,NA,breakcore;atmospheric drum and bass,TRUE,NA,breakcore;atmospheric drum and bass,musicbrainz,atmospheric drum and bass,Electrónica
+Ftlframe,FTLFRAME,100,ID,breakcore;electronic;ambient;idm;drum & bass;bandung;intelligent drum & bass,TRUE,NA,breakcore;electronic;ambient;idm;drum & bass;bandung;intelligent drum & bass,musicbrainz,electronic,Electrónica
+aak3,aak3,100,IT,,TRUE,NA,NA,NA,NA,NA
+Windowshopping,Windowshopping,100,NA,breakcore,TRUE,NA,breakcore,musicbrainz,NA,NA
+Passing Currents,Passing Currents,100,NA,,TRUE,NA,NA,NA,NA,NA
+Eden FM,Eden FM,100,NA,,TRUE,NA,NA,NA,NA,NA
+Jeron Braxton,Jeron Braxton,100,NA,,TRUE,NA,NA,NA,NA,NA
+Ангелочек,ангелочек,100,RU,,TRUE,NA,NA,NA,NA,NA
+mikura,mikura,100,NA,,TRUE,NA,NA,NA,NA,NA
+kaystrueno,kaystrueno,100,NA,,TRUE,NA,NA,NA,NA,NA
+Zof Ziro,Zof Ziro,100,NA,,TRUE,NA,NA,NA,NA,NA
+Granuja,Granuja,100,CO,,TRUE,NA,NA,NA,NA,NA
+Anyone/Cualkiera,Anyone/Cualkiera,100,NA,,TRUE,NA,NA,NA,NA,NA
+ZetaZeta,ZetaZeta,100,NA,,TRUE,NA,NA,NA,NA,NA
+Buhodermia 夜,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+El Jose,El Jose,100,ES,,TRUE,NA,NA,NA,NA,NA
+Almost Blue,Almost Blue,100,US,,TRUE,NA,NA,NA,NA,NA
+La Gra$a,La Gra$a,100,NA,,TRUE,NA,NA,NA,NA,NA
+Gordo Sarkasmus,Gordo Sarkasmus,100,NA,,TRUE,NA,NA,NA,NA,NA
+Kase.O,Kase.O,100,ES,,TRUE,NA,NA,NA,NA,NA
+N. Hardem,N. Hardem,100,NA,,TRUE,NA,NA,NA,NA,NA
+Sr Pablo,Sr. Pablo,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Noiseferatu,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Rapiphero Noiseferatu,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Coti,Coti,100,GR,,TRUE,NA,NA,NA,NA,NA
+Gustavo Cerati,Gustavo Cerati,100,AR,singer-songwriter;rock;downtempo;alternative rock;alternative dance;trip hop;supremo,TRUE,NA,singer-songwriter;rock;downtempo;alternative rock;alternative dance;trip hop;supremo,musicbrainz,singer-songwriter,Pop
+No Te Va Gustar,No Te Va Gustar,100,UY,,TRUE,NA,NA,NA,NA,NA
+Fito Paez,Fito Páez,100,AR,rock;latin pop,TRUE,NA,rock;latin pop,musicbrainz,rock,Rock y metal
+La Quinta Estacion,La Quinta Estación,100,ES,pop;latin;pop rock;latin pop;latin ballad;rock;español;españa;la quinta estacion,TRUE,NA,pop;latin;pop rock;latin pop;latin ballad;rock;español;españa;la quinta estacion,musicbrainz,pop,Pop
+Tranzas,Tranzas,100,EC,,TRUE,NA,NA,NA,NA,NA
+Luis Fonsi,Luis Fonsi,100,PR,pop;latin pop;latin;dance;ballad;reggaeton;despacito;yo no me doy por vencido,TRUE,NA,pop;latin pop;latin;dance;ballad;reggaeton;despacito;yo no me doy por vencido,musicbrainz,pop,Pop
+Bebe,Bebe Rexha,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Marc Anthony,Marc Anthony,100,US,salsa;latin pop;latin;pop;ballad;rock;american,TRUE,NA,salsa;latin pop;latin;pop;ballad;rock;american,musicbrainz,salsa,Tropical
+Kalimba,Kalimba,100,MX,latin;pop;rock;latin pop,TRUE,NA,latin;pop;rock;latin pop,musicbrainz,latin,Latino (otros)
+Ricky Martin,Ricky Martin,100,PR,latin pop;dance-pop;pop;electropop;latin;queer;electro latino;ballad;reggaeton;contemporary pop/rock;lgbtqi;music of latin america;puerto rican,TRUE,NA,latin pop;dance-pop;pop;electropop;latin;queer;electro latino;ballad;reggaeton;contemporary pop/rock;lgbtqi;music of latin america;puerto rican,musicbrainz,latin pop,Pop
+Alejandro Sanz,Alejandro Sanz,100,ES,latin pop;pop;latin;rock;singer-songwriter;soft rock;flamenco pop;balada romántica;ballad;pop rock;rock en español;español;españa;duetos,TRUE,NA,latin pop;pop;latin;rock;singer-songwriter;soft rock;flamenco pop;balada romántica;ballad;pop rock;rock en español;español;españa;duetos,musicbrainz,latin pop,Pop
+Natalia Lafourcade,Natalia Lafourcade,100,MX,pop;latin pop;folk pop;singer-songwriter;female vocals;latin;latin american;rock;pop rock,TRUE,NA,pop;latin pop;folk pop;singer-songwriter;female vocals;latin;latin american;rock;pop rock,musicbrainz,pop,Pop
+Los Rodriguez,Los Rodríguez,100,ES,rock,TRUE,NA,rock,musicbrainz,rock,Rock y metal
+Santiago Cruz,Santiago Cruz,100,CO,latin;latin pop,TRUE,NA,latin;latin pop,musicbrainz,latin,Latino (otros)
+Víctor Manuelle,Víctor Manuelle,100,PR,salsa;latin;latin pop,TRUE,NA,salsa;latin;latin pop,musicbrainz,salsa,Tropical
+Linkin Park,Linkin Park,100,US,nu metal;rock;rap rock;metal;alternative rock;rap metal;alternative metal;pop;electropop;post-grunge;pop rock;heavy metal;hip hop;hard rock;rapcore;alt rock;electronic rock;american;usa;art rock;aak;américain;united states;the greatest;industrial rock;new metal;nu-metal;rock and indie;roxette,TRUE,NA,nu metal;rock;rap rock;metal;alternative rock;rap metal;alternative metal;pop;electropop;post-grunge;pop rock;heavy metal;hip hop;hard rock;rapcore;alt rock;electronic rock;american;usa;art rock;aak;américain;united states;the greatest;industrial rock;new metal;nu-metal;rock and indie;roxette,musicbrainz,nu metal,Rock y metal
+Adele,Adele,100,GB,pop;soul;blue-eyed soul;pop soul;neo soul;singer-songwriter;r&b;2010s;blues-pop;aln-sh;jazz;adult contemporary;adele;music for soccer moms;singer;pop and chart;blue eyed soul;alternative/indie rock;adult alternative pop/rock;english singer,TRUE,NA,pop;soul;blue-eyed soul;pop soul;neo soul;singer-songwriter;r&b;2010s;blues-pop;aln-sh;jazz;adult contemporary;adele;music for soccer moms;singer;pop and chart;blue eyed soul;alternative/indie rock;adult alternative pop/rock;english singer,musicbrainz,pop,Pop
+Nickelback,Nickelback,100,CA,hard rock;post-grunge;rock;pop rock;alternative rock;alternative metal;grunge;funk rock;electropop;death metal;canadian;pop and chart;music_for_people_who_dislike_music,TRUE,NA,hard rock;post-grunge;rock;pop rock;alternative rock;alternative metal;grunge;funk rock;electropop;death metal;canadian;pop and chart;music_for_people_who_dislike_music,musicbrainz,hard rock,Rock y metal
+Coldplay,Coldplay,100,GB,alternative rock;pop;pop rock;british;rock;post-britpop;uk;britpop;piano rock;indie rock;dream pop;art pop;britannique;indie pop;piano pop;english;parlophone;rock and indie;ambient pop;pop/rock;chapel;big music,TRUE,NA,alternative rock;pop;pop rock;british;rock;post-britpop;uk;britpop;piano rock;indie rock;dream pop;art pop;britannique;indie pop;piano pop;english;parlophone;rock and indie;ambient pop;pop/rock;chapel;big music,musicbrainz,alternative rock,Rock y metal
+Joaquín Sabina,Joaquín Sabina,100,ES,rock;pop rock;pop;latin ballad;singer-songwriter,TRUE,NA,rock;pop rock;pop;latin ballad;singer-songwriter,musicbrainz,rock,Rock y metal
+Tamara Castro,Tamara Castro,100,NA,folclore folklore,TRUE,NA,folclore folklore,musicbrainz,folclore folklore,Folk y country
+Pablo Alborán,Pablo Alborán,100,ES,pop;latin;latin pop;singer-songwriter,TRUE,NA,pop;latin;latin pop;singer-songwriter,musicbrainz,pop,Pop
+Morat,Morat,100,CO,latin;latin pop,TRUE,NA,latin;latin pop,musicbrainz,latin,Latino (otros)
+Julieta Venegas,Julieta Venegas,100,MX,pop;indie pop;pop rock;rock;folk rock;alternative;latin;alternative music,TRUE,NA,pop;indie pop;pop rock;rock;folk rock;alternative;latin;alternative music,musicbrainz,pop,Pop
+Caramelos De Cianuro,Caramelos de Cianuro,100,VE,,TRUE,NA,NA,NA,NA,NA
+Andrés Calamaro,Andrés Calamaro,100,AR,rock;argentina,TRUE,NA,rock;argentina,musicbrainz,rock,Rock y metal
+ChocQuibTown,ChocQuibTown,100,CO,latin;latin urban;reggaeton;hip hop;latin pop;co;hiphop,TRUE,NA,latin;latin urban;reggaeton;hip hop;latin pop;co;hiphop,musicbrainz,latin,Latino (otros)
+Celia Cruz,Celia Cruz,100,CU,salsa;latin pop;latin;bolero;guaracha;70s;80s;90s;60s;spanish;female vocalists;00s;cuba;classic pop and rock;50s,TRUE,NA,salsa;latin pop;latin;bolero;guaracha;70s;80s;90s;60s;spanish;female vocalists;00s;cuba;classic pop and rock;50s,musicbrainz,salsa,Tropical
+Vicente Garcia,Vicente García,100,DO,bachata;merengue;latin,TRUE,NA,bachata;merengue;latin,musicbrainz,bachata,Tropical
+Sin Bandera,Sin Bandera,100,MX,pop;latin;latin pop;r&b;rnb;mexican,TRUE,NA,pop;latin;latin pop;r&b;rnb;mexican,musicbrainz,pop,Pop
+Juan Pablo Vega,Juan Pablo Vega,100,NA,,TRUE,NA,NA,NA,NA,NA
+Aterciopelados,Aterciopelados,100,CO,rock;alternative rock;latin;español;colombia;alternaive rock,TRUE,NA,rock;alternative rock;latin;español;colombia;alternaive rock,musicbrainz,rock,Rock y metal
+Cali Y El Dandee,Cali y El Dandee,100,CO,latin pop;latin;latin urban,TRUE,NA,latin pop;latin;latin urban,musicbrainz,latin pop,Pop
+Sanalejo,Sanalejo,100,CO,latin pop;latin;pop,TRUE,NA,latin pop;latin;pop,musicbrainz,latin pop,Pop
+Bunbury,Bunbury,100,ES,rock;pop;latin rock;latin;spanish,TRUE,NA,rock;pop;latin rock;latin;spanish,musicbrainz,rock,Rock y metal
+Rosana,Rosana,100,ES,singer-songwriter;latin pop;pop,TRUE,NA,singer-songwriter;latin pop;pop,musicbrainz,singer-songwriter,Pop
+Jorge Drexler,Jorge Drexler,100,UY,latin ballad,TRUE,NA,latin ballad,musicbrainz,latin ballad,Pop
+Cabas,Cabas,100,CO,latin;latin pop,TRUE,NA,latin;latin pop,musicbrainz,latin,Latino (otros)
+Reik,Reik,100,MX,latin;pop rock;ballad;pop;latin ballad;latin pop,TRUE,NA,latin;pop rock;ballad;pop;latin ballad;latin pop,musicbrainz,latin,Latino (otros)
+Jesse & Joy,Jesse & Joy,100,NA,pop;latin;ballad;latin pop;rock;español;méxico,TRUE,NA,pop;latin;ballad;latin pop;rock;español;méxico,musicbrainz,pop,Pop
+Kany García,Kany García,100,PR,latin pop;latin;pop;world;reggaeton,TRUE,NA,latin pop;latin;pop;world;reggaeton,musicbrainz,latin pop,Pop
+Bad Gyal,Bad Gyal,100,NA,neoperreo;reggaeton;dancehall;trap latino,TRUE,NA,neoperreo;reggaeton;dancehall;trap latino,musicbrainz,neoperreo,Urbano latino
+Sevdaliza,Sevdaliza,100,NL,electronic;trip hop;art pop;pop;dance;experimental;hip hop;indie;electronica;edm;ambient pop;alternative singer/songwriter;alternative r&b;trap;left-field pop;avant-garde pop;sevdaliza;elektronisch,TRUE,NA,electronic;trip hop;art pop;pop;dance;experimental;hip hop;indie;electronica;edm;ambient pop;alternative singer/songwriter;alternative r&b;trap;left-field pop;avant-garde pop;sevdaliza;elektronisch,musicbrainz,electronic,Electrónica
+Young Miko,Young Miko,100,PR,hip hop;latin;reggaeton;trap;latin trap;trap latino,TRUE,NA,hip hop;latin;reggaeton;trap;latin trap;trap latino,musicbrainz,hip hop,Rap y hip hop
+Ms Nina,Ms Nina,100,ES,neoperreo;trap latino;reggaeton,TRUE,NA,neoperreo;trap latino;reggaeton,musicbrainz,neoperreo,Urbano latino
+Marshmello,Marshmello,100,US,edm;future bass;hip hop;progressive house;electronic;pop;dance;house;english;trap;trap edm;independent artist,TRUE,NA,edm;future bass;hip hop;progressive house;electronic;pop;dance;house;english;trap;trap edm;independent artist,musicbrainz,edm,Electrónica
+NATHY PELUSO,Nathy Peluso,100,ES,,TRUE,NA,NA,NA,NA,NA
+C. Tangana,C. Tangana,100,ES,hip hop,TRUE,NA,hip hop,musicbrainz,hip hop,Rap y hip hop
+Anitta,Anitta,100,BR,funk;pop;latin pop;latin;reggaeton;teen pop;pop soul;anitta,TRUE,NA,funk;pop;latin pop;latin;reggaeton;teen pop;pop soul;anitta,musicbrainz,funk,R&B y soul
+Nicki Nicole,Nicki Nicole,100,AR,pop rap;latin pop;alternative r&b;trap latino,TRUE,NA,pop rap;latin pop;alternative r&b;trap latino,musicbrainz,pop rap,Rap y hip hop
+Kafu Banton,Kafu Banton,100,PA,latin;reggae;dancehall,TRUE,NA,latin;reggae;dancehall,musicbrainz,latin,Latino (otros)
+Los G4,Los G4,100,NA,,TRUE,NA,NA,NA,NA,NA
+Villano Antillano,Villano Antillano,100,PR,,TRUE,NA,NA,NA,NA,NA
+Ptazeta,Ptazeta,100,ES,,TRUE,NA,NA,NA,NA,NA
+Charli xcx,Charli xcx,100,NA,electropop;hyperpop;dance-pop;electronic;synth-pop;pop;uk;pc music;experimental pop;electroclash;2010s;bubblegum bass;2020s;synthpop;dance;house;new wave;hip hop;electronica;female vocalists;female vocals;indie pop;pop punk;europop;new jack swing;grime;experimental hip hop;art pop;deep dubstep;deconstructed club;left-field pop;avant-garde pop;trance;electro;glitch;pop rock;ambient house;bubblegum pop,TRUE,NA,electropop;hyperpop;dance-pop;electronic;synth-pop;pop;uk;pc music;experimental pop;electroclash;2010s;bubblegum bass;2020s;synthpop;dance;house;new wave;hip hop;electronica;female vocalists;female vocals;indie pop;pop punk;europop;new jack swing;grime;experimental hip hop;art pop;deep dubstep;deconstructed club;left-field pop;avant-garde pop;trance;electro;glitch;pop rock;ambient house;bubblegum pop,musicbrainz,electropop,Electrónica
+Los Melódicos,Los Melódicos,100,VE,latin;merengue;cumbia,TRUE,NA,latin;merengue;cumbia,musicbrainz,latin,Latino (otros)
+El Super Show De Los Vaskez,El Súper Show de Los Váskez,100,NA,,TRUE,NA,NA,NA,NA,NA
+Gabriel Mesa,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Emir Boscán y los Tomasinos,Emir Boscán y los Tomasinos,100,VE,,TRUE,NA,NA,NA,NA,NA
+Billo's Caracas Boys,Billo's Caracas Boys,100,VE,latin;cumbia;tropical,TRUE,NA,latin;cumbia;tropical,musicbrainz,latin,Latino (otros)
+Los Alegres Diablos,Los Alegres Diablos,100,NA,,TRUE,NA,NA,NA,NA,NA
+Aniceto Molina,Aniceto Molina,100,US,cumbia colombiana;latin;vallenato,TRUE,NA,cumbia colombiana;latin;vallenato,musicbrainz,cumbia colombiana,Tropical
+Alma Africana,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Victor Pineiro,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Los Blanco,Los Blanco,100,VE,cumbia;latin,TRUE,NA,cumbia;latin,musicbrainz,cumbia,Tropical
+Los Hispanos,Los Hispanos,100,CO,latin;cumbia,TRUE,NA,latin;cumbia,musicbrainz,latin,Latino (otros)
+Super Combo Los Tropicales,Super Combo Los Tropicales,100,VE,cumbia;latin,TRUE,NA,cumbia;latin,musicbrainz,cumbia,Tropical
+Fruko Y Sus Tesos,Fruko y sus Tesos,100,CO,salsa;latin;bolero,TRUE,NA,salsa;latin;bolero,musicbrainz,salsa,Tropical
+The Latin Brothers,The Latin Brothers,100,CO,salsa;latin,TRUE,NA,salsa;latin,musicbrainz,salsa,Tropical
+Afrosound,Afrosound,100,CO,latin,TRUE,NA,latin,musicbrainz,latin,Latino (otros)
+Los Corraleros De Majagual,Los Corraleros de Majagual,100,CO,latin;cumbia;vallenato,TRUE,NA,latin;cumbia;vallenato,musicbrainz,latin,Latino (otros)
+El Combo De Las Estrellas,El Combo de las Estrellas,100,CO,latin;cumbia;cumbia colombiana,TRUE,NA,latin;cumbia;cumbia colombiana,musicbrainz,latin,Latino (otros)
+Hernán Rojas,Hernán Rojas,100,NA,,TRUE,NA,NA,NA,NA,NA
+Alfredo Gutierrez,Alfredo Gutiérrez,100,CO,latin;vallenato;accordion,TRUE,NA,latin;vallenato;accordion,musicbrainz,latin,Latino (otros)
+Calixto Ochoa,Calixto Ochoa,100,CO,latin;tropical;vallenato,TRUE,NA,latin;tropical;vallenato,musicbrainz,latin,Latino (otros)
+Trio La Rosa,Trío La Rosa,100,CU,,TRUE,NA,NA,NA,NA,NA
+Tania,Tania Maria,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Rodolfo Aicardi,Rodolfo Aicardi,100,CO,latin;tropical;cumbia,TRUE,NA,latin;tropical;cumbia,musicbrainz,latin,Latino (otros)
+Fruko Y Orquesta,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Fernando González,Fernando González,100,CO,latin;cumbia,TRUE,NA,latin;cumbia,musicbrainz,latin,Latino (otros)
+Roberto de la Barrera,Roberto de la Barrera y su Sonora,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+La Gloria Matancera,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Joaquin Bedoya,Joaquín Bedoya,100,NA,,TRUE,NA,NA,NA,NA,NA
+Bernardo Sanchez,Bernardo Sánchez,100,NA,,TRUE,NA,NA,NA,NA,NA
+The Agnes Circle,The Agnes Circle,100,NA,ceramics;end result productions;florian voytek;manic depression records;modern idea;post-punk;rachael redfern;sister flux;the agnes circle;venetian boy;yan'an memory;coldwave,TRUE,NA,ceramics;end result productions;florian voytek;manic depression records;modern idea;post-punk;rachael redfern;sister flux;the agnes circle;venetian boy;yan'an memory;coldwave,musicbrainz,post-punk,Rock y metal
+Lobby,Lobby,100,SK,,TRUE,NA,NA,NA,NA,NA
+Buzz Kull,Buzz Kull,100,AU,ebm;industrial;australian;gothic;electro-industrial,TRUE,NA,ebm;industrial;australian;gothic;electro-industrial,musicbrainz,gothic,Rock y metal
+Blind Delon,Blind Delon,100,FR,post-punk;alternative rock;dark wave;ebm,TRUE,NA,post-punk;alternative rock;dark wave;ebm,musicbrainz,post-punk,Rock y metal
+Figure Study,Figure Study,100,NA,,TRUE,NA,NA,NA,NA,NA
+Forever Grey,Forever Grey,100,NA,dark wave;coldwave,TRUE,NA,dark wave;coldwave,musicbrainz,NA,NA
+Selofan,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+The Actor,The Actor,100,NA,synthipop,TRUE,NA,synthipop,musicbrainz,synthipop,Pop
+Free Weed,Free Weed,100,US,,TRUE,NA,NA,NA,NA,NA
+Martin Dupont,Martin Dupont,100,FR,electronic;french;goth;minimal synth;minimal wave;rock;new wave;gothic;1980s;coldwave,TRUE,NA,electronic;french;goth;minimal synth;minimal wave;rock;new wave;gothic;1980s;coldwave,musicbrainz,electronic,Electrónica
+Kontravoid,Kontravoid,100,NA,industrial;goth;ebm;darkwave;electronic;dark wave;techno;gothic,TRUE,NA,industrial;goth;ebm;darkwave;electronic;dark wave;techno;gothic,musicbrainz,goth,Rock y metal
+November Növelet,November Növelet,100,NA,,TRUE,NA,NA,NA,NA,NA
+Guyer's Connection,Guyer's Connection,100,NA,,TRUE,NA,NA,NA,NA,NA
+Brothers Moving,Brothers Moving,100,US,,TRUE,NA,NA,NA,NA,NA
+Manu Chao,Manu Chao,100,FR,folk;world;french;reggae;latin;ska;spanish;worldbeat;latin alternative;rock;electronic;pop;80s;90s;rap;punk;france;country;world music;french pop;english;rock en español;european;international;00s;musiques du monde;10s;multiple ipi;alternative latin;international fusion;latin alternative rock;music of latin america,TRUE,NA,folk;world;french;reggae;latin;ska;spanish;worldbeat;latin alternative;rock;electronic;pop;80s;90s;rap;punk;france;country;world music;french pop;english;rock en español;european;international;00s;musiques du monde;10s;multiple ipi;alternative latin;international fusion;latin alternative rock;music of latin america,musicbrainz,folk,Folk y country
+Dmitri Shostakovich,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Skinshape,Skinshape,100,NA,psychedelic;alternative rock;folk;experimental;british;alternative;psychedelic rock;bedroom pop,TRUE,NA,psychedelic;alternative rock;folk;experimental;british;alternative;psychedelic rock;bedroom pop,musicbrainz,alternative rock,Rock y metal
+The Valdons,The Valdons,100,US,,TRUE,NA,NA,NA,NA,NA
+The Rolling Stones,The Rolling Stones,100,GB,rock;blues rock;classic rock;british;psychedelic rock;british rhythm & blues;pop rock;rock and roll;blues;rock & roll;grrr!;pop;hard rock;psychedelic pop;roots rock;dance-rock;beat music;uk;reggae;britannique;country;english;merseybeat;mainstream rock;rnb;album rock;british invasion;classic pop and rock;mick jagger;rhythm & blues;reino unido;live;greatest hits;the-rolling-stones;essentials;some girls;strictly stereo 1964 - 1969,TRUE,NA,rock;blues rock;classic rock;british;psychedelic rock;british rhythm & blues;pop rock;rock and roll;blues;rock & roll;grrr!;pop;hard rock;psychedelic pop;roots rock;dance-rock;beat music;uk;reggae;britannique;country;english;merseybeat;mainstream rock;rnb;album rock;british invasion;classic pop and rock;mick jagger;rhythm & blues;reino unido;live;greatest hits;the-rolling-stones;essentials;some girls;strictly stereo 1964 - 1969,musicbrainz,rock,Rock y metal
+Jim Croce,Jim Croce,100,US,folk;american;singer/songwriter,TRUE,NA,folk;american;singer/songwriter,musicbrainz,folk,Folk y country
+Trio Los Jaibos,Trío Los Jaibos,100,MX,,TRUE,NA,NA,NA,NA,NA
+Cejaz Negraz,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+No Rules Clan,No Rules Clan,100,NA,,TRUE,NA,NA,NA,NA,NA
+The Turtles,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+The Mamas & The Papas,The Mamas & the Papas,100,US,sunshine pop;folk rock;folk pop;pop;pop rock;rock;psychedelic pop;psychedelic folk;2008 universal fire victim;classic pop and rock,TRUE,NA,sunshine pop;folk rock;folk pop;pop;pop rock;rock;psychedelic pop;psychedelic folk;2008 universal fire victim;classic pop and rock,musicbrainz,sunshine pop,Pop
+Metallica,Metallica,100,US,thrash metal;heavy metal;metal;hard rock;american;rock;rockgruppe;speed metal;virtuoso;bay area;angry;energetic;political;progressive metal;usa;américain;california;united states;90s metal;80's;90's;progressive thrash metal;old school thrash;pessimistic;amerikansk;estados unidos;michael moers;alternative rock;80s thrash metal;american thrash metal;pop metal;80s metal;thrash;megadeth;alternative metal;groove metal;southern metal;traditional heavy metal;80s;90s;grunge;band;nu metal;blues rock;symphonic metal;los angeles;classic metal;classic thrash metal;destroyer;hard'n'heavy;a filk artist;teen metal;a bit overrated;trash metal;the unforgiving;seen live;trash;crap;rock and indie;metallica;lame;stopped being good after '97;stopped being good after '88;pompous asses;douchebag metal,TRUE,NA,thrash metal;heavy metal;metal;hard rock;american;rock;rockgruppe;speed metal;virtuoso;bay area;angry;energetic;political;progressive metal;usa;américain;california;united states;90s metal;80's;90's;progressive thrash metal;old school thrash;pessimistic;amerikansk;estados unidos;michael moers;alternative rock;80s thrash metal;american thrash metal;pop metal;80s metal;thrash;megadeth;alternative metal;groove metal;southern metal;traditional heavy metal;80s;90s;grunge;band;nu metal;blues rock;symphonic metal;los angeles;classic metal;classic thrash metal;destroyer;hard'n'heavy;a filk artist;teen metal;a bit overrated;trash metal;the unforgiving;seen live;trash;crap;rock and indie;metallica;lame;stopped being good after '97;stopped being good after '88;pompous asses;douchebag metal,musicbrainz,thrash metal,Rock y metal
+Brushy One String,Brushy One String,100,NA,reggae;blues,TRUE,NA,reggae;blues,musicbrainz,reggae,Reggae y afro
+Bee Gees,Bee Gees,100,GB,disco;pop;soft rock;baroque pop;rock;dance;british;classic rock;psychedelic pop;pop rock;blue-eyed soul;classic pop and rock;uk;adult contemporary;english;aln-sh,TRUE,NA,disco;pop;soft rock;baroque pop;rock;dance;british;classic rock;psychedelic pop;pop rock;blue-eyed soul;classic pop and rock;uk;adult contemporary;english;aln-sh,musicbrainz,disco,R&B y soul
+UMI,UMI,100,NA,soul;r&b;hip hop;queer,TRUE,NA,soul;r&b;hip hop;queer,musicbrainz,soul,R&B y soul
+Tierra Whack,Tierra Whack,100,US,hip hop,TRUE,NA,hip hop,musicbrainz,hip hop,Rap y hip hop
+Sam Wills,Sam Wills,100,NA,neo soul;contemporary r&b,TRUE,NA,neo soul;contemporary r&b,musicbrainz,neo soul,R&B y soul
+Daniel Caesar,Daniel Caesar,100,CA,toronto;r&b;contemporary r&b;daniel;caesar;r&b/soul;alternative r&b,TRUE,NA,toronto;r&b;contemporary r&b;daniel;caesar;r&b/soul;alternative r&b,musicbrainz,r&b,R&B y soul
+Ta-ku,Ta‐ku,100,NA,hip hop;electronic;pop;dance;electronica;disco;trap;future bass;organic house,TRUE,NA,hip hop;electronic;pop;dance;electronica;disco;trap;future bass;organic house,musicbrainz,hip hop,Rap y hip hop
+The Maccabees,The Maccabees,100,GB,indie rock;rock;rock and indie,TRUE,NA,indie rock;rock;rock and indie,musicbrainz,indie rock,Rock y metal
+Carlos Sadness,Carlos Sadness,100,ES,rap,TRUE,NA,rap,musicbrainz,rap,Rap y hip hop
+LATIN MAFIA,LATIN MAFIA,100,NA,,TRUE,NA,NA,NA,NA,NA
+Bomba Estéreo,Bomba Estéreo,100,CO,cumbia;latin;colombia,TRUE,NA,cumbia;latin;colombia,musicbrainz,cumbia,Tropical
+Metronomy,Metronomy,100,GB,synth-pop;indietronica;indie rock;electropop;electronic;alternative;indie pop;united kingdom;new rave;rock and indie;art pop;pop;rave;soul,TRUE,NA,synth-pop;indietronica;indie rock;electropop;electronic;alternative;indie pop;united kingdom;new rave;rock and indie;art pop;pop;rave;soul,musicbrainz,synth-pop,Pop
+Hiatus Kaiyote,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Greentea Peng,Greentea Peng,100,NA,neo soul;r&b;singer-songwriter;neo-soul;soul;psychedelic soul;contemporary r&b;r'n'b;alternative r&b;wip,TRUE,NA,neo soul;r&b;singer-songwriter;neo-soul;soul;psychedelic soul;contemporary r&b;r'n'b;alternative r&b;wip,musicbrainz,neo soul,R&B y soul
+Chuck Berry,Chuck Berry,100,US,rock and roll;rock;blues;blues rock;rhythm & blues;rock & roll;rockabilly;soul;classic rock;rhythm and blues;rock-and-roll;jazz;novelty;2008 universal fire victim;american;classic pop and rock;usa;rock n roll,TRUE,NA,rock and roll;rock;blues;blues rock;rhythm & blues;rock & roll;rockabilly;soul;classic rock;rhythm and blues;rock-and-roll;jazz;novelty;2008 universal fire victim;american;classic pop and rock;usa;rock n roll,musicbrainz,rock and roll,Rock y metal
+Alejandro y Maria Laura,Alejandro y María Laura,100,NA,,TRUE,NA,NA,NA,NA,NA
+Cuco,Cuco Sánchez,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Ratatat,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+The Kills,The Kills,100,GB,rock;indie rock;uk;américain;britannique;usa;american;british;garage rock;garage rock revival;rock and indie;garage punk,TRUE,NA,rock;indie rock;uk;américain;britannique;usa;american;british;garage rock;garage rock revival;rock and indie;garage punk,musicbrainz,rock,Rock y metal
+Alabama Shakes,Alabama Shakes,100,US,blues rock;rock;soul;southern rock,TRUE,NA,blues rock;rock;soul;southern rock,musicbrainz,blues rock,Rock y metal
+Rawayana,Rawayana,100,VE,,TRUE,NA,NA,NA,NA,NA
+BOH,Boh Boh,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Azul de Viena,Azul de Viena,100,MX,latin alternative;mexican indie;mexican rock;latin rock,TRUE,NA,latin alternative;mexican indie;mexican rock;latin rock,musicbrainz,latin alternative,Indie y alternativo
+AKA Matador,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Dromedarios Mágicos,Dromedarios Mágicos,100,MX,folk pop;lofi;folk,TRUE,NA,folk pop;lofi;folk,musicbrainz,folk pop,Pop
+James Blake,James Blake,100,GB,electronic;experimental;minimal;post-dubstep;singer-songwriter;soul;downtempo;dubstep;future garage,TRUE,NA,electronic;experimental;minimal;post-dubstep;singer-songwriter;soul;downtempo;dubstep;future garage,musicbrainz,electronic,Electrónica
+CLUBZ,CLUBZ,100,NA,indie,TRUE,NA,indie,musicbrainz,indie,Indie y alternativo
+Nicolás y los Fumadores,Nicolás y Los Fumadores,100,NA,,TRUE,NA,NA,NA,NA,NA
+LEISURE,LEISURE,100,NZ,electronic;alternative rock;indie rock;soul;indie pop;alternative pop,TRUE,NA,electronic;alternative rock;indie rock;soul;indie pop;alternative pop,musicbrainz,electronic,Electrónica
+ABBA,ABBA,100,SE,pop;disco;europop;glam rock;pop rock;swedish pop;rock;dance;sweden;pop-rock;1980s;1990s;dance music;euro-pop;am pop;mainstream rock;the name of the game;palindrome;contemporary pop/rock;swedish pop/rock;euro-disco;scandinavian pop;music of sweden;electronic;synthpop;swedish;folk rock;christmas;1970s;dance-pop;80's;90's;70's;a filk artist;00's;eurovision;european;classic pop and rock;euro pop;gold,TRUE,NA,pop;disco;europop;glam rock;pop rock;swedish pop;rock;dance;sweden;pop-rock;1980s;1990s;dance music;euro-pop;am pop;mainstream rock;the name of the game;palindrome;contemporary pop/rock;swedish pop/rock;euro-disco;scandinavian pop;music of sweden;electronic;synthpop;swedish;folk rock;christmas;1970s;dance-pop;80's;90's;70's;a filk artist;00's;eurovision;european;classic pop and rock;euro pop;gold,musicbrainz,pop,Pop
+Rema,Rema,100,NG,afrobeat;trap;afrobeats;nuno;afrorave,TRUE,NA,afrobeat;trap;afrobeats;nuno;afrorave,musicbrainz,afrobeat,Reggae y afro
+Eddie Santiago,Eddie Santiago,100,PR,salsa;latin;salsa romantica,TRUE,NA,salsa;latin;salsa romantica,musicbrainz,salsa,Tropical
+Juliana,Juliana Hatfield,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+La Muchacha,La Muchacha,100,CO,nueva canción,TRUE,NA,nueva canción,musicbrainz,NA,NA
+Melendi,Melendi,100,ES,pop;rumba;balada romántica;flamenco;pop rock;rock;salamanca;moko amargo,TRUE,NA,pop;rumba;balada romántica;flamenco;pop rock;rock;salamanca;moko amargo,musicbrainz,pop,Pop
+Emyl Rusev,Emyl Rusev,100,NA,,TRUE,NA,NA,NA,NA,NA
+Grupo Niche,Grupo Niche,100,CO,salsa;latin,TRUE,NA,salsa;latin,musicbrainz,salsa,Tropical
+The Prodigiez,NA,NA,NA,NA,FALSE,NA,NA,NA,NA,NA
+Aya Nakamura,Aya Nakamura,100,FR,r&b;alternative r&b;afrobeats,TRUE,NA,r&b;alternative r&b;afrobeats,musicbrainz,r&b,R&B y soul
+Tinashe,Tinashe,100,US,pop;contemporary r&b;alternative r&b;electronic;hip hop;soul;r&b;trap soul,TRUE,NA,pop;contemporary r&b;alternative r&b;electronic;hip hop;soul;r&b;trap soul,musicbrainz,pop,Pop
+Oklou,Oklou,100,NA,indietronica;ambient pop;art pop;electronic;ambient;alternative pop;experimental;lo-fi;ambient trance;dream pop;alternative rnb;chillwave;2010s;alternative r&b;2020s,TRUE,NA,indietronica;ambient pop;art pop;electronic;ambient;alternative pop;experimental;lo-fi;ambient trance;dream pop;alternative rnb;chillwave;2010s;alternative r&b;2020s,musicbrainz,indietronica,Indie y alternativo
+Don Toliver,Don Toliver,100,US,trap;alternative r&b;hip hop;pop rap;electro house;r&b;trap soul,TRUE,NA,trap;alternative r&b;hip hop;pop rap;electro house;r&b;trap soul,musicbrainz,trap,Rap y hip hop
+FKA twigs,FKA twigs,100,NA,experimental;electronic;avant-garde;trip hop;art pop;alternative r&b;avant-garde pop;glitch pop;pop;ambient;dance;hip hop;techno;electronica;indie electronic;uk bass;ambient pop;alternative/indie rock;trap;future bass;left-field pop;uk;english;r&b;deconstructed club;englisch;poggers,TRUE,NA,experimental;electronic;avant-garde;trip hop;art pop;alternative r&b;avant-garde pop;glitch pop;pop;ambient;dance;hip hop;techno;electronica;indie electronic;uk bass;ambient pop;alternative/indie rock;trap;future bass;left-field pop;uk;english;r&b;deconstructed club;englisch;poggers,musicbrainz,electronic,Electrónica
+Weyes Blood,Weyes Blood,100,US,experimental folk;art pop;baroque pop;indie folk;soundtrack;post-rock;alternative rock;noise;singer-songwriter;indie rock;soft rock;experimental rock;chamber pop;celtic;medieval;pyschedelic,TRUE,NA,experimental folk;art pop;baroque pop;indie folk;soundtrack;post-rock;alternative rock;noise;singer-songwriter;indie rock;soft rock;experimental rock;chamber pop;celtic;medieval;pyschedelic,musicbrainz,experimental folk,Folk y country
+Slayyyter,Slayyyter,100,US,pop;hyperpop;dance-pop;queer;dance;electropop;y2kcore;hip hop;electronica;teen pop;contemporary pop/rock;left-field pop;social media pop,TRUE,NA,pop;hyperpop;dance-pop;queer;dance;electropop;y2kcore;hip hop;electronica;teen pop;contemporary pop/rock;left-field pop;social media pop,musicbrainz,pop,Pop
+Erika de Casier,Erika de Casier,100,NA,soul;r&b,TRUE,NA,soul;r&b,musicbrainz,soul,R&B y soul
+ImaniCarolyn,ImaniCarolyn,100,NA,,TRUE,NA,NA,NA,NA,NA
+Sophia Stel,Sophia Stel,100,CA,indie pop;alternative pop,TRUE,NA,indie pop;alternative pop,musicbrainz,indie pop,Indie y alternativo
+Kelela,Kelela,100,US,pbr&b;grime;r & b;alternative r&b,TRUE,NA,pbr&b;grime;r & b;alternative r&b,musicbrainz,pbr&b,R&B y soul
+Addison Rae,Addison Rae,100,US,pop;dance-pop;teen pop;2020s;downtempo;electropop;trip hop;r&b;bubblegum pop;gen z;pop rock,TRUE,NA,pop;dance-pop;teen pop;2020s;downtempo;electropop;trip hop;r&b;bubblegum pop;gen z;pop rock,musicbrainz,pop,Pop
+Blood Orange,Blood Orange,100,GB,indie pop;baroque pop;funk;soul;post-hardcore;country;folk;singer-songwriter,TRUE,NA,indie pop;baroque pop;funk;soul;post-hardcore;country;folk;singer-songwriter,musicbrainz,indie pop,Indie y alternativo
+PinkPantheress,PinkPantheress,100,NA,uk garage;drum and bass;pop;jungle;dance-pop;alternative pop;future garage;edm;2-step;alt-pop;contemporary r&b;atmospheric drum and bass;bubblegum pop;2020s;gen z,TRUE,NA,uk garage;drum and bass;pop;jungle;dance-pop;alternative pop;future garage;edm;2-step;alt-pop;contemporary r&b;atmospheric drum and bass;bubblegum pop;2020s;gen z,musicbrainz,uk garage,Electrónica
+Fontaines D.C.,Fontaines D.C.,100,IE,post-punk;rock;indie rock;dublin;gothic rock;windmill scene;post-punk 2k;indie;alternative;post-punk revival;irland;english;englisch,TRUE,NA,post-punk;rock;indie rock;dublin;gothic rock;windmill scene;post-punk 2k;indie;alternative;post-punk revival;irland;english;englisch,musicbrainz,post-punk,Rock y metal
+Milo j,Milo j,100,AR,alternative rock;latin rock;trap,TRUE,NA,alternative rock;latin rock;trap,musicbrainz,alternative rock,Rock y metal
+The Neighbourhood,The Neighbourhood,100,US,alternative rock;indie pop;indie rock;pop;rock;alternative;pop rock;synthwave;left-field pop;tumblr,TRUE,NA,alternative rock;indie pop;indie rock;pop;rock;alternative;pop rock;synthwave;left-field pop;tumblr,musicbrainz,alternative rock,Rock y metal
+Two Feet,Two Feet,100,US,electronic;alternative rock;blues;singer-songwriter;alternative pop;trap,TRUE,NA,electronic;alternative rock;blues;singer-songwriter;alternative pop;trap,musicbrainz,electronic,Electrónica
+Rosenfeld,Avi Rosenfeld,100,NA,NA,FALSE,NA,NA,NA,NA,NA
+Clasio,Clasio,100,NA,,TRUE,NA,NA,NA,NA,NA
+Jordan Fiction,Jordan Fiction,100,NA,,TRUE,NA,NA,NA,NA,NA
+Cigarettes After Sex,Cigarettes After Sex,100,US,dream pop;shoegaze;indie pop;ambient;ambient pop;pop;american;indie rock;slowcore;ethereal;los angeles;androgynous vocals,TRUE,NA,dream pop;shoegaze;indie pop;ambient;ambient pop;pop;american;indie rock;slowcore;ethereal;los angeles;androgynous vocals,musicbrainz,dream pop,Indie y alternativo
+Nothing But Thieves,Nothing But Thieves,100,GB,alternative rock;rock;pop rock;hard rock;indie rock;art rock;vevo;nothing but thieves;nothing but thieves live;nothing but thieves lyrics;nothing but thieves emergency;nothing but thieves itch;nothing but thieves graveyard whistling;nothing but thieves lover please stay;nothing but thieves last orders;nbt;nothing but thieves vevo;nbt lyrics;nbt id;nothing but thieves trip switch;nothing but thieves full album,TRUE,NA,alternative rock;rock;pop rock;hard rock;indie rock;art rock;vevo;nothing but thieves;nothing but thieves live;nothing but thieves lyrics;nothing but thieves emergency;nothing but thieves itch;nothing but thieves graveyard whistling;nothing but thieves lover please stay;nothing but thieves last orders;nbt;nothing but thieves vevo;nbt lyrics;nbt id;nothing but thieves trip switch;nothing but thieves full album,musicbrainz,alternative rock,Rock y metal
+The Technicolors,The Technicolors,100,US,,TRUE,NA,NA,NA,NA,NA
+THE DRIVER ERA,THE DRIVER ERA,100,US,alternative rock;funk;pop rock,TRUE,NA,alternative rock;funk;pop rock,musicbrainz,alternative rock,Rock y metal
+Harry Styles,Harry Styles,100,NA,pop;rock;soft rock;folk;new wave;funk;soul;synth-pop;pop rock;2020s;nuno;english,TRUE,NA,pop;rock;soft rock;folk;new wave;funk;soul;synth-pop;pop rock;2020s;nuno;english,musicbrainz,pop,Pop
+KennyHoopla,KennyHoopla,100,NA,new wave;indie;alternative,TRUE,NA,new wave;indie;alternative,musicbrainz,new wave,Rock y metal
+Mr.Kitty,Mr.Kitty,100,NA,electronic;dark wave;synth-pop;witch house;new wave;synth pop;chiptune;synthwave,TRUE,NA,electronic;dark wave;synth-pop;witch house;new wave;synth pop;chiptune;synthwave,musicbrainz,electronic,Electrónica
+Chase Atlantic,Chase Atlantic,100,AU,pop rap;electropop;alternative pop;alternative rnb;2010s;trap pop;2020s,TRUE,NA,pop rap;electropop;alternative pop;alternative rnb;2010s;trap pop;2020s,musicbrainz,pop rap,Rap y hip hop
+BEAUTY SCHOOL DROPOUT,Beauty School Dropout,100,NA,rock;alternative rock;pop rock;pop punk,TRUE,NA,rock;alternative rock;pop rock;pop punk,musicbrainz,rock,Rock y metal

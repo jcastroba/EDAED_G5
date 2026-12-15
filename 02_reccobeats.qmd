@@ -1,0 +1,51 @@
+---
+title: "02 - Rasgos de audio (ReccoBeats)"
+format: html
+execute:
+  warning: false
+  message: false
+---
+
+## Paquetes
+
+```{r}
+library(dplyr)
+library(purrr)
+library(readr)
+library(tibble)
+source("R/utilidades.R")
+```
+
+## Consulta por canción
+
+```{r}
+canciones <- read_csv(file.path(dir_proc, "canciones.csv"), col_types = cols(.default = "c"))
+ids <- canciones |>
+  mutate(id_consulta = coalesce(spotify_id, isrc_busqueda)) |>
+  filter(!is.na(id_consulta)) |>
+  distinct(id_consulta) |>
+  pull()
+length(ids)
+
+rasgos <- c("acousticness", "danceability", "energy", "instrumentalness", "liveness",
+            "loudness", "speechiness", "tempo", "valence", "key", "mode")
+
+leer_reccobeats <- function(id) {
+  j <- obtener_json(
+    paste0("https://api.reccobeats.com/v1/audio-features?ids=", id),
+    file.path(dir_raw, "reccobeats", paste0(id, ".json")), pausa = 0.35
+  )
+  x <- campo(j, "content", 1)
+  if (identical(x, NA)) return(tibble(id_consulta = id))
+  as_tibble(c(list(id_consulta = id, reccobeats_id = x$id, isrc = campo(x, "isrc")), x[rasgos]))
+}
+
+audio <- map(ids, leer_reccobeats, .progress = TRUE) |> list_rbind()
+write_csv(audio, file.path(dir_proc, "audio_reccobeats.csv"))
+```
+
+## Completitud
+
+```{r}
+mean(!is.na(audio$energy))
+```

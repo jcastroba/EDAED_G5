@@ -1,0 +1,101 @@
+---
+title: "04 - Géneros y país del artista (MusicBrainz y Last.fm)"
+format: html
+execute:
+  warning: false
+  message: false
+---
+
+## Paquetes
+
+```{r}
+library(dplyr)
+library(purrr)
+library(readr)
+library(stringr)
+library(tibble)
+source("R/utilidades.R")
+```
+
+## Artista principal de cada canción
+
+```{r}
+canciones <- read_csv(file.path(dir_proc, "canciones.csv"), show_col_types = FALSE)
+artistas <- canciones |>
+  mutate(artista_principal = str_trim(str_split_i(artista, ",", 1))) |>
+  distinct(artista_principal) |>
+  filter(!is.na(artista_principal)) |>
+  pull()
+length(artistas)
+```
+
+## MusicBrainz: país y etiquetas
+
+```{r}
+leer_musicbrainz <- function(a) {
+  q <- URLencode(paste0('artist:"', a, '"'), reserved = TRUE)
+  j <- obtener_json(
+    paste0("https://musicbrainz.org/ws/2/artist/?fmt=json&limit=1&query=", q),
+    file.path(dir_raw, "musicbrainz", paste0(nombre_archivo(a), ".json")), pausa = 1.1
+  )
+  x <- campo(j, "artists", 1)
+  if (identical(x, NA)) return(tibble(artista_principal = a))
+  etiquetas <- if (is.null(x$tags)) character() else {
+    conteo <- map_dbl(x$tags, \(t) as.numeric(t$count %||% 0))
+    map_chr(x$tags, "name")[order(-conteo)]
+  }
+  tibble(artista_principal = a,
+         mb_nombre = campo(x, "name"),
+         mb_score = as.numeric(campo(x, "score")),
+         pais_artista = campo(x, "country"),
+         mb_etiquetas = paste(etiquetas, collapse = ";"))
+}
+mb <- map(artistas, leer_musicbrainz, .progress = TRUE) |> list_rbind()
+```
+
+## Last.fm: etiquetas más usadas
+
+```{r}
+clave_lastfm <- Sys.getenv("LASTFM_API_KEY")
+
+leer_lastfm <- function(a) {
+  archivo <- file.path(dir_raw, "lastfm", paste0(nombre_archivo(a), ".json"))
+  if (!file.exists(archivo) && !nzchar(clave_lastfm)) return(tibble(artista_principal = a))
+  url <- paste0("https://ws.audioscrobbler.com/2.0/?method=artist.gettoptags&autocorrect=1&format=json",
+                "&artist=", URLencode(a, reserved = TRUE), "&api_key=", clave_lastfm)
+  j <- obtener_json(url, archivo, pausa = 0.25)
+  etiquetas <- campo(j, "toptags", "tag")
+  if (identical(etiquetas, NA)) return(tibble(artista_principal = a))
+  tibble(artista_principal = a,
+         lastfm_etiquetas = paste(head(map_chr(etiquetas, "name"), 10), collapse = ";"))
+}
+lf <- map(artistas, leer_lastfm, .progress = TRUE) |> list_rbind()
+if (!"lastfm_etiquetas" %in% names(lf)) lf$lastfm_etiquetas <- NA_character_
+```
+
+## Género principal y familia
+
+```{r}
+normalizar <- function(x) str_to_lower(iconv(x, to = "ASCII//TRANSLIT"))
+
+mb <- mb |>
+  mutate(coincide = !is.na(mb_nombre) & normalizar(mb_nombre) == normalizar(artista_principal),
+         pais_artista = if_else(coincide, pais_artista, NA_character_),
+         mb_etiquetas = if_else(coincide, mb_etiquetas, NA_character_))
+
+generos <- tibble(artista_principal = artistas) |>
+  left_join(mb, by = "artista_principal") |>
+  left_join(lf, by = "artista_principal") |>
+  mutate(across(c(mb_etiquetas, lastfm_etiquetas), as.character)) |>
+  mutate(etiquetas = coalesce(na_if(lastfm_etiquetas, ""), na_if(mb_etiquetas, "")),
+         fuente_genero = case_when(!is.na(na_if(lastfm_etiquetas, "")) ~ "lastfm",
+                                   !is.na(na_if(mb_etiquetas, "")) ~ "musicbrainz")) |>
+  rowwise() |>
+  mutate(g = list(asignar_familia(etiquetas)),
+         genero = g[1], familia_genero = g[2]) |>
+  ungroup() |>
+  select(-g)
+
+write_csv(generos, file.path(dir_proc, "generos_artistas.csv"))
+count(generos, familia_genero, sort = TRUE)
+```

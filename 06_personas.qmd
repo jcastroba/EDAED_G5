@@ -1,0 +1,194 @@
+---
+title: "06 - Tabla personas, encuesta y calidad de datos"
+format: html
+execute:
+  warning: false
+  message: false
+---
+
+## Paquetes
+
+```{r}
+library(dplyr)
+library(readr)
+library(readxl)
+library(stringr)
+library(tidyr)
+library(purrr)
+source("R/utilidades.R")
+```
+
+## Canciones
+
+```{r}
+canciones <- read_csv(file.path(dir_proc, "canciones_limpia.csv"), show_col_types = FALSE,
+                      col_types = cols(spotify_id = "c", isrc_busqueda = "c", isrc = "c", isrc_deezer = "c"))
+rasgos <- c("acousticness", "danceability", "energy", "instrumentalness", "liveness",
+            "loudness", "speechiness", "tempo", "valence")
+```
+
+## Resumen de rasgos de audio por persona
+
+```{r}
+resumen_rasgos <- canciones |>
+  select(codigo, all_of(rasgos)) |>
+  pivot_longer(-codigo, names_to = "rasgo", values_to = "valor") |>
+  group_by(codigo, rasgo) |>
+  summarise(media = mean(valor, na.rm = TRUE),
+            mediana = median(valor, na.rm = TRUE),
+            de = sd(valor, na.rm = TRUE),
+            ric = IQR(valor, na.rm = TRUE),
+            .groups = "drop") |>
+  pivot_wider(names_from = rasgo, values_from = c(media, mediana, de, ric), names_glue = "{rasgo}_{.value}")
+```
+
+## Otras medidas por persona
+
+```{r}
+otras <- canciones |>
+  group_by(codigo) |>
+  summarise(
+    origen_lista = first(origen_lista),
+    n_canciones = n(),
+    popularidad_media = mean(popularidad_deezer, na.rm = TRUE),
+    popularidad_mediana = median(popularidad_deezer, na.rm = TRUE),
+    antiguedad_media = mean(antiguedad, na.rm = TRUE),
+    prop_explicitas = mean(explicito, na.rm = TRUE),
+    prop_modo_menor = mean(modo_menor, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+prop_idioma <- canciones |>
+  filter(!is.na(idioma)) |>
+  count(codigo, idioma) |>
+  group_by(codigo) |>
+  mutate(p = n / sum(n)) |>
+  ungroup() |>
+  select(-n) |>
+  pivot_wider(names_from = idioma, values_from = p, values_fill = 0, names_prefix = "prop_idioma_")
+```
+
+## Diversidad con rarefacción a 30 canciones
+
+```{r}
+shannon <- function(x) {
+  x <- x[!is.na(x)]
+  if (length(x) == 0) return(NA_real_)
+  p <- table(x) / length(x)
+  -sum(p * log(p))
+}
+
+diversidad_30 <- function(df, repeticiones = 200) {
+  if (nrow(df) <= 30) {
+    return(tibble(n_artistas_30 = n_distinct(df$artista_principal),
+                  shannon_generos_30 = shannon(df$familia_genero)))
+  }
+  r <- map(seq_len(repeticiones), \(i) {
+    m <- df[sample(nrow(df), 30), ]
+    c(n_distinct(m$artista_principal), shannon(m$familia_genero))
+  })
+  r <- do.call(rbind, r)
+  tibble(n_artistas_30 = mean(r[, 1]), shannon_generos_30 = mean(r[, 2], na.rm = TRUE))
+}
+
+set.seed(2026)
+diversidad <- canciones |>
+  group_by(codigo) |>
+  group_modify(\(df, k) diversidad_30(df)) |>
+  ungroup()
+```
+
+## Encuesta
+
+```{r}
+orden_educ <- c("Ninguno", "Primaria", "Secundaria (bachillerato)", "Técnico o tecnólogo",
+                "Universitario (pregrado)", "Posgrado")
+orden_ingreso <- c("Menos de $1.750.905", "$1.750.905 a $3.501.809", "$3.501.810 a $7.003.619",
+                   "$7.003.620 a $10.505.429", "$10.505.430 o más")
+
+municipio_limpio <- function(x) {
+  x <- str_to_title(str_trim(x))
+  x <- recode(x, "Medellin" = "Medellín", "Itagui" = "Itagüí", "Itagüi" = "Itagüí",
+              "Manrique" = "Medellín", "Laureles" = "Medellín", "Poblado" = "Medellín")
+  x
+}
+
+encuesta <- read_excel("data/encuesta/Registro_de_Respuestas.xlsx") |>
+  filter(Código != "EJEMPLO") |>
+  transmute(
+    codigo = Código,
+    edad = as.numeric(Edad),
+    sexo = Sexo,
+    estrato = as.integer(Estrato),
+    nivel_educativo = na_if(`Nivel Educativo`, "Prefiero no responder"),
+    nivel_educativo_padres = na_if(na_if(`Nivel educativo madre/padre`, "Prefiero no responder"), "No sabe"),
+    ocupacion = Ocupación,
+    ingreso_hogar = na_if(`Ingreso mensual del hogar`, "Prefiero no responder"),
+    zona = Zona,
+    municipio = municipio_limpio(Municipio),
+    tipo_cuenta = `Tipo de cuenta Spotify`,
+    horas_musica = `Horas diarias de música`,
+    frecuencia_agrega = `Frecuencia con que agrega canciones`,
+    descubre_musica = `Cómo descubre música`,
+    toca_instrumento = `Toca instrumento o canta`,
+    momento_escucha = `Momento en que más escucha`
+  ) |>
+  mutate(
+    nivel_educativo_ord = match(nivel_educativo, orden_educ),
+    nivel_educativo_padres_ord = match(nivel_educativo_padres, orden_educ),
+    ingreso_ord = match(ingreso_hogar, orden_ingreso)
+  )
+```
+
+## Tabla personas
+
+```{r}
+personas <- otras |>
+  left_join(resumen_rasgos, by = "codigo") |>
+  left_join(prop_idioma, by = "codigo") |>
+  left_join(diversidad, by = "codigo") |>
+  left_join(encuesta, by = "codigo")
+
+write_csv(personas, file.path(dir_proc, "personas.csv"))
+dim(personas)
+```
+
+## Calidad de los datos: canciones repetidas entre personas
+
+```{r}
+repetidas <- canciones |>
+  filter(!is.na(id_consulta)) |>
+  group_by(id_consulta, titulo, artista_principal) |>
+  summarise(n_personas = n_distinct(codigo), personas = paste(unique(codigo), collapse = ", "), .groups = "drop") |>
+  filter(n_personas > 1) |>
+  arrange(desc(n_personas))
+write_csv(repetidas, file.path(dir_proc, "calidad_repetidas.csv"))
+nrow(repetidas)
+repetidas
+```
+
+## Calidad de los datos: valores atípicos por canción
+
+```{r}
+atipicos <- canciones |>
+  select(codigo, posicion, titulo, artista, all_of(rasgos)) |>
+  pivot_longer(all_of(rasgos), names_to = "rasgo", values_to = "valor") |>
+  group_by(rasgo) |>
+  mutate(q1 = quantile(valor, 0.25, na.rm = TRUE), q3 = quantile(valor, 0.75, na.rm = TRUE),
+         atipico = valor < q1 - 1.5 * (q3 - q1) | valor > q3 + 1.5 * (q3 - q1)) |>
+  ungroup() |>
+  filter(atipico)
+write_csv(atipicos, file.path(dir_proc, "calidad_atipicos.csv"))
+count(atipicos, rasgo)
+```
+
+## Calidad de los datos: faltantes en la encuesta
+
+```{r}
+faltantes_encuesta <- encuesta |>
+  summarise(across(everything(), \(x) sum(is.na(x)))) |>
+  pivot_longer(everything(), names_to = "variable", values_to = "faltantes") |>
+  filter(faltantes > 0)
+write_csv(faltantes_encuesta, file.path(dir_proc, "calidad_faltantes_encuesta.csv"))
+faltantes_encuesta
+```

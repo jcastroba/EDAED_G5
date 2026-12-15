@@ -1,0 +1,1345 @@
+codigo,posicion,titulo,artista,spotify_id,isrc_busqueda,origen_lista,fecha_extraccion,explicito_spotify,playlist_nombre
+G05-P01,1,1A,"Clarent, Panda Black",3u05R6ku2Fz7MQs9ZBEV6n,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,2,Casamigos,Clarent,1GbbkGu8E2DSHakXffSV45,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,3,BABAYAGA,Clarent,4wBMyE9c1m77FlOJxoARR2,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,4,Big Bag,"Clarent, Midnvght",74sEg7DdSzh7pEWdfjUn2p,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,5,Enzaciao,Clarent,0h0mWHM5SkpS9rcmGyBoox,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,6,Gra Gra Boom,Clarent,6iMNkpfEjerD5DOZofEx4Q,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,7,Sport+ RMX,"Clarent, Myke Towers",52IODvPwFf6LEzNOGKMSrZ,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,8,Trópico,"Clarent, Pressure 9X19",0y3l92T8jH4akjsbAn6bhH,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,9,IA,"Clarent, Mora",7lcbpfihslisNObKdHjyLo,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,10,La de Bassy,Clarent,2mWIB62xSe33hkYLUGtEI7,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,11,SRT,Clarent,0osiZhf6IeCHkx56wnftxU,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,12,OH WOW,Clarent,2CVQ3jo9g4SfLv1jXburFL,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,13,TRAQUETO,"iZaak, Clarent",6jfp0rIQSdBoijRTR7TC9l,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,14,Scat Pack,"Clarent, Omar Courtz",43cjtebODc9uKZbhAhD2J2,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,15,Forni,"Los Ballers, Clarent, Rauw Alejandro",5gQETwG8CDF63RZx91nO2Z,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,16,NCAA,Clarent,30wnBRkySFzX2WIhyTylSW,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,17,Lolly (with Clarent),"Dei V, Clarent",4GMi9VsBdh3PKFuV5X0Q3Q,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,18,Toa (with De La Rose),"Dei V, De La Rose",57wF0CDi3wk8b3mdIT4HfZ,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,19,Quién es Dei V?,Dei V,5nSUskJwcSRFS9dIqrVfrv,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,20,CLIMA (with Foreign Teck),"Dei V, Foreign Teck",2YDqZCEtjpff8K3CvjaEWB,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,21,Martini,Dei V,5tikPg9QkVfGtstjTUb5dB,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,22,ETA - RMX,"ROA, De La Rose, Luar La L, Yan Block, Omar Courtz",6ir1I4ZtHzJfdV8TjIbLEY,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,23,REINAA,"ROA, Clarent, Midnvght",5wu2O9uFF3tG6nM8CE6Glz,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,24,FANTASÍA,ROA,5hWpXZOs7vpz0JD3CIylsb,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,25,MI KILITO,ROA,3GcYTHHnnIT74cJeaJi2Zo,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,26,PPC,"ROA, Hades66",30ga1gIdpg6M6ZshWo7YgC,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,27,ME GUSTAS CC,ROA,4Hkp1TiYqGYhknFwtUsbqd,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,28,TATE QUIETA,"ROA, CDobleta",1iQ3p8rAXU7LU52QarCzlO,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,29,777,ROA,3fy0meScl5X6LfJHwg963r,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,30,444,"Yan Block, Panda Black",1o4xkdBe0RjSf2u6VXi4OI,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,31,111,Yan Block,2SPBFiD8iITb8CKJGz1TEQ,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,32,18,"Yan Block, Young Martino",5KMfzwgSsB0UETKqceJ6Eu,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,33,3 Doritos,Yan Block,4yZ9RRt3lZ66WxzHYuuC3R,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,34,Religión,Yan Block,44Q6j0VouHOJV7EY1JG6Yg,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,35,Yo sé,"Yan Block, TORRRES",5DdLSEyKh8zgCrJq2hFj92,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,36,SUERTE,"Yan Block, RaiNao, Slow Jamz",6pJj7JbS6TXCZW19BzXot6,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,37,Insegura,Midnvght,1ybVpHGXFHKSYHqebaEDDM,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,38,Falsas Promesas,"Midnvght, Finesse",6Keo5IQL8ZiiIFrTa32BsB,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,39,Mírame,Midnvght,56IDqCetGOG1f2LXOoangM,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,40,Naturola,TRM Ent.,51MYJCSldpJJdwkn07O3S7,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,41,Coachella,"SOMBRA PR, Midnvght",4sxLaMnuCO0mUCK71cZ01R,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,42,Caracol (feat. DimeWest),"Midnvght, Ñengo Flow, DimeWest",2nGb0GKBRxHS8t5jeqgXQI,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,43,Mi Preferida,"J Abdiel, Midnvght, Los G4",5acXfH7IuLZVbDienIv9cf,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,44,Hablame de Dinero,"Hades66, Ovi",6vtApjN1rhSEMM4hoemQIv,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,45,Emociones,Hades66,4M4Tc6Mx3IZhOXD8H7Iziq,NA,spotify,2026-12-12,FALSE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,46,Brillan,Hades66,5fu9rbNq6GRsQcj4tWIoe2,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,47,Olvidame,"Hades66, La Positiva, J Castle, Yama Make Them Bounce",0qcnZGFpVuI1uRjYaK0AOH,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,48,"Baby Father 2.0 (with Myke Towers, Arcángel, Ñengo Flow & Yeruza)","YOVNGCHIMI, Arcángel, Myke Towers, Ñengo Flow, Yeruza",4cKl1fkiGIzatLI77JiZPB,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,49,TU$$I (with Dei V),"YOVNGCHIMI, Dei V",5sRLuy3aeAq8MaiZwK92Dn,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P01,50,Dame La Verde,"Luar La L, Dei V",6onnX1hYWcqP2dXgfvExNG,NA,spotify,2026-12-12,TRUE,‎‍‍‍‍‍‎ ‏‏‎‎ ‏‏‎‎🖤
+G05-P02,1,Otra Noche en Miami,Bad Bunny,4vCAzANUWDE24URV6wQ4ra,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,2,1942,Anuel AA,1GeDO38NIKUFT7dzjifCbA,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,3,Joe,JHAYCO,5SHwS0L6Q1MDZluxsDsx3r,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,4,ROSAS & PELUCHES,"Kris R., Los Money Makers",1PQDOXEQ7QcuNzkPcQzU2U,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,5,La Llamada,"Doble Porcion, Mañas Ru-Fino, Métricas Frías",3sMVK5KzgStnHlZiv7EddK,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,6,EL CLúB,Bad Bunny,0iKo4pNNjHHdKUcFARlfCa,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,7,NADIE SABE,Bad Bunny,23d8v6tU6lR77pFKsApMtF,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,8,ESCALOFRÍOS,Mora,5CVMsPYtSJ3l7UxYiI2lt7,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,9,A.gua,"Mañas Ru-Fino, Doble Porcion",5ZbOTqxwjhRjehI5nyuWmQ,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,10,A.ire,"Mañas Ru-Fino, Doble Porcion",2NXGTRb6Vk68rlfIs9w5Ll,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,11,M.úsica,"Mañas Ru-Fino, Doble Porcion, DeeJohend",6ZC6s3mxAowWvCjSlow1Vo,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,12,HOOD,Trueno,0OdCEO0Fo21WQ1OitZEjjp,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,13,Superstars,Kidd Keo,0qSnsCozy8uz5XotSJMHUz,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,14,Olvídate,Kidd Keo,6Y4EGEbQvkh5s3hqcCknca,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,15,Como vas?,Kidd Keo,3J07YIMTnaBv4p6QerX7hT,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,16,23 Preguntas,Anuel AA,5ANkjNH7elrxzggidjnH9v,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,17,lo que hay x aquí,Rels B,5IlLm20JXhKbMtsH20NblC,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,18,Un Verano Sin Ti,Bad Bunny,18HOjcvTVV7W8YzBuOsAPS,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,19,NUEVA YORK,"Blessd, Los Money Makers, Prodmonja",5U3sC7aA5NxoMSeI1kmO2n,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,20,Dilema,JHAYCO,3bDRMfygdJbTDbsdmzc1PP,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,21,Aquel Nap ZzZz,Rauw Alejandro,5bQLsyTrUaMQRfr6whwGe5,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,22,Street Poem,Lockbnja,7DpDEuxwcC47NLuBCSb9e3,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,23,MOJABI GHOST,"Tainy, Bad Bunny",46YjJXVXWHlQ21odKktg5e,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,24,LOVE,Clarent,3YmFH8V7TUtLAYhnlswkdQ,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,25,RLNDT,Bad Bunny,6pZHZndlo57dPCYnvlYFOE,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,26,PIToRRO DE COCO,Bad Bunny,14QaXYIK3K3QPtezqxRRPN,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,27,POR SI MAÑANA NO ESTOY,Omar Courtz,595wwjQiad6e6lSTScmXvz,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,28,Ni Me Conozco,Rauw Alejandro,0xyWkRMb09qdCDhloehCsi,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,29,"""EMHDM""","Blessd, Ovy On The Drums",5NbIHx26LyFkW2oSNSCYBV,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,30,GATICA OF,"Kris R., TURY, Prodmonja, Sjoy on the beat",7oFaxm7y17KuKIuJsgf9xK,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,31,ÚLTIMO SHOW,"Kris R., Métricas Frías, Mañas Ru-Fino, Doble Porcion, COQE",1mBU1eHy1hNR1xwz1qavze,NA,spotify,2026-12-12,TRUE,desenfocau
+G05-P02,32,El Atico (Outro),"Métricas Frías, COQE, Doble Porcion",2xjQ8Ab0HnitiIMabSJ7ze,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,33,Mi Comedia,"Métricas Frías, COQE, Doble Porcion",2PCJmwfBQZsSMVkipr3XHl,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,34,Besos Usados,Andrés Cepeda,1TYV2jTaA1KCNQ4haxZerP,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,35,Día Tras Día,Andrés Cepeda,0NJAzpuMRbxvthRpsnc2ly,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,36,Hawái,Maluma,1yoMvmasuxZfqHEipJhRbp,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,37,ATEO,Feid,14M8dLdMYo5rTxDVvIp85o,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P02,38,FERXXO VI,Feid,0lejBHA2u20jkxs38F26Hd,NA,spotify,2026-12-12,FALSE,desenfocau
+G05-P03,1,In the Moment - Adriatique Remix,"RÜFÜS DU SOL, Adriatique",3JGvqlIZr8pvabWHmZwPsU,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,2,World Hold On (Children Of The Sky) - FISHER Rework,"Bob Sinclar, FISHER, Steve Edwards",6kTwzV93qpcovlRPmBOXmn,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,3,Innerbloom,RÜFÜS DU SOL,77kMHM0D2MgGTjoL2308Lm,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,4,Alive - Anyma Remix,"RÜFÜS DU SOL, Anyma",51a3PbfoqGIQsqZXKd2YWf,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,5,Move,"Adam Port, Stryv, Keinemusik, Orso, Malachiii",1BJJbSX6muJVF2AK7uH1x4,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,6,Who Loves The Sun feat. Jo.Ke - Edit,"Nu, Jo.Ke",5ObMLQkrprMky3fuOCnFmW,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,7,Hold Me,Lavern,4SnuG111QPmgwRmlwhJ4Mg,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,8,Always,RÜFÜS DU SOL,56jH9iqA8f2kwaoK8103hu,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,9,Stereo Love - Original,"Edward Maya, Vika Jigulina",4rCDfKjSS4KZk6hMB9epXh,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,10,Do To Me,Tim Sanders,6ow9Iwh3H3ud5cRREiEX53,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,11,Do You Mind - Remix,"Kyla, DJ Paleface, Crazy Cousinz",69UOKg0ctcOcYNfyH0BKt9,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,12,Bring Me To Life,Evanescence,0COqiPhxzoWICwFCS4eZcp,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,13,Lady Love,"Oden & Fatzo, Camden Cox",4YvoBTTCWFCus0R5pFPN9S,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,14,Jamaican (Bam Bam),"HUGEL, SOLTO (FR)",0Vcss0GZ1rbNI7QQPfXeg4,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,15,Free Your Mind,"Prospa, Cloonee, Sybil",39hHUnYBmyMwprzRaPODCX,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,16,You & Me - Rivo Remix,"Disclosure, Rivo, Eliza Doolittle",0xoYZ45fgTfyQYREZPN7Sa,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,17,Next to Me,RÜFÜS DU SOL,46haIwbQpVUkpAQj9V84Gp,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,18,The Way It Goes,Swimming Paul,0koayp1WcjhQjN5kS5JxoE,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,19,Do You Mind,"Gordo, Kyla",3rB4e8OF1693Gmt9ReiUGo,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,20,Devotion,Lance Savali,3BM5hoJ168Kh4hYEhiNxwK,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,21,LET'S GO,"Jaden Bojsen, Sami Brielle",20Y4EAmSXru3foatDg4OqN,NA,spotify,2026-12-12,TRUE,Tecno 
+G05-P03,22,WACUKA,"AVAION, Sofiya Nzau",7hb5jmdxk9qOwZeSkYJpqb,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,23,Say What,"Rampa, Adam Port, &ME, chuala, Keinemusik",2GwsSbo6IbNDVvcm9rtmal,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,24,It Feels So Good,"Matt Sassari, HUGEL, Sonique",7xFy1kfgGWJWTpx1vSHBLi,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,25,A Fire Inside Of Me,Lucas Dekker,3N5JcXOMWU0J1lZcJrAVms,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,26,On My Knees,RÜFÜS DU SOL,2ouFrmMwYik8nQX2n9SeZu,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,27,I Adore You (feat. Daecolm),"HUGEL, Topic, Arash, Daecolm",5nPbKG04fhLkIAjcPFaZq7,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,28,Your Body,Marten Lou,1NKjc6bRHutPoaVtYclFC3,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,29,Fire Fire,"Shimza, AR/CO, Kasango",35dt2bP4CcBzepyufQbvYZ,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,30,Make Me Feel,oskar med k,6VLEP2a1vS5k2IUugZrn0z,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,31,Hit the Ground,Texture,0xC6SlHoAC2zybj9S4CRRo,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P03,32,Can't Help But Worry (Every Night Every Day),Soluna,0SxiTCCjGsqE2ATGRTCvvd,NA,spotify,2026-12-12,FALSE,Tecno 
+G05-P04,1,Las Piponas - Remix,"Kris R., Blessd",281YJmnThveWjsWVic9Ym6,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,2,Barrio Antioquia,Blessd,6oPzWRP2VSZf8EMq5WeL03,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,3,"ACEITE DE COCO (feat. Ryan Castro, De La Ghetto, Darell, Sahir, Hades66, Kris R.)","Blessd, Ryan Castro, De La Ghetto, Darell, Sahir, Hades66, Kris R.",0hzO3OqNIPCwRKxvwBdtjS,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,4,Mi Estilo de Vida,"Ñejo, Kenai",2MhKOKFYuQdBbtWqKEhCqy,NA,spotify,2026-12-12,FALSE,Mariana 
+G05-P04,5,Ultra Complicado (feat. Sebas) - Remix,"Kenny Die, Blessd, Kris R., BEATS PER MINUTES, Sebas",569xAmXCkpM3IsEOiG4hWe,NA,spotify,2026-12-12,FALSE,Mariana 
+G05-P04,6,Chococono,"Kris R., Prodmonja",1QOdcBUzfhDM1twaQRNIko,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,7,PALABRAS SOBRAN - REMIX,"Blessd, Ryan Castro, Bryant Myers, Hades66",4u8fUK0wSDHvVQ24SUMqZq,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,8,Ziploc (Blessd Version),"Blessd, Pirlo",3JYw9n3rJTVQryVz1rwlH4,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,9,Palabras Sobran,Blessd,4wu7jIeJCUhQJaXsXVit0e,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,10,BLANQUITA,"Kris R., Prodmonja",7MOeU5nxbbgD90VFdpBFmH,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,11,NI X EL PUTXS,"Ryan Castro, Kris R.",1KL5rlmHCcyqkoGHjsle8v,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,12,Gangsters En La Disco,"Pirlo, Ovi, Blessd",7Iai1m3Y4ZQBPaj1cwpSzy,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,13,CONDENADO AL EXITO II,Blessd,4RbCdwPPk5XUpTrxAvntGM,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,14,SISAS NADA (feat. Kris R.) - Remix,"TURY, Ryan Castro, Blessd, Kris R.",7jkNUCqYvmgWe8JxhE6C98,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,15,YOGURCITO,Blessd,6rZno3nqeT7hv2PnSWRuYS,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,16,La Bella y La Bestia,Anuel AA,4VmQnCRiYSpK6pyIFsMkA3,NA,spotify,2026-12-12,FALSE,Mariana 
+G05-P04,17,VISAJE,Blessd,6P8exce0caeTZ1uaKkS2wT,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,18,Emociones,Hades66,4M4Tc6Mx3IZhOXD8H7Iziq,NA,spotify,2026-12-12,FALSE,Mariana 
+G05-P04,19,GAZZ PRBO - Remix,"TURY, Kris R., Hades66, Sjoy on the beat",73MyN4YVh4D0OHtn6u1pAz,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,20,TREMENDA HP,"Kris R., Hades66",4uVBvWasa5pt3tmhloGRTN,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,21,Donde No Se Ve,"El Clooy, Kris R., Los Money Makers",2QSLg4zuaykHGBvhCgCdO0,NA,spotify,2026-12-12,FALSE,Mariana 
+G05-P04,22,SORNERO,"J Balvin, Kris R.",1kKhy7DEPN4fUj8OPIJrOk,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,23,POR DEPORTE (INTRO),Blessd,3TVj2BMkPJHCUTj8CvHkEk,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,24,NO MIENTE,Blessd,1eYRlj2QoyOvIg01v14gpU,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,25,Vetements,"Eladio Carrion, Myke Towers",4gpmLUDfGsswNteXyGJOqP,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,26,Mbappe,Eladio Carrion,2lmWwBLVJ2P0HX491zkYws,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,27,SQ - W Sound 04,"W Sound, Ryan Castro, Ovy On The Drums",7zYAuEf69m4bQmJvw0MTka,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,28,Dejale Caer To' El Peso,"Yomo, Héctor ""El Father""",5CPWTDHq5Av26vlZNfo81m,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,29,Rumor de Guerra,"Héctor ""El Father""",1pYZdEr0Y53PGXmUTKAJAl,NA,spotify,2026-12-12,FALSE,Mariana 
+G05-P04,30,Zun Da Da,Zion,6DxS2ZRl8G3EagHkovYXA2,NA,spotify,2026-12-12,FALSE,Mariana 
+G05-P04,31,Zaza,"Pirlo, Miky Woodz, Ñejo",5MyUX7iWsGviWEQWsSeKvq,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,32,TATE QUIETA,"ROA, CDobleta",6MD2YXUFFM1plgtZgk2rNg,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,33,GODIVA,"Ovy On The Drums, Myke Towers, Blessd, Ryan Castro",3DY25d8SrkLEI6Xugzf6tT,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,34,Fumando,"Blessd, Ryan Castro",7J02hWxvWMi026FUPXU4nq,NA,spotify,2026-12-12,FALSE,Mariana 
+G05-P04,35,Tú Quieres - Remix,"Amaro, Ñejo & Dalmata",231fufQXGuRkFSltmFhxsw,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,36,BALCONCITO,"Blessd, Brytiago, Dei V, Noriel",6HbaD9KDvqbxs8N31yoIL8,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,37,JOKER,"Blessd, Kris R.",6WlEftvjTtuXvLNlGXyct5,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,38,CONDENADO AL EXITO III,Blessd,5cdKA7XiFwInMBzGXKNlOq,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,39,CUANDO,"Blessd, SOG",64vKyzRjkcmTUntwsLxo0m,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,40,NUEVA YORK,"Blessd, Los Money Makers, Prodmonja",6k4xHGoWG6o6qH7KRELIxQ,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,41,URUS BLUE,"Blessd, Los Money Makers, Prodmonja",3du1YaSmo6bYuQ95Wgt6iS,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,42,UNA NOCHE DE LOCURA,"Blessd, Sebastian Ledher, Tayson Kryss, Joseph Ren",7sEVEZcZHbglN1RsxMoQMV,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,43,MAS QUE AMIGOS,"Blessd, Hades66, Blackinny, Young Fatty",7FShXQYb7oLVenr7IeM3CL,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,44,COURCHEVEL,Blessd,3Soob4h95paCe4qRvYH1yr,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,45,AMISTA,"Blessd, Ovy On The Drums",72veJ1UABNtqddwZKCIGMo,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,46,PPC,"ROA, Hades66",30ga1gIdpg6M6ZshWo7YgC,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,47,NUEVA YORK,"Blessd, Los Money Makers, Prodmonja",2yhs4Kqr46kKUkuTIAfrCm,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,48,ELECTROLIBONBON,"Kris R., Prodmonja",5V0j8PSmBYQsFfXKKmzHRj,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,49,Sport+ RMX,"Clarent, Myke Towers",52IODvPwFf6LEzNOGKMSrZ,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P04,50,YUNOGUARA - Bonus Track,Blessd,0bI3FYUqolu9UO7hkeq72p,NA,spotify,2026-12-12,TRUE,Mariana 
+G05-P05,1,"YOGURCITO REMIX (feat. Kris R., ROA)","Blessd, Anuel AA, Yan Block, Luar La L, Kris R., ROA",7nrd0eIftH3NQLfgk20Qp9,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,2,PACTO (feat. Bryant Myers & Dei V) - Remix,"Jay Wheeler, Anuel AA, Hades66, Bryant Myers, Dei V",2VOXLA9TzOAVCjDi7RY5DV,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,3,Yeezy,"Anuel AA, Ñengo Flow",54N6ILqlyNzADZNuGEfk9a,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,4,Amanece,"Anuel AA, Haze",1LiN0Z98FkR1t0m8KmLcAH,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,5,DEPORTIVO,"Blessd, Anuel AA, Ovy On The Drums",0fKK51bU6lcCCwdNnv64t3,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,6,Nacimos Pa Morir (feat. Jory Boy),"Anuel AA, Jory Boy",3tEJZO2wMtvhQH5EKfKbkh,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,7,No Love,"Anuel AA, Spiff TV",32Cg0fAMbosGzbfeqQFrnw,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,8,Ayer,Anuel AA,639MMuIhNqgJ30i4zwY08t,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,9,Tú No Lo Amas,Anuel AA,0fLOPPoyIaPTe8dm2Mrft3,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,10,Medusa,"JHAYCO, Anuel AA, J Balvin",3qM0vBxIe4VUbK0Z0smuVP,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,11,Tu Me Enamoraste - Remix,"Lary Over, Anuel AA, Bryant Myers, Almighty, Brytiago",7b6QP0Pz2sqyW7yyXodpm6,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,12,Little Demon,Anuel AA,5HmbkAdM5TJZcCmFQgNHI6,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,13,Bubalu,"Becky G, Prince Royce, DJ Luian, Mambo Kingz, Anuel AA",7dNwJbsT0sg1le5kVugGJb,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,14,Esclava (E) - Remix,"Bryant Myers, Anonimus, Almighty, Anuel AA",0fOjPUdkQjLH0aoGa5p5h4,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,15,"Ella Y Yo (feat. Farruko, Ozuna, Arcangel, Anuel AA, Bryant Myers, Kevin Roldan, Ñengo Flow, Alexis La Bestia & Ñejo) - Remix","Pepe Quintana, Alexis La Bestia, Anuel AA, Arcángel, Bryant Myers, Farruko, KEVIN ROLDAN, Ozuna, Ñejo, Ñengo Flow",0O8XuLi337OtgoXUgKORQ5,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,16,Diablita (feat. Anuel AA & Baby Rasta),"Trap Capos, Noriel, Anuel AA, Baby Rasta",62NeZ2Vtrz5HgtQibleMNs,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,17,La Bella y La Bestia,Anuel AA,4VmQnCRiYSpK6pyIFsMkA3,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,18,En El Castillo,Anuel AA,4ZsSdNtfAnI5rvn9Fv97dT,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,19,Adicto (with Anuel AA & Ozuna),"Tainy, Anuel AA, Ozuna",3jbT1Y5MoPwEIpZndDDwVq,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,20,Adictiva,"Daddy Yankee, Anuel AA",6MJUCumnQsQEKbCy28tbCP,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,21,Corazón Roto pt. 3,"Brray, Anuel AA, Chencho Corleone, JHAYCO, Ryan Castro",3LzAFrnO7CxaeBgtQhHsAP,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,22,MIRAME REMIX,"Blessd, Anuel AA, Ovy On The Drums",2S8bH7ABqJ02bWeH8bgQfU,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,23,La Ocasión,"DJ Luian, Mambo Kingz, De La Ghetto, Arcángel, Ozuna, Anuel AA",20pJKlNIU3J1CrvhBr1kQ8,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,24,Culpables,"KAROL G, Anuel AA",6q8Lb50EtqNeeJXXe8mMAH,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,25,Or Nah,El Dios Del Trap,6iS4l7kImCAoXEIefXrqs0,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,26,Delincuente,"Tokischa, Anuel AA, Ñengo Flow",2ROQe6QkIXODJRx0y8UjzV,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,27,¿Qué Nos Pasó?,Anuel AA,7k3qWn8D43a5ISa3x8lJux,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,28,Esa Cruz,Anuel AA,7dlFn4xJYAg8hdp9mdz9Zr,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,29,23 Preguntas,Anuel AA,5ANkjNH7elrxzggidjnH9v,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,30,Reloj,"Rauw Alejandro, Anuel AA",4loQgPwJHocL3dFwLfjb1J,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,31,La Jeepeta - Remix,"Nio Garcia, Anuel AA, Myke Towers, Brray, Juanka",1mohfLaTJtB2RplHLQVM70,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,32,Mas Rica Que Ayer,"Anuel AA, Mambo Kingz, DJ Luian",3XjvMZqm2AQ8thMCD6w9w2,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,33,OA,"Anuel AA, Quevedo, Maluma, Mambo Kingz, DJ Luian",6gMj2DzKR2PjrrbNSwcGFR,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P05,34,Quiere Beber,Anuel AA,0FDMH2ahuIVzCybwHJK9zh,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,35,Delincuente,"Farruko, Anuel AA, Kendo Kaponi",3TqLIW3qd4qFYkfYsBjVN6,NA,spotify,2026-12-12,FALSE,Anuell
+G05-P05,36,ANSIEDAD,Fuerza Regida,1a7onn7lPqqRWul5ogyMyX,NA,spotify,2026-12-12,TRUE,Anuell
+G05-P06,1,CAPCANA COCOA,"Blessd, Anuel AA",5Otq7hczby9xJIplVweLBI,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,2,La Boda,Aventura,2jQeX1fMZo5z82w3BviN5x,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,3,TUKI TUKI,"Kris R., GeezyDee, Flame 火炎",5lZ8kgIFTHbu1PrwMj3Tqr,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,4,Pico Y Chao - W Sound 08,"W Sound, Kris R., Ovy On The Drums",73PS9sOst7Jwxn95n0AlBS,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,5,NUEVA YORK,"Blessd, Los Money Makers, Prodmonja",2yhs4Kqr46kKUkuTIAfrCm,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,6,PH,Kris R.,6DyEMPo9AjYVC5d25ZPYzz,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,7,GANAS,"Kris R., Dimelo Magic, OGBOOY",4KE9Ne3hgh18B3Th4xcylg,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,8,"MIU MIU (feat. GeezyDee, CARABIN3)","Blessd, Kris R., Young Fatty, TURY, CARABIN3, GeezyDee",1btsXTZnL2wVSW8oDWvjMM,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,9,Mi Amor Es Pobre,"Tony Dize, Arcángel, Ken-Y",7kdnNp8SBagQLGd0TLBuLk,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,10,Secretos,Reykon,6WKonUtXuMBPGmHyeEOMOj,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,11,MAS QUE AMIGOS,"Blessd, Hades66, Blackinny, Young Fatty",3kMhSvO6YVw9qDKzkpmGOE,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,12,URUS BLUE,"Blessd, Los Money Makers, Prodmonja",3vTCoIm1kizVoy9O5KNtAG,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,13,Cazador (feat. Ñengo Flow),"Nova y Jory, Ñengo Flow",40R7wmfbtRTCF1kjvJq32I,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,14,Señorita,Reykon,2OaYw5lKupF7e04eGycsn6,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,15,Curiosidad,Nicky Jam,6BQKSaTbpScZOcV8b1IuRX,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,16,Sin Miedo,Reykon,6aibYCJcHtpQgwq35ohOKs,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,17,Yo Sé Que Tú Quieres,"Sammy & Falsetto, Ñengo Flow",1OB3alDFA8YcuzNGmGd7GV,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,18,"Quieres Enamorarme (feat. Bryant Myers, Juhn & Baby Rasta)","Trap Capos, Noriel, Bryant Myers, Juhn, Baby Rasta",4zbok3tDaKsnL76CQ07L4L,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,19,"La Llamada (feat. Darkiel, Almighty, Brytiago & Bryant Myers) - Remix","Trap Capos, Noriel, Darkiel, Almighty, Brytiago, Bryant Myers",5PnE0HnlvXl3Pv7hop2FBE,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,20,Gangsters En La Disco,"Pirlo, Ovi, Blessd",7Iai1m3Y4ZQBPaj1cwpSzy,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,21,Amor De Bandidos,Dubosky,1bxHhjUBAEJ6Yz1IO5qvM7,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,22,Amor,Zion,7sZBUw2hyFEgxF4LsOEe0I,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,23,"ACEITE DE COCO (feat. Ryan Castro, De La Ghetto, Darell, Sahir, Hades66, Kris R.)","Blessd, Ryan Castro, De La Ghetto, Darell, Sahir, Hades66, Kris R.",0hzO3OqNIPCwRKxvwBdtjS,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,24,Dime Mami,Yampi,6xB1n0jWS6xIUEptFqcvBc,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,25,SQ - W Sound 04,"W Sound, Ryan Castro, Ovy On The Drums",7zYAuEf69m4bQmJvw0MTka,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,26,Comerte a Besos - Remix,"Ryan Castro, elkno, Blessd",5jsDh2866hUFi7Dhks4Dvn,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,27,PPP,KEVIN ROLDAN,1DcxnVNFAyVl2sDQ646pXS,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,28,Oe Bebé,"Blessd, Maluma",57pj5sOWSCAqZm088LMcE4,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,29,PAPACITO,Blessd,4dmK2mmHgCcQZ3EWQopoKz,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,30,WYA REMIX RED,"J Abdiel, De La Rose, Yan Block, iZaak, Jay Wheeler",4YnmQG1fnJR9LnTZtix70T,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,31,Despues de las 12 (feat. Luigi 21 Plus),Chris G,16TWC6cpprnVcL2k2Q3s2s,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,32,CONDENADO AL EXITO II,Blessd,4RbCdwPPk5XUpTrxAvntGM,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,33,Palabras Sobran,Blessd,4wu7jIeJCUhQJaXsXVit0e,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,34,Salgo Pa&apos; la Calle,"Daddy Yankee, Randy Nota Loca",5hpwyyJJ2JyozFVVRJsfLp,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,35,Dices (Remix) [feat. Arcangel & Wisin],"De La Ghetto, Arcángel, Wisin",7M3KyYaVUCSsCalhShI8yH,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,36,Soliá,Bad Bunny,7sOfmPd18RWp3FoCzpa7Kw,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,37,Mi Estilo de Vida II,"Ñejo, Miky Woodz, Myke Towers, Ñengo Flow, Rauw Alejandro, Kenai, Arcángel",4jpzkaXeIglP7BfyhmtNW9,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,38,badwine,Feid,2qfyOSgCVt8mdVVxxhp4tI,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,39,La Forma en Que Me Miras,"Super Yei, Sammy Baby, Myke Towers, Lenny Tavárez, Rafa Pabón",6t94PGXYAuo9GbJEnMpPcW,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,40,ESCALOFRÍOS,Mora,5CVMsPYtSJ3l7UxYiI2lt7,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,41,TENGO FE,Feid,57pkksnRS4NOOphTmoRlK2,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,42,ATEO,Feid,14M8dLdMYo5rTxDVvIp85o,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,43,FUMETEO,Feid,5A7JEsHGffQ1w3Qp0iih1d,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,44,X19X,Feid,51CGbL9BAw1896waeHoR9w,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,45,Tranquila,Cheka,43Br4gQZ46kL9zWg7bMygo,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,46,Devórame,"Ñengo Flow, Arcángel",5bAH8285YyUqfqR3Y9jEhv,NA,spotify,2026-12-12,TRUE,✨
+G05-P06,47,Martes de Galería,"El Roockie, De La Ghetto",1KDX64pqO6RFoJprwf8RZ8,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,48,Welcome To My Crib,Randy Nota Loca,3taCy6SW79HbVJotZc03gB,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,49,Deja,"J Alvarez, Jory Boy, Ñejo & Dalmata",1uLAKESXylbYIK2tSMh7XT,NA,spotify,2026-12-12,FALSE,✨
+G05-P06,50,Ella No Es Fácil,"Farruko, Cosculluela",7kUx9Hycvs9PE79FwtF0nC,NA,spotify,2026-12-12,TRUE,✨
+G05-P07,1,Don't Look Back in Anger - Remastered,Oasis,0UvCh63URrLFcPkKt99hHd,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,2,Slide Away - Remastered,Oasis,62L8HlrCQLvBHKfpu8iqLa,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,3,Live Forever,Oasis,1KgfeuVn5OlsBEtoEmBa1t,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,4,Champagne Supernova - Remastered,Oasis,1wo3UYTeizJHkwYIuLuBPF,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,5,Stop Crying Your Heart Out,Oasis,5YciOakY5dB5dULkiLdCaf,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,6,Wonderwall - Remastered,Oasis,5qqabIl2vWzo9ApSC317sa,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,7,She's Electric - Remastered,Oasis,02ePjHjIiszSYqeLykvpTN,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,8,Early Sunsets Over Monroeville,My Chemical Romance,2aHqdN4K9naX3oBuUxp6zf,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,9,Some Might Say - Remastered,Oasis,15J419FaKaBT7bYJmpLDpf,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,10,This Charming Man - 2011 Remaster,The Smiths,1FvDJ9KGxcqwv1utyPL3JZ,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,11,Heaven Knows I'm Miserable Now - 2011 Remaster,The Smiths,1xaTREM89RbIxkcjlpf4Uw,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,12,Bigmouth Strikes Again - 2011 Remaster,The Smiths,2OErSh4oVVAUll0vHxdr6p,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,13,"Please, Please, Please, Let Me Get What I Want - 2011 Remaster",The Smiths,6BrMEbPSSj55nQhkgf6DnE,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,14,I Know It's Over - 2011 Remaster,The Smiths,3M2bD9SMYnJIPdrTKUnBd3,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,15,Pretty Girls Make Graves - 2011 Remaster,The Smiths,3wUMcPzXcmaeW8QxTdyXQO,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,16,The Adults Are Talking,The Strokes,5ruzrDWcT0vuJIOMW7gMnW,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,17,Selfless,The Strokes,2t0wwvR15fc3K1ey8OiOaN,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,18,Someday,The Strokes,56NkIxSZZiMpFP5ZNSxtnT,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,19,Oblivius,The Strokes,6y4ySPeb68KGoAi1dk130F,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,20,Going Shopping,The Strokes,18bHbpAKgsf8dor8F6qXHF,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,21,Bad Decisions,The Strokes,55N8cxpE1QDoeaaNqUnoZ2,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,22,I Can't Win,The Strokes,7eX5SypK35V8Y9d9pS6rWy,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,23,i think about you all the time,Deftones,0M5NH22uVXHSXjSi5SXTXM,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,24,my mind is a mountain,Deftones,0DMU0QiSypeYxL6BYdxjcy,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,25,American Idiot,Green Day,6nTiIhLmQ3FWhvrGafw2zj,NA,spotify,2026-12-12,TRUE,Atlanta Trip
+G05-P07,26,Wake Me up When September Ends,Green Day,3ZffCQKLFLUvYM59XKLbVm,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,27,Whatsername,Green Day,6CVWD0WRqwbR4HsiKHk1j3,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,28,Holiday / Boulevard of Broken Dreams,Green Day,0MsrWnxQZxPAcov7c74sSo,NA,spotify,2026-12-12,TRUE,Atlanta Trip
+G05-P07,29,what’s wrong with me,"Olivia Rodrigo, Robert Smith",1W7023CuJrWPbD4q2Sipoh,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,30,They Don't Care About Us,Michael Jackson,3wuCCNCnBhJlwkIJTBZFiv,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,31,Remember the Time,Michael Jackson,4jnFqNWeJCeCRHc4HCdxfd,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,32,Chicago,Michael Jackson,5BKKy9fIJL5uM9fz1SnqyP,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,33,Billie Jean,Michael Jackson,7J1uxwnxfQLu4APicE5Rnj,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,34,Beat It,Michael Jackson,3BovdzfaX4jb5KFQwoPfAw,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,35,Smooth Criminal - 2012 Remaster,Michael Jackson,5T7ywazdGIydr6JCW6t02j,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,36,Bad - 2012 Remaster,Michael Jackson,2gSNBigeWMVtY3QBIvPAEc,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,37,Black or White,Michael Jackson,7EsjkelQuoUlJXEw7SeVV4,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,38,Don't Go Away,Oasis,6239zrz5cKFCdssUalDS6y,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,39,Supersonic - Remastered,Oasis,6dUfUi14QkuIpGA0GFFPyC,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,40,"""Heroes"" - 2017 Remaster",David Bowie,7Jh1bpe76CNTCgdgAdBw4Z,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,41,Hey Jude - Remastered 2009,The Beatles,3m7V717IKZqZLW5qUIOxdD,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,42,Listen Up - Remastered,Oasis,2EBZb61ZIqhygr2tXfLpo5,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,43,Last Nite,The Strokes,7kzKAuUzOITUauHAhoMoxA,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,44,Reptilia,The Strokes,57Xjny5yNzAcsxnusKmAfA,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,45,You Only Live Once,The Strokes,4fPBB44eDH71YohayI4eKV,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,46,Boys Don't Cry,The Cure,0Ky1rnbxYY41g4H9plxK6Q,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,47,Friday I'm In Love,The Cure,4QlzkaRHtU8gAdwqjWmO8n,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,48,Just Like Heaven,The Cure,0lNudhCTfcGBQVvSO22g4r,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,49,Lovesong - Remastered,The Cure,2mIrfke7vosXAEWfz6ucyo,NA,spotify,2026-12-12,FALSE,Atlanta Trip
+G05-P07,50,Ode To The Mets,The Strokes,1BLOVHYYlH4JUHQGcpt75R,NA,spotify,2026-12-12,TRUE,Atlanta Trip
+G05-P08,1,Normal,Feid,0T2pB7P1VdXPhLdQZ488uH,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,2,ADMV,Maluma,4j3iq13kHs5PB94jdTp3Y3,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,3,Culpables,Manuel Turizo,2zufEOvbBeIzYnRktwYk1W,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,4,si te pillara,Beéle,1C7NXX8UJ6pgNx8EkmyZDd,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,5,por ahora,Alleh,0MdhWxYI72kK8kCkc3rprQ,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,6,CONTIGO VOY A MUERTE,"KAROL G, Camilo",615XWyY2RPfk3iuYcU6qvi,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,7,Imagínate,"Danny Ocean, Kapo",7ns16ylM6sbxo9ZWIwyE5d,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,8,Extrañándote,"Zhamira , Jay Wheeler",6pTKWN96v1dpEaBMzDYlww,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,9,LA VILLA,"Ryan Castro, Kapo, Gangsta",2ZyrAym0sRLwt4PhGotHuI,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,10,Ferxxo 100,Feid,1sbNEFiURUYfy024cJX8JG,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,11,frente al mar,Beéle,1i1n7hUzCDkXGFqIJSSzom,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,12,CHÉVERE (premium_remix),"ARIA VEGA, Ryan Castro",3CBEVPwR3kUXDoTx1lqFUQ,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,13,Milagros,KAROL G,1B1maIpcMpPDZ8GT0WHT0V,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,14,Crayola,Danny Ocean,6cWhEExHUKZR3boz4yC2Mf,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,15,Dicelo,"Jay Wheeler, Zhamira ",0yFNk7ZdaaJrJhzFwTNfLh,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,16,una noche,"Alleh, Yorghaki",3yO6Ca0Luwc23F94yX9tJJ,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,17,50 MIL PIEX,"Feid, Granuja",7gSrtsnkzmO9bbDcEN3nz0,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,18,sobelove,Beéle,3fmw8iIyQDS2L7nE6Wd0xG,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,19,YO y TÚ,"Ovy On The Drums, Quevedo, Beéle",7koAf6aZgjO6TS7bipfPD0,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,20,Ahí,"KAROL G, Drake",6DoUDG1GJrJf6eGQLUBBnm,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,21,Ley universal,Danny Ocean,3LajiduYalkeMeYbYJQP0s,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,22,Eazt,Jay Wheeler,4et8cFiIp4NPpWfULoukzc,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,23,Hecha Pa' Mi,Boza,3VvA1wSxukMLsvXoXtlwWx,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,24,PARADIXE,"Feid, El Americano 4KT, Pirlo",1SibbsD9N244CWhIL9FzjN,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,25,UWAIE,Kapo,0fMjldiEpgjbWQ4bBQwVzH,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,26,Puntos Suspensivos,Piso 21,04cd1MHVq1D8v1nuTZoCdv,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,27,PERO TÚ,"KAROL G, Quevedo",1dw7qShk971xMD6r6mA4VN,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,28,Desahógate,"Danny Ocean, Ryan Castro",1BSB5vq75OxagxoJbjnnjs,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,29,De Lejitos,Jay Wheeler,4kJQ6oM2mAj7HIXmxphHEs,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,30,Wapa,Jerry Di,3pKQxo7IgfYkT2BmU4yr4w,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,31,LUNA,"Feid, ATL Jacob",7bywjHOc0wSjGGbj04XbVi,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,32,Odio (feat. Drake),"Romeo Santos, Drake",1iLv1ieT9BZ3qsti9yTCnG,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,33,Quiéreme Mientras Se Pueda,Manuel Turizo,1WH3iquIQXnSPwUzlROT8R,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,34,EL BARCO,KAROL G,0MT6qJd7wKlWjH7tP7oWHi,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,35,Priti,"Danny Ocean, Sech",4seJa0pAQbNlbhYzxXLvm1,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,36,Lugar Seguro,"Jay Wheeler, NOREH",2VF8TTWczzupwrhtsQfx48,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,37,De bar en bar,Maluma,198CAwN85QgDb8eZTioRoT,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,38,Feliz Cumpleaños Ferxxo,Feid,2CeKVsFFXG4QzA415QygGb,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,39,Te Amo (feat. Paulo Londra),"Piso 21, Paulo Londra",7AyWQEgFHVM5EVQqggX78M,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,40,Qué Pecao,"Manuel Turizo, Kapo",25CfEf59PmRAhV18oZRMNr,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,41,Verano Rosa,"KAROL G, Feid",0nafF9MxcXJBQWv3BTKtdF,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,42,Vitamina,Danny Ocean,1ApvsxtmxgpyXOH1WQEVXI,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,43,Maquillaje,"Jay Wheeler, NOREH",20cj6KofhJSLGD8x12pVty,NA,spotify,2026-12-12,TRUE,Daily Mix 1
+G05-P08,44,Hey Mor,"Ozuna, Feid",1zsPaEkglFvxjAhrM8yhpr,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,45,Tu recuerdo,Maluma,2Myp53WxhQq9JTWNEFNyCn,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,46,Te Vi,"Piso 21, Micro TDH",059bcIhyc2SBwm6sw2AZzd,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,47,Paris,"Boza, Sech",30V3s7JION6nkntl6vsTYw,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,48,For u My lova,KAROL G,1K17D7gMrxJDz3EA7W0Q72,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,49,SI ES AMOR,"Danny Ocean, Beéle",7JahThtCGJ9cdn6HWTWf9S,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P08,50,La Curiosidad,"Jay Wheeler, DJ Nelson, Myke Towers",4HYDUMY0xSpeBr0AMY9cUz,NA,spotify,2026-12-12,FALSE,Daily Mix 1
+G05-P09,1,Solos,"Tony Dize, Plan B",3CbiuLMBPM6uV4a7HvkOib,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,2,Pa' Que Retozen,Tego Calderón,5YJ4BVvTFmVCxUyhKejHfR,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,3,Felina,Hector & Tito,7q3LolFezXFZttcirStxsD,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,4,Quizas,Tony Dize,5eJzhf1GNetcuzUmF8cTiv,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,5,Permítame,"Tony Dize, Yandel",6OaGIYcVzx5c7aEKkuYS1M,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,6,En La Cama (feat. Daddy Yankee),"Nicky Jam, Daddy Yankee",2Eg6dOam7cAe5turf2bnCg,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,7,Down,R.K.M & Ken-Y,0t0WIrjRcvgBAwLlby2gsZ,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,8,Encantadora,Yandel,7LABrQFfRYcZUqUwng0Heb,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,9,Camuflaje (Remix),"Alexis y Fido, Arcángel, De La Ghetto",1dAQ93kw8Sy9n4JCz2G9Nf,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,10,My Space,"Don Omar, Wisin & Yandel",3hKYp5RIECbjEwRef3mlEd,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,11,El Teléfono,"Héctor ""El Father"", Wisin & Yandel",614NVFo5csQqRnryl4jXs2,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,12,Candy,Plan B,5MYPciceOHMd7Vl7ntELEq,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,13,"Sexo, Sudor y Calor","J Alvarez, Ñejo & Dalmata",4eDjNcAyIuJFhQ31Fvvoc1,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,14,Me Matas,R.K.M & Ken-Y,5mVcyopMGY8dSpN1ZyaBUD,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,15,En Las Noches Frias,Ñengo Flow,0a0JiZejbYYem1W31fldde,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,16,Me Estas Tentando,Wisin & Yandel,5AgTh1F60YyMzigEAheOox,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,17,Automovil - Remix,"Ñejo & Dálmata, Plan B",0iG2id5mNbvybesTEfj5wc,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,18,La Pregunta,J Alvarez,2Ob4mHihtOGbx6jnCredFX,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,19,Salgo Pa' la Calle,"Daddy Yankee, Randy Nota Loca",4WSCQzsVo8ucr3FwGmUkHw,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,20,Soy una Gargola,"Alex Gargolas, Randy Nota Loca",1Hu8EMKCGD25srDybGOtBC,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,21,Welcome To My Crib,Randy Nota Loca,3taCy6SW79HbVJotZc03gB,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,22,Hace Mucho Tiempo,Arcángel,2amAkuq2kUFgo87zQLMorw,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,23,Sexy Movimiento,Wisin & Yandel,1Kgyx7NLtzsa3gWV1efGHu,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,24,Pasarela,Ñejo & Dalmata,1MfqPCs3Y722VK6zkWZ98Z,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,25,DILE A TU AMIGA,Dalmata,2PdbPN4zOatxvhtT2cDGKx,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,26,Noche de Travesura,"Héctor ""El Father""",27dWM6yj8HQ2kD8sn5jake,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,27,Tu Príncipe,"Daddy Yankee, Zion & Lennox",47D1TIULCsrnqi4qs98Eur,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,28,Esta Noche,Justin Quiles,7J4ldEKgygxQrKo0y9msdH,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,29,Igual Que Ayer,R.K.M & Ken-Y,2WHctubxf8LzrGr62cLz3d,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,30,Fronteo,Plan B,5SE62j47eAyxSOplRGS6st,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,31,Orgullo,Justin Quiles,7ca2Td5BdpuTXKpSPS0exv,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,32,El Amante,"Daddy Yankee, J Alvarez",54Em6QZvAxt1tblPNAqfD7,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,33,Besos Mojados,Wisin & Yandel,0cpzO8YjhyR8JfLzfm5cOr,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,34,Besas Tan Bien (Bonus Track),Farruko,0QW7tbHzYecgfu2vPgKZZu,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,35,Web Cam,Farruko,5wzcy08N7Fgudw5paAiF7u,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,36,Te Busco,"Cosculluela, Nicky Jam",2hi1aFllOFRNH8gIHxQvD9,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,37,La Ocasión,"DJ Luian, Mambo Kingz, De La Ghetto, Arcángel, Ozuna, Anuel AA",20pJKlNIU3J1CrvhBr1kQ8,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,38,Obsesión,Maluma,4HTzn2qQZ7UqHtw1OsB8wc,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,39,La Curiosidad,Maluma,3AtfmXxTKKn0QIEbdRRvJI,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,40,Salgamos,"KEVIN ROLDAN, Andy Rivera, Maluma",6gI7UZyH9wwAaRfcF070Hz,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,41,MARGARITA,"CARABIN3, Los Money Makers",2HYmFoWziXKqDnL0lPdPi9,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,42,MURIENDO POR TI,"CARABIN3, SVNTI",36GQfUcmu4UZ9axvbkVv1E,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,43,MUSA,"CARABIN3, SVNTI",1SZ4yByJlEHYf33juinlgc,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,44,CHUCHA,"TURY, CARABIN3, SVNTI",01dFxiEOMTTzim5J3kytjA,NA,spotify,2026-12-12,FALSE,Playlist Sari 🩷
+G05-P09,45,MEJOR DICHO,"CARABIN3, El High",66zzuAfMRmL8PtThlVE9Q6,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,46,COBRONA REMIX,"CARABIN3, Kris R., Los Money Makers, SVNTI",7dFRzhfVgfVUAGUAMslmdi,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,47,DEBUTE MANI,"CARABIN3, SVNTI",27OS0EHbz6YNZoQInNb7ij,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,48,COBRONA,"CARABIN3, Los Money Makers, SVNTI",5OYufZU0tQ0fY3bN67TeOg,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,49,ROMA,"Young Fatty, CARABIN3",0NUgJXE6L7SrMmm18nhoSY,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P09,50,ROSE,CARABIN3,7gbtG6syavec9OPHt0GMzi,NA,spotify,2026-12-12,TRUE,Playlist Sari 🩷
+G05-P10,1,TUCHAT,Quevedo,3bAAv8knmzFpYQsLFoK6de,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,2,SERIO CON ESE Q,"Omar Courtz, Anuel AA",5KJUqkXzzwEkoTuIL4EYEI,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,3,Pa Que Me Llames,Luis Miguel Del Amargue,7f9xOgsbm7SYjBRU7blQaJ,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,4,50 MIL PIEX,"Feid, Granuja",7gSrtsnkzmO9bbDcEN3nz0,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,5,AGUA BENDITA,"Blessd, GeezyDee",4wl8DH0neGMXs6Dv0Tvqzn,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,6,PROVÓCATE,"Blessd, Cris MJ, SOG",0dpV9WOqhZJqoFQDD9d9Eu,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,7,AURORA,"Mora, De La Rose",18m5dJOPB2geFwOymXNaWg,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,8,SOLEAO,"Myke Towers, Quevedo",4OsBqqMwFabHATATT527tH,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,9,NUBES,"De La Rose, Omar Courtz",5PPYg2Fa1fCkrRBv6vIeeU,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,10,UNA NOTi,Omar Courtz,61tC2eD62xjmkEX9FGEad7,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,11,BANDIDA,Mora,1vvWri6BpgA6Pqz6JixNFa,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,12,NUEVA YORK,"Blessd, Los Money Makers, Prodmonja",5U3sC7aA5NxoMSeI1kmO2n,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,13,Yo te conozco :):,De La Rose,1yG1za0O6OK6sKa79xGtsA,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,14,FANTASÍA,ROA,5hWpXZOs7vpz0JD3CIylsb,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,15,SUERTE,"Yan Block, RaiNao, Slow Jamz",6pJj7JbS6TXCZW19BzXot6,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,16,⁠P o l v o s Q u e N o S e O l v i d a n,Omar Courtz,5z0sH31SHrXEHVaOptIARX,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,17,⁠LUCES DE COLORES,Omar Courtz,5dDlknAL9imbXXl7uG7oqe,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,18,Yo sé,"Yan Block, TORRRES",5DdLSEyKh8zgCrJq2hFj92,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,19,LOS FIN DE,De La Rose,2ibM3H2trVa71GJVl9UCke,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,20,REINA,ROA,2qAu0Xt6h8WT3D8T5qCGVd,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,21,Religión,Yan Block,44Q6j0VouHOJV7EY1JG6Yg,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,22,Juguete,"Yan Block, NTG, SAIKO, SHB",4z46E3coZuv7TeGawEd4Ze,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,23,Talento,"Yan Block, Panda Black",7sChwC2NZjGc2Kdni3hlDg,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,24,Te Capie,Dei V,4WXVp5dzCDDaQjr4Ueukbm,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,25,WYA REMIX RED,"J Abdiel, De La Rose, Yan Block, iZaak, Jay Wheeler",4YnmQG1fnJR9LnTZtix70T,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,26,Media Hora,Yan Block,6JDf3oDiHpOaWAw7a0GgA5,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,27,M U S A E L E V Á,Omar Courtz,7vPsviPvbWsFd9VuftF5JT,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,28,Palgo,De La Rose,2DbKN5hg1RcXqD72d8sftL,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,29,MAS QUE AMIGOS,"Blessd, Hades66, Blackinny, Young Fatty",0sOrHE0vkEhrmWZnhqjP36,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,30,BONNIE AND CLYDE - REMIX,"iZaak, Luar La L, Omar Courtz",56zWW5Zfiy6Dw1QFRnxwkd,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,31,COMERNOS,"Omar Courtz, Bad Gyal",2TYZU0Fvfp5b7gbfqdIAq6,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,32,secuestro,"Slayter, Yan Block, NTG",3I4YGWwJoqBdBGVnkRjnVw,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,33,Kyoto,"Omar Courtz, De La Rose, Haze",7eNwwoxDR8KVzNAuGvliAO,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,34,BALCONCITO,"Blessd, Brytiago, Dei V, Noriel",4rGmeh80y2lNfaVOrWHNEy,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,35,CLIMA (with Foreign Teck),"Dei V, Foreign Teck",2YDqZCEtjpff8K3CvjaEWB,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,36,Queen,Dei V,6tVaRtkNNsdISWOr4GmcEw,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,37,444 - Remix,"Yan Block, De La Rose, Hades66, Ñengo Flow",5AK6QqM8aUXXTk6oY00ZRh,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,38,Explícale (feat. Cosculluela & Brytiago) - Remix,"Yandel, Bad Bunny, Noriel, Cosculluela, Brytiago",65n40RsQ9SObH7hNvVTHp0,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,39,Tuyo,Mora,4tQofG51E0juZBBVr6pral,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,40,"BUENOS DIAS (feat. Tury, GeezyDee, CARABIN3)","Blessd, Anuel AA, Kris R., Young Fatty, CARABIN3, GeezyDee, TURY",10B0cONtHL7b8hdMRE2Du6,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,41,IA,"Clarent, Mora",5J2g1tI0XCARLcfbb1gD9C,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,42,LOVE,Clarent,21syhl9aagHDATZqFHkfjD,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,43,Tú No Lo Amas,Anuel AA,0fLOPPoyIaPTe8dm2Mrft3,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,44,$UELTA GATITA $UELTA,"Omar Courtz, Dei V, Clarent, Tito ""El Bambino""",01xWRzLhSgANX9CGgBzssk,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,45,Darte Remix,"Alex Rose, Casper Magico, Miky Woodz, Myke Towers, JHAYCO, Ñengo Flow, Bryant Myers, Juhn, Noriel",6hKkPY7Ik8Q7uNnCzvLNL9,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,46,Me Prefieres A Mi,Arcángel,3GhmL9fuM8jwGcHCFbeo3v,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,47,No Pensarte,"Myke Towers, Juhn",5hsWWWUEmfSmClsm0Wqy6X,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,48,Ella Te Las Va A Pegar (feat. Ele a el Dominio & Noriel),"Jon Z, Baby Rasta, Ele A El Dominio, Noriel",146AgwEEI6STqRZhKWdJbh,NA,spotify,2026-12-12,TRUE,Kathe 
+G05-P10,49,Hola beba,Cosculluela,4AUH1recgWhHM4368o1BuE,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P10,50,Emociones,Hades66,4M4Tc6Mx3IZhOXD8H7Iziq,NA,spotify,2026-12-12,FALSE,Kathe 
+G05-P11,1,3 AM,"Jimmy Guzman, Omar Camacho",4B3cGux5Dy2VRYUbsqDj4M,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,2,Niña,Alan Arrieta,4OdL91jpKqrQTg0ONo3xUV,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,3,Brillarosa,Fuerza Regida,2BMlaVJaHDGd3ODSyrB2VK,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,4,La Ciudad del Sol,"Omar Camacho, Oscar Maydon",6xiQzVWczksJRBVbMDkV6A,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,5,Cuando No Era Cantante,"El Bogueto, Yung Beef",44xDy4h27s4ENaC8fKnCoC,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,6,TU SANCHO,Fuerza Regida,6eLQXa6uk2EW8drsiKbABZ,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,7,Perlas Negras,"Natanael Cano, Gabito Ballesteros",3piSbt4J3UElNC2d5jhjJr,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,8,TÚ NAME,Fuerza Regida,3FqUPvubYeRCMsdJ02QyZR,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,9,CHAVALITAS,Fuerza Regida,3qdeRGn9erK9sjs1kUtBys,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,10,NO PIERDO LA VIDA,"Calle 24, Chuyin",44zZM2dn9AcOUt5XKUMNJ3,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,11,ULTIMAMENTE,"Calle 24, Fuerza Regida, Chino Pacas",3Qd4HYrjPI11P8qEowC45U,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,12,2+2,"Omar Camacho, Victor Mendivil",2GP6UzoA55p6yYiPCGyEhg,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,13,Gula,"Neton Vega, Chino Pacas",4k1oaXf7i7KGHYniA8n4ul,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,14,SUIZA,Calle 24,7585wxMp2e3IhBq3tJAXgw,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,15,Ay Mamita,Alan Arrieta,4LDd2UU8XdtJRrIyPvR9vW,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,16,LAS NOCHES,Junior H,0uQhDYHyoZe5DpncrPolb6,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,17,Tusinelli,"Omar Camacho, Angel Almaguer",6rLuprn1IerY7zUfY8T0vn,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,18,Me Gusta Mi Vida,"Joan Y Su Elite, Manuel Rodriguez",1lRYofIUSURrWsUVafsmzH,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,19,Y LLORO,Junior H,6RcAHyC5sAUIbPTkhOQwd8,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,20,Abcdario,"Eden Muñoz, Junior H",0qCPD6ilr9nXkI4KVZgcns,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,21,El F,"Natanael Cano, Junior H",04QX4SHRnYuMj5PffvG0dA,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,22,Elvira,"Oscar Maydon, Gabito Ballesteros, Chino Pacas",1xgWArLVFD1AKsLzftZYc2,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,23,Que Onda,"Calle 24, Chino Pacas, Fuerza Regida",6uIIdjYTxxpWOyWuVXrKQO,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,24,Falsa,Fuerza Regida,3N5fHogY7kxVNrD7icdzXY,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,25,PERO NO TE ENAMORES,Fuerza Regida,3w1h7uNU1Dfk2tOaHiIGat,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,26,EXCESOS,Fuerza Regida,6UtWwuheJr5LLDeVypPNx7,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,27,Pika Pika,"Chuyin, Fuerza Regida, Jorsshh, Calle 24",5LHPcY9yd0hWVFIW4yfOCJ,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,28,PIÉNSALO,Junior H,4ZOkfHC38nxSeSqzGE5HFr,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,29,Amigos? No.,"Oscar Maydon, Neton Vega",5MBAaEt7s8El3WWhYinLzv,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,30,A TU NOMBRE,Junior H,0ItgotO5txriRAp6lXMHJ7,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,31,La Pantera,"Marcos Villalobos, Alan Arrieta",0TOQQZVCZdMFMxzHT6WEtD,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,32,Formula One,Jasiel Nuñez,57Ybqv3MClYqzbyuolGW5I,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,33,POR SUS BESOS,Tito Double P,1eunv1DeEi29UfAcVEoLTt,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,34,M&M,Neton Vega,3t72JCbFJ3syOhFC7x9Pa4,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,35,INMORTAL,"Fuerza Regida, Chuyin",3BssiKHkHy0zXZCj1T8TcJ,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,36,LA CHERRY,Junior H,2a8yglXvNw07OWu4lO2ByG,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,37,BELANOVA,"Peso Pluma, Tito Double P",1jIirpaACmgb4nTYfywys4,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,38,caperuza,Fuerza Regida,6272S5nkbOvQDazRYq6muV,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,39,OYE,Fuerza Regida,5D0N7a6vursEiO2jAC7dAF,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,40,PARIS,Junior H,5VcZAOKJCIys1mTgkpd6FV,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,41,CHÚPAME,Calle 24,7ohPHTA0A3CSMgAVFX7Iph,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,42,TU TU TU,"Clave Especial, Edgardo Nuñez",0L5gbpFGU06vqSHacOxgka,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,43,BELLA,Fuerza Regida,7flg5peNvW82lmpT6nVtbZ,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,44,Marlboro Rojo,Fuerza Regida,3hpm0fTeSqlhJbnqAgaLZs,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,45,Diamantes,Natanael Cano,0JDrG1g5HXbfgGtRKT0ofH,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P11,46,"Natanael Cano: Bzrp Music Sessions, Vol. 59/66","Bizarrap, Natanael Cano",2DbV9TSdeGr5FobCFDRzvq,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,47,Ese Vato No Te Queda,"Carín León, Gabito Ballesteros",4Ndjd6DhKIC5IPoBIrMQuX,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,48,BARBIEZ,Fuerza Regida,5YZgFW1hURKX02zTayrpGI,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,49,Frecuencia,Los Dareyes De La Sierra,56bPsRfOKla3bGGmVz1uk4,NA,spotify,2026-12-12,TRUE,Rico o muerto
+G05-P11,50,Berlin,Calle 24,691TDibKzalozEkDXfKywX,NA,spotify,2026-12-12,FALSE,Rico o muerto
+G05-P12,1,HORA CERO,Myke Towers,5elf7rWt5uFffJvluUfwon,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,2,Los Bo,"JHAYCO, Myke Towers",71CIZGbBZR71GfQFB8c2xU,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,3,MÍRENME AHORA,Myke Towers,1QigNNcv8c5X2iL294bZev,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,4,AHORA QUÉ,Quevedo,5qP24CrDI0rmY5zwRvUfzU,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,5,Ahora y Siempre,"Quevedo, Linton",4iaNmAvcZ6sPGvgZ6vQQdx,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,6,LO LOGRÉ,Myke Towers,1CAES9vrn9NdldxARlfSUM,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,7,Soy una Gargola,"Alex Gargolas, Randy Nota Loca",1Hu8EMKCGD25srDybGOtBC,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,8,NO ME QUIERO CASAR,Bad Bunny,39L3LdlHS3gqB62HPWaJRg,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,9,NADIE SABE,Bad Bunny,23d8v6tU6lR77pFKsApMtF,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,10,BOOKER T,Bad Bunny,26w9NTiE9NGjW1ZvIOd1So,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,11,"Eladio Carrion: Bzrp Music Sessions, Vol. 40/66","Bizarrap, Eladio Carrion",1VauUM5CBX7nkLcgafQL2B,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,12,MIB,Myke Towers,7z9chavxReUpyOZoAkUnUb,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,13,Soy el Wachiturro / Esto Es un Perreo / Descontrol / No Te Conviene / Suena el Bajo,Los Wachiturros,34LVuPXfdseQSW38anC3xb,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,14,TAMBIÉN,Myke Towers,39Pc4a04VgCtcc7m0XKi9M,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,15,Nueva Era,"Duki, Myke Towers",03IpZ9yqJlo3EIgDQUgBSF,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,16,ACHO PR,"Bad Bunny, Arcángel, De La Ghetto, Ñengo Flow",1C7lXfx4Y5maVl4AgUVlHA,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,17,Balada,Gusttavo Lima,3nD2y1tyyMiMm7EuJjbvwl,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,18,Parte & Choke,"Jombriel, Alex Krack, Jøtta",69vi5SUSJJF0CQJCZngFFS,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,19,NO ME LA SUBE,Lomiiel,1d8HSZPvRjWJ1LZARZMu3o,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,20,HAY LUPITA,Lomiiel,5jFA0f4ZDGLbQP4nxzL8D4,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,21,Mbappe,Eladio Carrion,2lmWwBLVJ2P0HX491zkYws,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,22,BILLY VAN,Myke Towers,3OwZUQv4KgqVB2fd4oTups,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,23,Somos de Calle,Daddy Yankee,778X8YfaApMFc6XS7MO59Y,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,24,La Romana,"Bad Bunny, El Alfa",1khmgu0pveJbkbpbkyvcQv,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,25,Carta a Dios,Eladio Carrion,5ZLWuh52L4vvIVlRsjFhga,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,26,Pa Jamaica (Remix),"El Alfa, Darell, Farruko, Big O, Myke Towers",5nV7nX6XszQgXnGZG2Dofx,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,27,Si La Calle Llama - Remix,"Eladio Carrion, Myke Towers",3qXZqXGniqNt3PK2CBSZgM,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,28,Parte & Choke (with Ryan Castro) - Remix,"Jombriel, Ryan Castro, Alex Krack",5Gis9Pxk7Cl9hAoV6rwj50,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,29,Dembow y Reggaeton,"El Alfa, Yandel, Myke Towers",3OB01aM0Nf7tWds1TLEL3j,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,30,EL RITMO QUE NOS UNE - feat. Selección Colombia,"Ryan Castro, SOG",79IBoMfFn67UI15YkP1FSp,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,31,COMPETENCIA,Myke Towers,1hrRcfsancQb92OcifmMV1,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,32,EXPERIMENTO,Myke Towers,6c32C8T3KlXrbvWSoD5aON,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,33,Medusa,"JHAYCO, Anuel AA, J Balvin",3qM0vBxIe4VUbK0Z0smuVP,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,34,Mi Gente,"J Balvin, Willy William",7COfe3P7KgfwDwIRB8LIDw,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,35,Y Que Fue?,Don Miguelo,5UcVIU1tsbN7ZsOSpR8AFD,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,36,"Esta Cabron (Remix) [feat. Anuel Aa, Yomo, Pusho, Almighty, D.Ozi & Jamby ""El Favo""]","Ñejo, Gotay ""El Autentiko"", Anuel AA, Yomo, Pusho, Almighty, D.OZi, Jamby El Favo",6J5mJPOs8EGCyjljxeLYx5,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,37,Está Cabrón Ser Yo,"Bad Bunny, Anuel AA",4saHEjXw7O1NXJOzBkUKKG,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,38,Yo Argento,"Ponte Perro, LRZ",7cg6cViD0cLx7ClwAzRtTS,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,39,100 MILLONES,"Bad Bunny, Luar La L",4Ixc50wY5pbUvNEogTQ2wL,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,40,Amor de Vago,"La T y La M, Malandro",5MKbWaXeSQSmzmo7gPQha1,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,41,PA QUE LO BAILES (BAILALO ROCKY),Lomiiel,6LAE0cwzbk9Gr1uexKnA2B,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,42,25/8,Bad Bunny,4NqQaovM14WR2hNPMFxgjb,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,43,Rap Bruto,"Residente, Nach",5UB4pyeyR7d4LLJfVN4Kis,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,44,DIAMONDS,"Mora, Dei V",6XjsXIb1DUhsmhflFAODv3,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,45,Este Es el Pasito / Pegadito a la Pared / Culisuelta / Pa' Guayarte Ese Mini / Bompea / Cuidau Au Au,Los Wachiturros,4nT2ix9hVuljnquwO1hwJr,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,46,Danza Kuduro,"Don Omar, Lucenzo",2a1o6ZejUi8U3wzzOtCOYw,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,47,Los Aparatos,"El Alfa, Noriel, Trueno",4b6KA8SAIvDy9wT12Emzfc,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,48,tv off (feat. lefty gunplay),"Kendrick Lamar, Lefty Gunplay",0aB0v4027ukVziUGwVGYpG,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P12,49,Che Che,Chimbala,7ESqP17DjGLx7j8fm0Gp2L,NA,spotify,2026-12-12,FALSE,👨🏻‍🍳
+G05-P12,50,Vetements,"Eladio Carrion, Myke Towers",4gpmLUDfGsswNteXyGJOqP,NA,spotify,2026-12-12,TRUE,👨🏻‍🍳
+G05-P13,1,Morado,J Balvin,35KmOEIUqAGn02t7n4qaIr,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,2,Hawái,Maluma,1yoMvmasuxZfqHEipJhRbp,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,3,Blanco,J Balvin,5pXy29xzxR3aTB0SYRI590,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,4,Amarillo,J Balvin,6zEgnpM0qYmHLDnh8WPejL,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,5,Gris,J Balvin,1syf62zw48zu4FrPwMtDHk,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,6,La Difícil,Bad Bunny,6NfrH0ANGmgBXyxgV2PeXt,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,7,Verde,"J Balvin, Sky Rompiendo",3HTbI3yUJQw3fP0Po8qLcD,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,8,Rosa,J Balvin,464uJVLmr0fDJGXOnciaDe,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,9,PA' ROMPERLA,"Bad Bunny, Don Omar",5XqCz18k96K8tx6DAYM97i,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,10,Si Veo a Tu Mamá,Bad Bunny,41wtwzCZkXwpnakmwJ239F,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,11,A Tu Merced,Bad Bunny,4r9jkMEnArtWGH2rL2FZl0,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,12,Qué Pena,"Maluma, J Balvin",5099x34vBakWpGkHourFxP,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,13,Pero Ya No,Bad Bunny,75pQqzwgCjUOSSy5CpmAjy,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,14,<3,Bad Bunny,4MZSqgwlE71CWZ6qQ3gkKm,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,15,Hablamos Mañana,"Bad Bunny, Duki, Pablo Chill-E",1V8XneTrX6kKeoxYbk4x6h,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,16,Bichiyal,"Bad Bunny, Yaviah",4j4w4CXm6BSr0s25wAWrrX,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,17,Safaera,"Bad Bunny, Jowell & Randy, Ñengo Flow",2DEZmgHKAvm41k4J3R2E9Y,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,18,La Santa,"Bad Bunny, Daddy Yankee",69vlMrzHwATKzupwNcUPyK,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,19,Yo Perreo Sola,Bad Bunny,0SqqAgdovOE24BzxIClpjw,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,20,Arcoíris,"J Balvin, Mr Eazi",5zzbORcD0GwLY0wQHP1Xs1,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,21,Negro,J Balvin,2hsA9YWuF3C9Gosi4dpjJN,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,22,Azul,J Balvin,2lCkncy6bIB0LTMT7kvrD1,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,23,Rojo,J Balvin,380HmhwTE2NJgawn1NwkXi,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,24,Candy,Plan B,2ctjDCCg1wHoQSjIJ8p6U4,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,25,Callaita,"Bad Bunny, Tainy",2TH65lNHgvLxCKXM3apjxI,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,26,Mi Vecinita,Plan B,18DmZ510OB9XATcFbQ8vDZ,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,27,Guaya Guaya,Don Omar,79zvVrn65ksbiGQxrtV4I5,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,28,Es un Secreto,Plan B,0R7DSnSibvuE4PEHqUayqf,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,29,Tusa,"KAROL G, Nicki Minaj",7k4t7uLgtOxPwTpFmtJNTY,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,30,Si No Le Contesto,Plan B,3XaWuYsTtnkzCSBr0RmROc,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,31,MALA SANTA,Becky G,5e50NiIlOc2YJIftHzoehd,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,32,11 PM,Maluma,7KbF6AdprOXEEHlsq11Z6d,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,33,Con Altura,"ROSALÍA, J Balvin, El Guincho",2qG5sZ7Si6sdK74qLxedYM,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,34,MALAMENTE - Cap.1: Augurio,ROSALÍA,1B0BQaSRHxhI0AUlItY3LK,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,35,Brillo,"J Balvin, ROSALÍA",3vgiIJW3iSQRRvgYiW86i9,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,36,Reggaeton,J Balvin,2D3z17LBMJ2HEHeBFFjTLi,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,37,El Farsante,Ozuna,5EId1m4DNwTf3at31w8bPJ,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,38,Mala Mía,Maluma,62o8KoI44JfN7aYxgTnPvh,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,39,HP,Maluma,1LIqNVhaIgxXUt2eVoIQJ3,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,40,Soltera,"Lunay, Gaby Music, Chris Jedi",78uXMDNh2W2jZVrc4qBatZ,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,41,China,"Anuel AA, Daddy Yankee, KAROL G, Ozuna, J Balvin",0KkIkfsLEJbrcIhYsCL7L5,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,42,Hooka,"Don Omar, Plan B",0BenZn1xELuxhb7Pjwyjxv,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,43,Virtual Diva,Don Omar,6doLqlEfsI2zjsYQCNn5z8,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,44,Dile,Don Omar,69Ej1xrGjOcHvIMtMKxK0G,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,45,Salió El Sol,Don Omar,48NXpYRuvv9izul4oXhqS9,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,46,Sexy Movimiento,Wisin & Yandel,1Kgyx7NLtzsa3gWV1efGHu,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,47,Noche De Sexo,"Wisin & Yandel, Romeo Santos",4kAtRwNRLMKuoCbxMSxUGI,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P13,48,"Lo Que Pasó, Pasó",Daddy Yankee,6z5Xrx58p5Bs18RIe6KXbI,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,49,Dale Don Dale,Don Omar,1PZrHbJjt5t7dP9OGRxcD0,NA,spotify,2026-12-12,FALSE,Reggaeton
+G05-P13,50,Hasta Abajo,Don Omar,0Z2OhR9OoUdZ9rhEy9ECkq,NA,spotify,2026-12-12,TRUE,Reggaeton
+G05-P14,1,Bohemian Rhapsody,Queen,3z8h0TU7ReDPLIbEnYhWZb,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,2,The Boy Is Mine,"Brandy, Monica",6sHsXIJoEN5JpdkGMQDJxt,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,3,Dilemma,"Nelly, Kelly Rowland",0ARK753YaiJbpLUk7z5yIM,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,4,Stressed Out,Twenty One Pilots,3CRDbSIZ4r5MsZ0YwxuEkn,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,5,Ride,Twenty One Pilots,2Z8WuEywRWYTKe1NybPQEW,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,6,Heathens,Twenty One Pilots,6i0V12jOa3mr6uu4WYhUBr,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,7,7 rings,Ariana Grande,6ocbgoVGwYJhOv1GgI9NsF,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,8,"thank u, next",Ariana Grande,3e9HZxeyfWwjeyPAMmWSSQ,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,9,Clint Eastwood,"Gorillaz, Del The Funky Homosapien",1RKUoGiLEbcXN4GY4spQDx,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,10,Free Your Mind,"Prospa, Cloonee, Sybil",39hHUnYBmyMwprzRaPODCX,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,11,Somebody That I Used To Know,"Gotye, Kimbra",1qDrWA6lyx8cLECdZE7TV7,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,12,Feel Good Inc.,"Gorillaz, De La Soul",0d28khcov6AiegSCpG5TuT,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,13,Toxic,Britney Spears,6I9VzXrHxO9rA9A5euc8Ak,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,14,The Less I Know The Better,Tame Impala,6K4t31amVTZDgR3sKmwUJJ,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,15,Without Me,Eminem,7lQ8MOhq6IN2w8EYcFNSUk,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,16,Bad Romance,Lady Gaga,0SiywuOBRcynK0uKGWdCnn,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,17,Do I Wanna Know?,Arctic Monkeys,5FVd6KXrgO9B3JPmC8OPst,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,18,Dark Horse,"Katy Perry, Juicy J",4jbmgIyjGoXjY01XxatOx6,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,19,Billie Jean,Michael Jackson,7J1uxwnxfQLu4APicE5Rnj,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,20,Smooth Criminal - 2012 Remaster,Michael Jackson,5T7ywazdGIydr6JCW6t02j,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,21,Paparazzi,Lady Gaga,02XnQdf7sipaKBBHixz3Zp,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,22,Zombie - 2025 Remastered,The Cranberries,3gjHnylel3PTRpjS44ocqr,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,23,Starboy,"The Weeknd, Daft Punk",7MXVkk9YMctZqd1Srtv4MB,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,24,I Was Made For Lovin' You,KISS,07q0QVgO56EorrSGHC48y3,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,25,"What Is Love - 7"" Mix",Haddaway,0OTO8ZF2YqFQVw9hnZylTd,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,26,Feeling Good,Michael Bublé,6lRU3pKjNnSI9svHzznkC6,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,27,Dancin - Krono Remix,"Aaron Smith, Krono, Luvli",5Cpo7btae5aI6QtOcVzWwB,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,28,In Da Club,50 Cent,7iL6o9tox1zgHpKUfh9vuC,NA,spotify,2026-12-12,TRUE,💕💕
+G05-P14,29,Let Me Love You,"DJ Snake, Justin Bieber",0lYBSQXN6rCTvUZvg9S0lU,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P14,30,Uptown Funk (feat. Bruno Mars),"Mark Ronson, Bruno Mars",32OlwWuMpZ6b0aN2RZOeMS,NA,spotify,2026-12-12,FALSE,💕💕
+G05-P15,1,West Coast,Lana Del Rey,5Y6nVaayzitvsD5F7nr3DV,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,2,Summertime Sadness,Lana Del Rey,3BJe4B8zGnqEdQPMvfVjuS,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,3,Young And Beautiful,Lana Del Rey,2nMeu6UenVvwUktBCpLMK9,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,4,Say Yes To Heaven,Lana Del Rey,6GGtHZgBycCgGBUhZo81xe,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,5,Brooklyn Baby,Lana Del Rey,1NZs6n6hl8UuMaX0UC0YTz,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,6,Diet Mountain Dew,Lana Del Rey,2vtmY2mSccRzKGjtcHSzI3,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,7,Art Deco,Lana Del Rey,5jqNQZBwbZWQXPWfo0ygZF,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,8,Salvatore,Lana Del Rey,21qg0IBZf8R12qHd9A3AA4,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,9,Ultraviolence,Lana Del Rey,1y3r6RXiJZNBV1EI0NggpS,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,10,Stargirl Interlude,"The Weeknd, Lana Del Rey",5gDWsRxpJ2lZAffh5p7K0w,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,11,Video Games,Lana Del Rey,0fBSs3fRoh1yJcne77fdu9,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,12,Wine Pon You (feat. Konshens),"Doja Cat, Konshens",2s4AcE9n80mSHl87lp4gIm,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,13,Streets,Doja Cat,60ynsPSSKe6O3sfwRnIBRf,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,14,Love Songs - Bonus,Kaash Paige,6qL5UWxRSQYml9O99ozoLv,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,15,Yebba’s Heartbreak,"Drake, Yebba",1PDP7mLiAMwhfmgIwzhOm2,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,16,telepatía,Kali Uchis,6tDDoYIxWvMLTdKpjFkc1B,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,17,Moonlight,Kali Uchis,2i2gDpKKWjvnRTOZRhaPh2,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,18,Work,"Rihanna, Drake",72TFWvU3wUYdUuxejTTIzt,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,19,Unforgettable,"French Montana, Swae Lee",3B54sVLJ402zGa6Xm4YGNe,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,20,Good For You,"Selena Gomez, A$AP Rocky",5xdVqHtFS0eLuNp4Z8Wbpa,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,21,"jealousy, jealousy",Olivia Rodrigo,0MMyJUC3WNnFS1lit5pTjk,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,22,deja vu,Olivia Rodrigo,6HU7h9RYOaPRFeh0R3UeAr,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,23,Siesta Freestyle,"Lewis OfMan, Alicia te quiero",6ZHKeoIOkvmYUIfxHLtE2Z,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,24,ocean eyes,Billie Eilish,7hDVYcQq6MxkdJGweuCtl9,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,25,Girls Need Love (with Drake) - Remix,"Summer Walker, Drake",14SaZBTjxlorHJQxXh01Hu,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,26,7 rings,Ariana Grande,6ocbgoVGwYJhOv1GgI9NsF,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,27,Dangerous Woman,Ariana Grande,3nef5W8jTkXrOKgCu4kmq7,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,28,"thank u, next",Ariana Grande,3e9HZxeyfWwjeyPAMmWSSQ,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,29,Say So,Doja Cat,3Dv1eDb0MEgF93GpLXlucZ,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,30,Genie In a Bottle,Christina Aguilera,11mwFrKvLXCbcVGNxffGyP,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,31,Obsessed,Mariah Carey,5EGPf0nqO7vEIwsOX6Er98,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,32,Fetish (feat. Gucci Mane),"Selena Gomez, Gucci Mane",4lnAN2S1fcI0SjxEbksZVr,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,33,Paparazzi,Lady Gaga,02XnQdf7sipaKBBHixz3Zp,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,34,Long Way 2 Go,Cassie,4v5kAh2wWyCSuKuhMJK8u6,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,35,Loveeeeeee Song,"Rihanna, Future",5Mk1tgVrSuoWWwPVFNS0jB,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,36,Trash Magic,For K,6o6xZuVqCug1Yb1OihzXvV,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,37,Igual Que Un Ángel (with Peso Pluma),"Kali Uchis, Peso Pluma",6XaJfhwof7qIgbbXO5tIQI,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,38,The Other Woman,Lana Del Rey,1KuVEZR4xuQVNr1KkanAV4,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,39,Pretty When You Cry,Lana Del Rey,6PnluwP0fjGnpIBsqTdUTq,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,40,Training Wheels,Melanie Martinez,3EGW6TGGbdk6Ys1Y3HU3lj,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,41,No Lie,"Sean Paul, Dua Lipa",48QmG1dfvMuYLxMPt7KSRA,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,42,Stereo Love - Original,"Edward Maya, Vika Jigulina",4rCDfKjSS4KZk6hMB9epXh,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,43,Cool for the Summer,Demi Lovato,3uwnnTQcHM1rDqSfA4gQNz,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,44,Girls Just Wanna Have Some,Chromatics,1WM80A5a4xDtlndjqjZQIv,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,45,In This Darkness,Clara La San,0bmVH05tjN9jVh3kB1TfpR,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,46,Ivonny Bonita,KAROL G,6Sv0CzVqzydd7NYQgAG70c,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,47,See You Again (feat. Kali Uchis),"Tyler, The Creator, Kali Uchis",7KA4W4McWYRpgf0fWsJZWB,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,48,Like a Tattoo,Sade,4PEGwWH4tL6H7dGl4uVSPg,NA,spotify,2026-12-12,FALSE,💌
+G05-P15,49,So High,Doja Cat,2qyhy9ndo8tTGMzXeHTisR,NA,spotify,2026-12-12,TRUE,💌
+G05-P15,50,Cinnamon Girl,Lana Del Rey,2mdEsXPu8ZmkHRRtAdC09e,NA,spotify,2026-12-12,FALSE,💌
+G05-P16,1,EXCXSXS,Feid,0GbrwlmnRMJOQ5bRV9QcZa,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,2,DOS AMORES,Blessd,6z1UGddamN8bfO2IBiUz3m,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,3,SORNERO,Blessd,0SEULBjjfkZEJUBF8Jxnou,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,4,MENTE POSITIVA,Blessd,6POH0NhVTdruOFsTyS3PeA,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,5,BARRIO ANTIOQUIA 2,"Blessd, Ovy On The Drums",1kdrgYdj7msXhRLqvq6PXv,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,6,BIZCOCHO,"CARABIN3, SVNTI",38JH6euiEfvwWDOfhNWWyE,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,7,"Me, Myself And My Money",Arcángel,7FSbWnG1XYvpmFGuAvRlSt,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,8,XNTXS,Feid,24lBVR15wE6fcl7vN5pec1,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,9,La Mamá de Dora,"GeezyDee, Bravvs",33TYe1fkcybaqnIV0fKlPh,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,10,Yo soy el Nene,TURY,3jrW3D72wAwW6MfBuIzT8l,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,11,Intro,"TURY, Flame 火炎",6iBcqZtv2MvOP5XW4cie7C,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,12,DMX,"GeezyDee, The Colombians",0DeNQiQ0LKe2FvCZxNXBpD,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,13,RECREO,Feid,17XTgUSGvlZzavJnXOmgvN,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,14,ALO (feat. Tutu),"Blessd, Juhn, Fronti, TURY, Tutu",66grJSnNQplFGXEpV5CKKK,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,15,El Klavo,"Jombriel, Kris R., Jøtta",7bQ07mj6miFKG7VSBCi7ZE,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,16,Keta Humana,"GeezyDee, Flame 火炎, Rj Music",31cIi8pLJfgiYrUKpP1chz,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,17,MERO TOTE,"Blessd, De La Rose, Los Money Makers",26wRv00loYD9urTl85LFbI,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,18,RAIN IV,Trueno,6Gapf96kAOYRbY1NyowCUc,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,19,FAUSTINO (feat. Young Fatty y Prodmonja),"CARABIN3, Blessd, GeezyDee, TURY, Prodmonja, Young Fatty",6oQVLDlHS7z4eaBeBRzIcT,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,20,BIG DREAMS,Ryan Castro,0lofp2pprR6DQuU1mrlZoj,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,21,VELOCIDAD CRUCERO,Feid,7bLJA1PblcBfTU6aqB1Gct,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,22,EL CUARTO DE FERXXO,Feid,1WBwck9KqWfe6mr2j06UEM,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,23,OBSESIÓN,"CARABIN3, SVNTI",51gHespniVcCRDbGwtm5rf,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,24,FERXXO 151,"Feid, ICON",2Cl4HCBmPddQNZEncdoXp0,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,25,VOL 2,Feid,1TNSlRzSRjDeMJQQ2KzBQ4,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,26,Griselda,"GeezyDee, Fronti, Prodmonja, Bravvs",3fzvYTofpMbOVEv7EC0gZX,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,27,Round 40,Alcolirykoz,6qLRoIRGqNoAU7HFyY4vuD,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,28,"Que Quieres De Mi Remix (feat. Nengo Flow,Nova Y Jory,J Alvarez,Farruko)","Gotay ""El Autentiko"", Nengo Flow,Nova Y Jory,J Alvarez,Farruko",3NUAnPminbwPZICFpMDoNF,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,29,Una A La Vez,"J Balvin, Ryan Castro",6MakvfCAr1VvnivfWl5FTg,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,30,4 Life,Kris R.,3T2dGGsL9eEZofkoih3YpP,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P16,31,MARGARITA,"CARABIN3, Los Money Makers",2HYmFoWziXKqDnL0lPdPi9,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,32,50 MIL PIEX,"Feid, Granuja",7gSrtsnkzmO9bbDcEN3nz0,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,33,MURIENDO POR TI,"CARABIN3, SVNTI",36GQfUcmu4UZ9axvbkVv1E,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,34,Paroliguelido,"GeezyDee, Kris R., Prodmonja",3ixbEjjNnL1DxGDaX2964K,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,35,ELLA,Blessd,2ICW3dFsmiZ3DVBXoVYPNw,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,36,Purple Rain,Y1EF,609mYrln4sQLdDbwF7u67O,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,37,De Lejitos - Remix,"Jay Wheeler, Omar Courtz",5dgREmLlxVJn6h8U0CofEo,NA,spotify,2026-12-12,TRUE,Golden 4
+G05-P16,38,PARADIXE,"Feid, El Americano 4KT, Pirlo",1SibbsD9N244CWhIL9FzjN,NA,spotify,2026-12-12,FALSE,Golden 4
+G05-P17,1,World Hold On (Children of the Sky) - Radio Edit,"Bob Sinclar, Steve Edwards",3HGwI9qwq5XqBDeZBV3zti,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,2,Show Me Love,Robin S,6kj0YLKrhDF8CU1Y5oJWlB,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,3,Move,"Adam Port, Stryv, Keinemusik, Orso, Malachiii",6NIJqFHB5cHAn064JCP7Li,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,4,Jamaican (Bam Bam),"HUGEL, SOLTO (FR)",7e4zDInS6tA2jwzphvs2Ay,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,5,Talk To You (ft. 54 Ultra),"ANOTR, 54 Ultra",0kl6Ozan3fuUdCl6TlB15v,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,6,You're in My System,TORYONTHEBEAT,0rCysXbWovjhNa4ZkSzPRl,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,7,Edge of Desire,"Jonas Blue, Malive",4A56h4B9xUuMMXoKuj18HT,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,8,World Hold On (Children Of The Sky) - FISHER Rework,"Bob Sinclar, FISHER, Steve Edwards",6kTwzV93qpcovlRPmBOXmn,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,9,Yamore,"MoBlack, Salif Keita, Benja (NL), Franc Fala, Cesária Evora",480j122Gpi252OIfy4SNzm,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,10,Sing It Back (feat. Naila),"Ash, Naila",7HbZPHPw54TMBBAfdkQ5rn,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,11,So Many Times,"Gadjo, Alexandra Prince",5pBcAiIOgK12dxBSpKjulg,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,12,Do You Mind - Remix,"Kyla, DJ Paleface, Crazy Cousinz",69UOKg0ctcOcYNfyH0BKt9,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,13,Life Is Real,Dj Johnny By,70Ou8rph9E3tqebWIhn8T9,NA,spotify,2026-12-12,TRUE,House 2026🏝️
+G05-P17,14,You (My Love),Enam,70y1bgHhAd611ykxyTacIy,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,15,Talk About It,Enam,6AIBHC8DNaCKfPUwWVn8hr,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,16,Free Your Mind,"Prospa, Cloonee, Sybil",6TWbY1dq8eYtFiMiGdBlOa,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,17,Take My Mind,"WizTheMc, bees & honey",7MO7kNaCWOpslpUH0uIsvi,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,18,It's Not Right But It's Okay,Mr. Belt & Wezol,5OFVzqSeFxGpvDGyHvVeLj,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,19,The Rapture Pt.III,"&ME, Black Coffee, Keinemusik",200DiJQhDi69nkGXOrrJgn,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,20,I Adore You (feat. Daecolm),"HUGEL, Topic, Arash, Daecolm",5nPbKG04fhLkIAjcPFaZq7,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,21,Sauti,"Francis Mercier, Faul & Wad, African Children's Choir",3wlEt7tgbcyowpdlcnCwfz,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,22,Too Much For Me - Extended,SELKER,2p3JmvQfQWVnKzuPblxHL0,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,23,Into'yam,"Lizwi, MaxHuck, Micky Miller",7iF2cN4gElJy7ZErnzG26p,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,24,Push The Feeling On - Mk Dub Revisited Edit,"Nightcrawlers, MK",1EWsVHU4FNAdtN4R8FETag,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,25,I Run,"HAVEN., Kaitlin Aragon",1WwQ714xuznu44tEnkem2g,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,26,Who do u?,"JACK MARLOW, Phantom Records",5oWfXmdrVX0AMwEdJ8iSBf,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,27,You Are In My System - Club Mix,"Kerri Chandler, Dennis Quin, Troy Denari",63IgbFgnPSWCQWzyH3ipAs,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,28,Respect - Club Vocal Remix,Adeva,57eDMHNimePLvxO1I30o9h,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,29,COULD BE WRONG,LOSTBOYJAY,5zuex7tbGFz0gSHlrMvQdu,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,30,Paradise,dentist,2kKMxha1iB9SSosC7S3AXF,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,31,Feelin' It,Linho,1qGCj7V2xzwgvY6AITvxul,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,32,Love Story (vs Finally) - Tim Deluxe Radio Mix,"Layo & Bushwacka!, Bushwacka!, Tim Deluxe",5uiSORQVySTbbtuuJETfre,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,33,Feel What You Want (2020 Remaster) - Our Tribe Vocal Mix,"Kristine W, Our Tribe",0qaLvkeb8ZLN7CB1ReQ6Oi,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,34,Positions,"Stryv, Malachiii, Adam Port",3nnStd7PMGgrN0tfmdhv3j,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,35,Verano En NY,Toman,7DxrTNmUprBMQ0RV45xreb,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,36,Tell Me What You Want,"Oden & Fatzo, Poppy Baskcomb",7pPMx57fvpINMYGE0eZFhp,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,37,Homeless,Mr. Belt & Wezol,6waIROrW41DqlgD1Kh5TqO,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,38,Move Your Body,"Marshall Jefferson, Solardo",3OrcEhLzxv1YX597jGjEI7,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,39,Got Me Burnin,"Zara Muzzic, Bassline Club Vibes",37TpNmjXE0KHnGcr4ttSAT,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,40,Lady Love,"Oden & Fatzo, Camden Cox",4YvoBTTCWFCus0R5pFPN9S,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,41,Music Is The Answer (Dancin' & Prancin'),"Danny Tenaglia, Celeda",0scnE7Y7YLjKyEfCmDXvSZ,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,42,Ubuhle (feat. Bukeka),"Whitney Mkok, Bukeka",63xAXgMQNh3RSG1wV1VS51,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,43,promise,Dualshock,2pYWr0b4QuIjhJ0QRcO9qb,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,44,Missing - Todd Terry Club Mix,"Everything But The Girl, Todd Terry",12JS8jXv0pcLAke3nIyejB,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,45,Needed You,Miró Evander,6fddgUwVKrgmRwYZSK3aJt,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,46,Mwaki,"Zerb, Sofiya Nzau",0fSF20mjZZZfFONwvUe9v6,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,47,A Fire Inside Of Me,Lucas Dekker,3N5JcXOMWU0J1lZcJrAVms,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,48,Say Goodbye,"LOSTBOYJAY, Billy Raffoul",7A9SOlqezemVGXe30zi7f4,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,49,Young World,"A.D.O.R., Smokey Bubblin' B",6TJB8afxUyE6AXdWtmhPng,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P17,50,You Are In My System - Club Mix,"Kerri Chandler, Dennis Quin, Troy Denari",63IgbFgnPSWCQWzyH3ipAs,NA,spotify,2026-12-12,FALSE,House 2026🏝️
+G05-P18,1,Tints (feat. Kendrick Lamar),"Anderson .Paak, Kendrick Lamar",7c3SbTuufigBWURcICnAWy,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,2,Lockdown,Anderson .Paak,5oZps6mYqU5s7A4WjUZggJ,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,3,Leave The Door Open,"Bruno Mars, Anderson .Paak, Silk Sonic",7MAibcTli4IisCtbHKrGMh,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,4,Don't Mind If I Do,Mac Miller,5p2wzL0TEegwXc2v3vFbnb,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,5,Nikes On My Feet,Mac Miller,29GefKRTSVW3ag4Xegm8jP,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,6,Come Down,Anderson .Paak,276zciJ7Fg7Jk6Ta6QuLkp,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,7,Small Worlds,Mac Miller,4gT3mNJA8lnlkYFqGZ8IA2,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,8,I Believed It (feat. Mac Miller),"dvsn, Ty Dolla $ign, Mac Miller",6oIahjoSHQ3GQJg0hrLdzY,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,9,"Snow Tha Product: Bzrp Music Sessions, Vol. 39","Bizarrap, Snow Tha Product",3ke6it1vTmHtz2ApcIVUz5,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,10,"Eladio Carrion: Bzrp Music Sessions, Vol. 40/66","Bizarrap, Eladio Carrion",1VauUM5CBX7nkLcgafQL2B,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,11,"Nicky Jam: Bzrp Music Sessions, Vol. 41/66","Bizarrap, Nicky Jam",03LfOYi0icz4souspZVVhq,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,12,P FKN R,"Bad Bunny, Kendo Kaponi, Arcángel",0fgsKar6uBO08vzHXkTjWi,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,13,SORRY PAPI,"Bad Bunny, ABRA",5jZ32WOU7sqzDYbzINwMUk,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,14,120,Bad Bunny,3KJ3opyV29269SXkPrc19l,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,15,LA DROGA,Bad Bunny,67ACYA3UI6QMNtHX6b34wX,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,16,BOOKER T,Bad Bunny,26w9NTiE9NGjW1ZvIOd1So,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,17,YO VISTO ASÍ,Bad Bunny,5fROvzNghPid8mbKNDYvpJ,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,18,DÁKITI,"Bad Bunny, JHAYCO",4MzXwWMhyBbmu6hOcLVD49,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,19,Surf,Mac Miller,1kwnxJNVl7cwcU98RvMBaR,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,20,Stay,Mac Miller,4brX8MJs5hxErgq48f9REO,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,21,What's the Use?,Mac Miller,2dgrYdgguVZKeCsrVb9XEs,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,22,Self Care,Mac Miller,5bJ1DrEM4hNCafcDd1oxHx,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,23,Back Pocket,Vulfpeck,1DrlLvlYd1FIjNavRm6NdX,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,24,Dean Town,Vulfpeck,1oOD1pV43cV9sHg97aBdLs,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,25,Dang! (feat. Anderson .Paak),"Mac Miller, Anderson .Paak",5iUQMwxUPdJBFeGkePtM66,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,26,Blue World,Mac Miller,2hwOoMtWPtTSSn6WHV7Vp5,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,27,Weekend (feat. Miguel),"Mac Miller, Miguel",6GnhWMhgJb7uyiiPEiEkDA,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,28,"I'll Go Crazy - Live At The Apollo Theater, 1962",James Brown,3w9byMNr3Eg8jsk8C5ahPM,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,29,Kool Aid & Frozen Pizza,Mac Miller,2TyjVO7KBdGHBvQxAnFFsa,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,30,The Question,"Mac Miller, Lil Wayne",6ABAUBmOyfPtAUU0IpEKJf,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,31,Ladders,Mac Miller,39NDBdU5Xkm5pCFGa5kZtI,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,32,Brand Name,Mac Miller,6ulzLZnp6Y2TVLh1inckeJ,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,33,Soulmate,Mac Miller,2puHJmjL4jvO19aEA7kzcb,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,34,Woods,Mac Miller,3Qa944OTMZkg8DHjET8JQv,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,35,Jordan,Ryan Castro,2rDZhKnPaPG054ExZ6nXUS,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,36,Do Not Disturb,Drake,2KvHC9z14GSl4YpkNMX384,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,37,No Long Talk,"Drake, Giggs",6CfrYuD3YRDYdYvH9jNtXY,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,38,Passionfruit,Drake,5mCPDVBb16L4XQwDdbRUpz,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,39,Sangre en el Pool Party,"Crudo Means Raw, Juan Gabriel Quintero Tanga",24BJCI6jcMSPeJ772B3sr6,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,40,No Te Preocupes por Mí,"Crudo Means Raw, Lianna, Manas, Vic Deal",6GKo0fNYSzKCkdKtJxaV8F,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,41,Horas Extras,"Crudo Means Raw, DJ Dmoe",5oFX4zn4CIDN0l2RCVuObT,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,42,A Mí,Rels B,7MmrcXVA7A5zZ2CbDuGHNa,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,43,"Everyday (feat. Rod Stewart, Miguel & Mark Ronson)","A$AP Rocky, Rod Stewart, Miguel, Mark Ronson",2N3U8uTYhjX2KwGT0pf5x0,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,44,See You Again (feat. Kali Uchis),"Tyler, The Creator, Kali Uchis",7KA4W4McWYRpgf0fWsJZWB,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,45,Life Is Good (feat. Drake),"Future, Drake",5yY9lUy8nbvjM1Uyo1Uqoc,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,46,Machu Picchu,The Strokes,6mVD1SfTvlFAPVi7txFL5H,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,47,Reflujo,"Alcolirykoz, Estee Nack",56uh5rHySaH3vf3jvr0dgL,NA,spotify,2026-12-12,FALSE,All time
+G05-P18,48,Normal,Alcolirykoz,4cw8AKmO7y8hAysNMLan4I,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,49,Aranjuez,Alcolirykoz,6lJNdg9MAxvyvcGQU4mg4L,NA,spotify,2026-12-12,TRUE,All time
+G05-P18,50,Sancocho en Leña,Alcolirykoz,1Z85Y8DVbysMc853oocVt8,NA,spotify,2026-12-12,TRUE,All time
+G05-P19,1,Ambitionz Az A Ridah,2Pac,3ssX20QT5c3nA9wk78V1LQ,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,2,No More Pain,2Pac,7dJiDDo32YBDppIe3ZwiNP,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,3,All Eyez On Me,2Pac,2xTft6GEZeTyWNpdX94rkf,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,4,Halftime,Nas,2PRsh2LNPxoxC9OnErnelg,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,5,Who Shot Ya? - 2005 Remaster,The Notorious B.I.G.,2KFg8kjYy0rYjWsXGhEQHN,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,6,Alwayz Into Somethin',N.W.A.,7x9hPUtk2PNUcSwPbMWQP5,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,7,How I Could Just Kill a Man,Cypress Hill,6WceXj9vvlxVyRCkDXt4nI,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,8,Get Low,"Lil Jon & The East Side Boyz, Ying Yang Twins",0r2Bul2NuCViraT2zX1l5j,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,9,Fuck Tha Police,N.W.A.,5n8Aro6j1bEGIy7Tpo7FV7,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,10,Big Poppa - 2005 Remaster,The Notorious B.I.G.,2g8HN35AnVGIk7B8yMucww,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,11,Real Muthaphuckkin' G's,Eazy-E,53BZ6XygAoubR5DU5w38Vq,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,12,It Was A Good Day,Ice Cube,2qOm7ukLyHUXWyR4ZWLwxA,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,13,Only God Can Judge Me,2Pac,13XHuE00ElL5thSxkaEXxK,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,14,Gin And Juice (feat. Dat Nigga Daz),"Snoop Dogg, Daz Dillinger",0WKYRFtH6KKbaNWjsxqm70,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,15,N.Y. State of Mind,Nas,5zwz05jkQVT68CjUpPwFZe,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,16,C.R.E.A.M. (Cash Rules Everything Around Me),Wu-Tang Clan,119c93MHjrDLJTApCVGpvx,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,17,Still D.R.E.,"Dr. Dre, Snoop Dogg",3UOuBNEin5peSRqdzvlnWM,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,18,Hood Took Me Under,Compton's Most Wanted,6QJOEIPT8g3fjdFxibpy2F,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,19,Straight Outta Compton,N.W.A.,6KIKRz9eSTXdNsGUnomdtW,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,20,Express Yourself - Remix,N.W.A.,6NLLIPKjqFRnbCorRNTEHe,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,21,Boyz-N-The-Hood - Remix,"Eazy-E, Ice Cube, DJ Yella",3JdyhQORbJkCWT8xfLd8gD,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,22,In Da Club,50 Cent,7iL6o9tox1zgHpKUfh9vuC,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,23,Without Me,Eminem,7lQ8MOhq6IN2w8EYcFNSUk,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,24,The Real Slim Shady,Eminem,3yfqSUWxFvZELEM4PmlwIR,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,25,Nuthin But A G'Thang,Snoop Dogg,62d33ZVLAxgmlZnofs7Ang,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,26,Who Am I (What's My Name)?,Snoop Dogg,5XhkV07Vou38wnrzwURUOC,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,27,California Love,2Pac,1ZWK0thvbKgdQ6tnCPwlco,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,28,Eazy-er Said Than Dunn,"Eazy-E, Dr. Dre",5jG3djnKEjdcJwidjYWtxL,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,29,Gangsta Gangsta,N.W.A.,1pOIpxfrQ8AszXZdKR3aH3,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,30,Can't C Me,2Pac,09EwNbGvUyu7BDEYG0cJro,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,31,Forgot About Dre,"Dr. Dre, Eminem",0D8Npw3PzW1srmITkELL3s,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,32,Insane in the Brain,Cypress Hill,1oTHteQbmJw15rPxPVXUTv,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,33,Twinz (Deep Cover 98) (feat. Fat Joe),"Big Pun, Fat Joe",0B8drtTSp68pZdkmVrG9ZA,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,34,Check Yo Self - Remix,"Ice Cube, Das EFX",3NGT0Td7H4Is1qrlDQJxma,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,35,Everyday Struggle - 2005 Remaster,The Notorious B.I.G.,3bOvAqhaZNSWpGVIvHEx8B,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,36,Deep Cover,"Dr. Dre, Snoop Dogg",5jjAUXUCyOP6Ra0whgpwf4,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,37,Thug 4 Life,2Pac,4i0bvKEhJI5MUCD0dGjIV1,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,38,It Takes Scoop (feat. DJ Kool),"Fatman Scoop, DJ Kool",5squisXK9YaSpewBzGCBqR,NA,spotify,2026-12-12,FALSE,ALL COASTS
+G05-P19,39,Eye Contact,Ocean Wisdom,458KS6aAwRHFUPpkQ4JE1k,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,40,What's The Difference,"Dr. Dre, Eminem, Xzibit",1SWVDBtw6h3tm9OehOkDhv,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,41,Let's Get High,"Dr. Dre, Hittman, Ms. Roq, Kurupt",0EZMXJMWf0tLKRWwCiA6Sx,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,42,HUMBLE.,Kendrick Lamar,7KXjTSCq5nL1LoYtL7XAwS,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,43,I Ain't Mad At Cha,2Pac,0ZDcLapel9chZ15ZNuOdD4,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,44,8 Ball - Remix,N.W.A.,1i0kVfX5LdEdo52St39QM0,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,45,Old School,2Pac,4GGbJ60q5HIN8wKOp9Xabz,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,46,Life,Ocean Wisdom,0xd3tbGBJTZaARszRrflFR,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,47,Righteous,"Ocean Wisdom, Rodney P, Roots Manuva",0rId54pPe7UIc3QWLODDI5,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,48,Many Men (Wish Death),50 Cent,5STdMlrBf6pqWiNE7WqxSi,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P19,49,It's Funky Enough - Remastered Single,The D.O.C.,63LiOsvf1w1DSbmjbxjh4b,NA,spotify,2026-12-12,FALSE,ALL COASTS
+G05-P19,50,Killing Me Softly With His Song,"Fugees, Ms. Lauryn Hill",0Q0IVlqMV64kNLlwjPj0Hl,NA,spotify,2026-12-12,TRUE,ALL COASTS
+G05-P20,1,POR DEPORTE (INTRO),Blessd,3TVj2BMkPJHCUTj8CvHkEk,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,2,NO MIENTE,Blessd,1eYRlj2QoyOvIg01v14gpU,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,3,YOGURCITO,Blessd,6rZno3nqeT7hv2PnSWRuYS,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,4,Gangsters En La Disco,"Pirlo, Ovi, Blessd",7Iai1m3Y4ZQBPaj1cwpSzy,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,5,Barrio Antioquia,Blessd,6oPzWRP2VSZf8EMq5WeL03,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,6,DIFERENTE,"Blessd, Nicki Nicole, The Rudeboyz",0zjlDOMaan6IH87OFaosuZ,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,7,Call Me,"Maluma, Blessd",0VaOGXNtoYUf1vAXM0X9ST,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,8,PAPACITO,Blessd,4dmK2mmHgCcQZ3EWQopoKz,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,9,Oe Bebé,"Blessd, Maluma",57pj5sOWSCAqZm088LMcE4,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,10,1 of 1,"Maluma, Blessd",0S1qhPO7vac9xRzGnDPTrr,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,11,Sisas Nada (feat. Hades66),"Maluma, Blessd, Hades66",5nhCWPCsVXj0uyfSgeTEpk,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,12,SI SABE FERXXO,"Blessd, Feid",7chTH3GBjjAyagf0SPCZDL,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,13,MAGIA,Blessd,45oMyfpfU6b6rJO8UKkCkG,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,14,SOMOS NOSOTROS,"Blessd, Pirlo, The Prodigiez",2vJj4sl36nHucVdVvLjzWR,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,15,One Love,"Gera MX, Blessd",2SfnV0AOAn3e5id2Yg5qJz,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,16,Las Piponas,Kris R.,1gBU7XbCbg4DpuJBAgmKAI,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,17,GRACIAS DIOS MIO,"Krist on the Beat, KEVIN ROLDAN, Kris R.",4GhjquyN3AQBfrYoedjLkJ,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,18,Q´Hubo Bebé,Ryan Castro,2TPWn36SvcFXT2lEfEvm0p,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,19,Adicto (with Anuel AA & Ozuna),"Tainy, Anuel AA, Ozuna",3jbT1Y5MoPwEIpZndDDwVq,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,20,Flow Violento - Remix,"Plex, Ruven",66j4P6CdkPZQW5q0Lv3Vn8,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,21,Corazón Roto - Remix,"Brray, JHAYCO, Ryan Castro",6k5wiT5l9DK8iZmhvEvoqo,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,22,Leyenda,Anuel AA,3BIOxohEjTEcRRg0VVlNI6,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,23,Fumando,"Blessd, Ryan Castro",7J02hWxvWMi026FUPXU4nq,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,24,CONDENADO AL EXITO II,Blessd,4RbCdwPPk5XUpTrxAvntGM,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,25,LHNA (with Anuel AA),"RobGz, Anuel AA",4n050GO5qafy6WP3aDcnDr,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,26,GATA G,Ryan Castro,7dtyJATeoXV8ACw4fdeTcx,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,27,Ziploc (Blessd Version),"Blessd, Pirlo",3JYw9n3rJTVQryVz1rwlH4,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,28,Mi Estilo de Vida,"Ñejo, Kenai",2MhKOKFYuQdBbtWqKEhCqy,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,29,Las Piponas - Remix,"Kris R., Blessd",281YJmnThveWjsWVic9Ym6,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,30,Extendo,"Anonimus, Pirlo",26VXNBSSJTBkCKifcAbq7n,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,31,Mi Novio Tiene Novia - W Sound 02,"W Sound, Valka, Ovy On The Drums",3tl2XUAf62E3wes6ksknHb,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,32,Bendecido,Young Fatty,24W57lgBvSwnn9k1QI4LMb,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,33,Habits (Stay High),Tove Lo,18AJRdgUoO9EYn11N7xzaT,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,34,1000MPH (feat. Pirlo),"Juliito, Pirlo, The Essence",4bOkDLOVwpmUeRhTvrKU6s,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,35,"ACEITE DE COCO (feat. Ryan Castro, De La Ghetto, Darell, Sahir, Hades66, Kris R.)","Blessd, Ryan Castro, De La Ghetto, Darell, Sahir, Hades66, Kris R.",0hzO3OqNIPCwRKxvwBdtjS,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,36,SISAS NADA (feat. Kris R.) - Remix,"TURY, Ryan Castro, Blessd, Kris R.",7jkNUCqYvmgWe8JxhE6C98,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,37,CRUZ,"Trueno, Feid",3otX8OlB0CEWndnbej4OAI,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,38,ENVIGADO,"Ryan Castro, Blessd, Zion",7rzzvtKLYsspPF8aUBghlF,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,39,SORRY 4 THAT MUCH,Feid,63pLfjK6FvcYJYMGwtHjd6,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,40,Doblexxó,"J Balvin, Feid",1yqagVoTcE3zoGenQTbWI2,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,41,Ultra Complicado (feat. Sebas) - Remix,"Kenny Die, Blessd, Kris R., BEATS PER MINUTES, Sebas",569xAmXCkpM3IsEOiG4hWe,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,42,WYA REMIX BLACK AND YELLOW (feat. Pirlo),"J Abdiel, Anuel AA, Blessd, iZaak, Pirlo",0W2pF7zyj9dwZVK1RoUyjh,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,43,SORNERO,"J Balvin, Kris R.",1kKhy7DEPN4fUj8OPIJrOk,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,44,Fulana,"El Alfa, Pirlo, Chael Produciendo, Luis Brown",3RVzEtGFapDuLY3iS6cvWf,NA,spotify,2026-12-12,FALSE,Mood
+G05-P20,45,La Salsa,"El Clooy, COQE",696HCNMv6YK7K5Gtl3504C,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,46,Tragos Fuertes,"YSY A, Obie Wanshot",4ffqSTFwPUdDLLfLa8OuC6,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,47,URUS BLUE,"Blessd, Los Money Makers, Prodmonja",3du1YaSmo6bYuQ95Wgt6iS,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,48,CONDENADO AL EXITO III,Blessd,5cdKA7XiFwInMBzGXKNlOq,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,49,MAS QUE AMIGOS,"Blessd, Hades66, Blackinny, Young Fatty",7FShXQYb7oLVenr7IeM3CL,NA,spotify,2026-12-12,TRUE,Mood
+G05-P20,50,BALCONCITO,"Blessd, Brytiago, Dei V, Noriel",6HbaD9KDvqbxs8N31yoIL8,NA,spotify,2026-12-12,TRUE,Mood
+G05-P21,1,DATA//TRANSFER,Star Trash,1BijhSLVcjwPwFaRDz0wQa,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,2,//obsession//,Blksmiith,7gX1BZnSbtv0nhkKEJ1mYZ,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,3,Mr. Kill Myself,Sewerslvt,3KBsdO1rkM9O0QASfvoA38,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,4,E t h e r e a l,TOKYOPILL,1RGYjwj7R7CYwNePNZfkgW,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,5,1UZ-FE,Blksmiith,7tjRih8PIQ0p8QFvAQfaMS,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,6,End of TOKYO,TOKYOPILL,2VJwmnYK4KXz0DnFcoirsk,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,7,FINAL FANTASY,black balloons,2219puT2YzNNVEQ784V2jt,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,8,EMERALD HANDS,black balloons,1JOpIfph9hQvSd3zjz9eXt,NA,spotify,2026-12-12,TRUE,sixsiete
+G05-P21,9,DATABEAST,TOKYOPILL,5Stzu5CkVkE9p5XJB7Y8AV,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,10,Dreamer,Goreshit,2vyg0NSfDNLtEzaT1u2X1z,NA,spotify,2026-12-12,TRUE,sixsiete
+G05-P21,11,Level Select,Pizza Hotline,3ophxXsETrNARzdoWRVAtO,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,12,save file 2,"optic core, shamana",7plKET5VQokxtzitqTHgU6,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,13,Drifter,TOKYOPILL,4QhbUc4YYzm4L01H2SDfFq,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,14,mirror/uoıxǝןɟǝɹ,Xxtarlit⚸,3ep98nAg0CHr0h0A2J90RH,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,15,do you wish to continue,Blksmiith,4exaEpSetoWsCMG4yrschh,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,16,Agoraphobia,strxwberrymilk,4esn0nWYmwhah1JTF8WQf0,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,17,EARTHBOUND,black balloons,0YX9BYXNtckbuRZjSStcxk,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,18,Final wish,ooxygen,3wpu8V89slNWB4C2s8JFeD,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,19,CODE,Nedaj,1ige2Xuzh6Kxv097VGhixQ,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,20,Jpeg,Nedaj,1jHNleioz2TLmuohBEhK6M,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,21,Knife Emoji,TOKYOPILL,0QSpnBoCVRE0kx3lJXKKEZ,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,22,blooming,snafu,5qzGqhLV6fHbXpSdqqal6w,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,23,Break This The Breaking Point 2,"Vertigoaway, Schizoscriptures",2sacoYfUDhpZrwRWv4ydKl,NA,spotify,2026-12-12,TRUE,sixsiete
+G05-P21,24,exactly nothing,Rory in early 20s,0m6XaR2bZiQwgqTCN8nZcA,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,25,Triangles,TOKYOPILL,5b4tC4KxbtMGLFI1louazN,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,26,BLOOD X,SAGEISKAMI,1sSGij1lJnIFyCKrTmys32,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,27,143 ways to lose urself,usedcvnt,0WVwOSGn9J8Ccq5wuBDLmJ,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,28,Is your online persona an untamed unfiltered version of yourself?,Pisca,4SAz5rfi1ELWWE8VHvzTFQ,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,29,Fuji,Nedaj,3sceNZTdQ1CSlSULPbGlV2,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,30,B r e a t h e .,TOKYOPILL,6FL2SLIJlMWMNnZeLAnOca,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,31,Virtual Tears,TOKYOPILL,4lD3hw8GR0MGu7T044T9dv,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,32,ANGEL TEARS,"Ftlframe, dissectedRen",7kU3XPZ8u4XPGgnKHZJIOT,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,33,decomposition,aak3,6Afo1JyEKOBlf4h2pvG40s,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,34,Amethyst Sex Magick,Windowshopping,5bqKrusPGg2w49CU65RtjM,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,35,Newlove,Sewerslvt,0UgZzjzZjtckVxxDmAwLSX,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,36,'BIMMER',Passing Currents,46NbAamUC9bSoZVSBYqaSF,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,37,Fantazumu,Xxtarlit⚸,0ffTHx1iA6r5BAJ9YFStb9,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,38,My Final Wish,Eden FM,6jkPeg4fcd6EsTYxiUiXIt,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,39,Buffalo,Jeron Braxton,1PEYdl81C9ulKM0p7apKmd,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,40,"sorry mom, i'm making breakcore xd",usedcvnt,6YG7Ng4S8HYMK5gOyTZkwG,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,41,let me be your fantasy,Ангелочек,724YXsi6Mv2viLG9urAlVx,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,42,Blacklight,Sewerslvt,0IqQwrSZ4JBsq53vquamOj,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,43,Ruined Snowy Day,Sewerslvt,3HPT3NwrQYe82z424hJDFI,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,44,Acid 3D,TOKYOPILL,20nX0Bp6pFHKEwFnXUPh5e,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,45,Antidepressant,Sewerslvt,5kN8dM6FQvvU7sKdtGMaKk,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,46,EVOLUTION.IO,Blksmiith,7KMcXDkKESKlBeTwz2eAQj,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,47,edge,mikura,6yWBQcUV64FIt2bb69ajia,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,48,"Satellite from days of old, lead me to your access code",Blksmiith,6EzsxLjtrmpe9WsapwDGxE,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,49,REMEMBER?,kaystrueno,2RNuAPPiCnssVL9zdfbmmU,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P21,50,death exists?,Rory in early 20s,0WSAohz1Ifw8Vd0oIyWoW8,NA,spotify,2026-12-12,FALSE,sixsiete
+G05-P22,1,Todo Lo Bueno Tarda,Alcolirykoz,5HNjGi0qYXvZgksCYRVXAH,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,2,El Tour de Sing Sing,"Alcolirykoz, ToteKing",032ugejyMgoGsjAQL3hlT7,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,3,Piñata en el 301,Alcolirykoz,5l5M93JyV53A3SBGW2LgBd,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,4,Bajos y Tintos,"Zof Ziro, ZetaZeta, Al Baro",4psFgLYvh89S5Pwf51rJJ1,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,5,Ojos de Diablo,"Zof Ziro, ZetaZeta",3gBcBIHTSd3nab5w53U45C,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,6,Tom Solle,"Zof Ziro, ZetaZeta",4unweqZOxyTOe6tAMXJnVl,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,7,Tráteme Suave - Bonus Track,"Zof Ziro, ZetaZeta",0yGZVRYxs8lSaCdqRJ89aK,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,8,Fatality,"Zof Ziro, ZetaZeta",0fsOcHuAP1iMjuIhnVySFR,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,9,Sigo en el Baile,"Zof Ziro, ZetaZeta, Manas, Rapiphero",2K0DKyN7UfkPMyfFy35sUa,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,10,Síndrome de Estocolmo,"Zof Ziro, ZetaZeta, Gambeta",2V950UiyusYUszlue9YVCN,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,11,Círculo Vicioso,Granuja,2GNco2zPVEdgkC85SESXl3,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,12,De Pe a Pa,Granuja,77ozYKcoGc9Cc6M9wRZH9d,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,13,Quién Pidió Pollo,"Granuja, Doble Porcion",3eg52bwJ7r5Ma9ZmLOGAts,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,14,Manzanas a la Vuelta,"Doble Porcion, Métricas Frías, Mañas Ru-Fino",6ftKMyAGb8hF4zeTr1f3df,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,15,Tren a Vapor,"Doble Porcion, Métricas Frías, Mañas Ru-Fino",2TrVroFlr4TDSPtWZIwWEY,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,16,Roca N' Ron,"Doble Porcion, Métricas Frías, Mañas Ru-Fino",17tWQcqeNO4Hh0RF9gJcvO,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,17,Par de Pepas,"Doble Porcion, Métricas Frías, Mañas Ru-Fino",2wJRW2qycZn54r5VVecJct,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,18,$. A. N. T. E. R. Í. A.,"Doble Porcion, Métricas Frías, Mañas Ru-Fino, Zof Ziro",04ILYls20Qdxl8VGAQKdAF,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,19,Magia Negra,"Doble Porcion, Métricas Frías, Mañas Ru-Fino",2xdI4c1ilkfOVA4IYWj9hy,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,20,Ak 47,"Granuja, Rapiphero",6Blzg85YWi5ndKO7hO1LK5,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,21,Punto Rojo,"Granuja, Mañas Ru-Fino",4fWklIPH97s1BvwSgGqVvr,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,22,Mango Biche,Granuja,3B8IfiiY6eWZBXOCcQcz92,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,23,Benny Blanco,Crudo Means Raw,50HzPVnyfkXkS6r3cxN99M,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,24,Desvaneciendo,Crudo Means Raw,0oDyFf7JBMhOtjRPOMLLyR,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,25,Hubiera,Crudo Means Raw,2CSINUEVYc3nMqk89Ns56W,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,26,Horas Extras,"Crudo Means Raw, DJ Dmoe",5oFX4zn4CIDN0l2RCVuObT,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,27,Sangre en el Pool Party,"Crudo Means Raw, Juan Gabriel Quintero Tanga",24BJCI6jcMSPeJ772B3sr6,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,28,No Te Preocupes por Mí,"Crudo Means Raw, Lianna, Manas, Vic Deal",6GKo0fNYSzKCkdKtJxaV8F,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,29,6 30,"Métricas Frías, Doble Porcion",5VerYcwtt2Xqug4JXF5wKr,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,30,Dando Saltos,"Métricas Frías, Doble Porcion",5vGSJRUnhGvQoxEBtn6vez,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,31,Antes del Meridiano,Alcolirykoz,5QYcxiGQ9oeUEvBrVIMhXF,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,32,Centro de Acopio,"Anyone/Cualkiera, Rapiphero",3QAYaiuSNHLz58pGebDCUs,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,33,La Ley del Bandido,"ZetaZeta, Granuja",6LCIkpGrZXrTKJJNy14GKV,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,34,Saturnalia,"Buhodermia 夜, Noritsu",7B4lLM73trk9JUuJKudxPw,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,35,Por Si Acaso,El Jose,4rLxg2IjAt5NPnZMRbjSfm,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,36,Nameless,Almost Blue,7v00b8rwAuERETyI4NeGrP,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,37,Quién Es Quién,"La Gra$a, Granuja, Crudo Means Raw, Zof Ziro, Doble Porción, Métricas Frías, Mañas Ru-Fino",0Jxs9y1ehpVqrE7YrQmXJn,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,38,Wild In Saint Antoine,"Gordo Sarkasmus, ZetaZeta, Granuja, Moebiuz, N. Hardem, Mañas, Error 999",0GK06YlGqg7NcytdQXZiQQ,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,39,Tertulia,"Gordo Sarkasmus, ZetaZeta, Granuja, Moebiuz, Mañas",4HxXiHCimavASRAzo3YOJf,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,40,Es Soez,"Gordo Sarkasmus, ZetaZeta, Granuja, Moebiuz",1Kps7Hgm72fk2jbZ44nn8F,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,41,Ateo,Granuja,6exIUuLIkxbChmk73bMBJ4,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,42,Boogaloo A.K.A. Tarantula,Kase.O,4wFASs8o9DQlnGXlK6Hgxw,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,43,L.Q.M.E,N. Hardem,79MV5abwiCZqbJKMd0zZUC,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,44,The Look Of Love,"Sr Pablo, AvenREC",65kBozpV0xk8bAcWkv6f2P,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,45,K.E.P.L.E.R.,Buhodermia 夜,1G9fE0vUfooa36KndHBrDF,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,46,Javat y Kamel 2011,Kase.O,0PVV3eRcBaQsXJaR0uy446,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,47,Cerbero,Noiseferatu,1LhYGVmrwCzCZwKbidvXI2,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,48,Sideral,Noiseferatu,43OSqeBEQbwF2NYlsu8Kxu,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P22,49,Noiseferatu,Rapiphero Noiseferatu,6zgUmb0a6ZbsShn5QZYuoG,NA,spotify,2026-12-12,FALSE,Travel Trough the Valle de Aburrá
+G05-P22,50,Papele$,Noiseferatu,6o9dCpE8SjfkrWHLLIVVMt,NA,spotify,2026-12-12,TRUE,Travel Trough the Valle de Aburrá
+G05-P23,1,Cancion De Adios,Coti,4OrQociTTNoYQohpHABlxr,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,2,Adiós,Gustavo Cerati,1rh4kDY9T4fHVDum8Foi5k,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,3,Al vacío,No Te Va Gustar,0IURu4ZXHQwc4ACmLMoJef,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,4,Pétalo De Sal (feat. Marlango),"Fito Paez, Marlango",4F0ZLJlF2dmEhSYxeo0hYp,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,5,La Frase Tonta de la Semana,La Quinta Estacion,0CS6QfGD1OBlwbPHd4x0cY,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,6,Morí,Tranzas,0FXE0aS5IZnQYR56Vwiv4v,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,7,Llueve Por Dentro,Luis Fonsi,72AC5xnRC0X3xZNKuYVA0C,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,8,Siempre me quedará,Bebe,7Jz8xEeNxhUDlwcyZ0eUqC,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,9,Y Cómo Es El,Marc Anthony,3h8KGJn9UFX2cfjN78iMVF,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,10,Tocando Fondo,Kalimba,0SkBQleJuWAmiPo73j0cOs,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,11,Tu Recuerdo (feat. Chambao & Tommy Torres) - MTV Unplugged Version,"Ricky Martin, Chambao, Tommy Torres",61hJK3EfAd1LDk7x5OrCTc,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,12,Mi soledad y yo,Alejandro Sanz,7nY8fkDi2zmlQQHGSN9U9m,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,13,Pero Me Acuerdo de Tí,Christina Aguilera,4B1sb2YVO03sBmyR8bvzEB,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,14,Lo Que Construimos,Natalia Lafourcade,5wWxUdgn2OugIOvLJOdreH,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,15,Todavía una canción de amor,Los Rodriguez,0bJsijV1n7s0a62xuCMlsD,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,16,Baja la Guardia,Santiago Cruz,343R6Bkjf9AZB9zwha5wtW,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,17,Maldita Suerte - New Version - Ballad,Víctor Manuelle,1rbAdfpHgQxVXM9Bax5NLB,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,18,Rolling in the Deep - Live,Linkin Park,5QmKaHxSpJD9HjlSOpDDAW,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,19,Hello,Adele,0ENSn4fwAbCGeFGVUbXEU3,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,20,Far Away,Nickelback,0ADZ5dmXhlfzjMw6lefoPl,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,21,The Scientist,Coldplay,75JFxkI2RXiU7L9VXzMkle,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,22,Asi Estoy Yo Sin Ti,Joaquín Sabina,3hYQus4s5l6whPr3Fzqsdx,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,23,Zamba de Amor en Vuelo,Tamara Castro,0sCOt9VKLDozDUudjMV9a5,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,24,Dónde está el amor (feat. Jesse & Joy),"Pablo Alborán, Jesse & Joy",0CjaLvAqN97KPVWgOJ1vbD,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,25,Cómo Te Atreves,Morat,7M6CFruBrM5x7u0lTMtm6r,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,26,Despedida,Julieta Venegas,1aE6eXDmeZA9XQsQLuXsSE,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,27,Ese Maldito Momento,No Te Va Gustar,4xEAPLGnp20PYUlhbKHuTF,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,28,El Último Polvo,Caramelos De Cianuro,2bz2pXICtTBJkj42gtWtxj,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,29,Cuando no estás,Andrés Calamaro,5kl4FkCUzVa5wicxafa9yc,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,30,Desde el Día en Que Te Fuiste,ChocQuibTown,6lCI98Ditu09TwVLp2AszJ,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,31,Te Busco,Celia Cruz,2NMmvQkZEqNYkKBLSRlphs,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,32,Te Soñé,Vicente Garcia,4YmKB5MkydYeY2kfq6avvr,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,33,Un Buen Perdedor,Sin Bandera,71jY5MXZdNEubg8NLfml6i,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,34,Nada personal (feat. Catalina García),"Juan Pablo Vega, Catalina García",7xl1AlU9UcgnKUpkHhtP8G,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,35,Paloma,Andrés Calamaro,65ULaMAWzUp4wLjMe7bVQz,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,36,Maligno,Aterciopelados,12xZFzT1kYByFjXFYLIRkm,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,37,Desde Lejos,Santiago Cruz,2Q4NikSXoPttjx1BSGJzBN,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,38,Ahora Que No Puedo Hablar,Morat,0eSAIGRN8Tr1kOKkUnEjo2,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,39,La Estrategia,Cali Y El Dandee,5fqE4mcMADOX0qTuIlpLZL,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,40,Indeleble,Sanalejo,6Sl43DQImydxqzdJL4QRlc,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,41,Chau,No Te Va Gustar,3oetlwTea7DqM0hTcmPpME,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,42,Un nuevo amor,Tranzas,5SxqIG4rs9hxt0FO8gX5ig,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,43,Frente a frente (feat. Tulsa),"Bunbury, Tulsa",73KNzyiG6xM6xguaLe4ICj,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,44,Hasta la Raíz,Natalia Lafourcade,3lGMtkONrZdJ8kTCg6KIFf,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,45,No olvidarme de olvidar,Rosana,0RU8it2HXXThuYNGjIwDXc,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,46,El Tiempo Está Después,"Jorge Drexler, Luciano Supervielle",3guKbkjIOWqeXHRHDoFoRo,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,47,He pecado (feat. Bunbury y Orishas),"Cabas, Bunbury, Orishas",0VGj2fTU3L0Oi2jKOcBObR,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,48,Ya Me Enteré,Reik,0lPXFrKyl8HkdQ2E6NmNja,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,49,La De La Mala Suerte,Jesse & Joy,40qGH4aiVeaFW7qIPCyTVa,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P23,50,Duele Menos,Kany García,6CsQJ5asex8UZjXFx7hayg,NA,spotify,2026-12-12,FALSE,Fuiste todo pero fuiste
+G05-P24,1,DE MARAVISHA,"Tokischa, NATHY PELUSO",20Its0iJ6nvKoKw3cY4ydD,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,2,LOKERA,"Rauw Alejandro, Lyanno, Brray",1aUq8rjW1EwkAkMri4VfJy,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,3,Chulo pt.2,"Bad Gyal, Tokischa, Young Miko",1NCF4UUsuT6Xzw2Zxd43PJ,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,4,Delincuente,"Tokischa, Anuel AA, Ñengo Flow",2ROQe6QkIXODJRx0y8UjzV,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,5,"Ride Or Die, Pt. 2 (with Villano Antillano & Tokischa)","Sevdaliza, Villano Antillano, Tokischa",5oYVxFt2k4SkVp6wzVsFWN,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,6,ID,"Young Miko, Jowell & Randy",6rGa59Ibh8CnTRxpftnB53,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,7,Tu Sicaria,"Ms Nina, Beauty Brain",5cyKYhm8vo5edvuT5tIuQ6,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,8,ESTILAZO,"Marshmello, Tokischa",3S6VRZQYwuPIllMmYdAj66,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,9,TODO ROTO,"NATHY PELUSO, CA7RIEL & Paco Amoroso",2neEt3A8fA4Scfwo4jAw1J,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,10,Coqueta,"Ms Nina, Kabasaki",5sirQMCTuW0n8jHL6CEFG6,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,11,Sin Carné,Bad Gyal,240Wr3oL2io76a5D6wfQsm,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,12,Lisa,Young Miko,44FzVABpR2cciquTqADA0D,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,13,Mala Mujer,C. Tangana,067QpM2xLhK24hTiovC3Zo,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,14,"Villano Antillano: Bzrp Music Sessions, Vol. 51/66","Bizarrap, Villano Antillano",4hceSKjrkDTO0nMKFcb3sj,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,15,"Nathy Peluso: Bzrp Music Sessions, Vol. 36/66","Bizarrap, NATHY PELUSO",78SeXVRJ7KCqVmOwTiFjnI,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,16,Blin Blin,"Bad Gyal, Juanka",4OWPAMZcoRwAmMA971KBTh,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,17,Resaca,"Ms Nina, King Dou Dou",082yPAig5fDqxxmcS85emx,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,18,KÁRMIKA,"KAROL G, Bad Gyal, Sean Paul",3mFNc5EQn30irR983Wg9OD,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,19,Perra,"J Balvin, Tokischa",04JVwAItboGpDhDgC4fNta,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,20,Linda,"Tokischa, ROSALÍA",1ahCrpeTt94LL7y1aXw0Y8,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,21,LA COMBI VERSACE,"ROSALÍA, Tokischa",5gCNf9wMVrYuM2fvfgLTlF,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,22,SAOKO,ROSALÍA,2FYGZDfsAnNsrm1gVbyKnG,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,23,Zorra,Bad Gyal,0OP1RzrglC008kj79Httv3,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,24,Su Payita (Gramos),Bad Gyal,2WPFpC4oQxjBpSgsCoQrCf,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,25,Double Team,"Anitta, Brray, Bad Gyal",3JoGZZobxsyQghxcAoW013,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,26,Enamórate,"Nicki Nicole, Bad Gyal",332fAqelC3Uik91QPxPcB8,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,27,Sin Carné,Bad Gyal,6CvtLD7pB6PhWVEafimIQf,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,28,Riri,Young Miko,13FHy6nHjXHbzHj1dZFB1G,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,29,Tu Eres Un Bom Bom - Remix,"Kafu Banton, Bad Gyal",2635EEV2Oi6wg6GV2TPYVx,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,30,Sistema De Patio,"Tokischa, Treintisiete",65497v9jzFfu5sSA8ADap5,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,31,DISPO,"KAROL G, Young Miko",4iGQ8o9Ih6J1OuDDGCXSCL,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,32,mañana,"Tainy, Young Miko, The Marías",1BT8gWiMLQvN7oPQHS8RSR,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,33,wiggy,Young Miko,4xU4XeklG562EnanWzpY3A,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,34,Tempo,"Marshmello, Young Miko",7icIDep1Jr3oJdgJSGsdnM,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,35,6B (feat. Go Get Music),"Los G4, Young Miko, Jovaan, Go Get Music",4eWqqT2MQtg6p1gLVuz3oT,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,36,Cáscara de Coco,Villano Antillano,0IPoG1zyHibWHm3ACZdgBP,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,37,Yo Tengo un Novio,Villano Antillano,2G4v9zseCOfdTvIs90qi6D,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,38,Culo,Villano Antillano,26FKO9HpLHQrKpAGXcTQxm,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,39,Ride Or Die,"Sevdaliza, Villano Antillano",3dvVgBNJtYZH58rTpIQLEI,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,40,Alibi (with Pabllo Vittar & Yseult),"Sevdaliza, Pabllo Vittar, Yseult",5496lks6V3fh1mZAB6IAap,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,41,Nena no me llores,"Ptazeta, Juacko",6UbDfbJgOonON95nBCRTzc,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,42,QLONA,"KAROL G, Peso Pluma",3XB5uhhlYSnkxpSihkNQwh,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,43,Labios Mordidos (with KAROL G),"Kali Uchis, KAROL G",5ycn8M0WNGedabDuaH9mQT,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,44,GATÚBELA,"KAROL G, Maldy",1ga4PztXOIw1yBbdUt2X8v,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,45,CLASSY 101,"Feid, Young Miko",1hZsWUnLbqRw09jLAMQSsb,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P24,46,Guess featuring billie eilish,"Charli xcx, Billie Eilish",0IsIY8pfu1yaGkPUD7pkDx,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,47,Chulo,Bad Gyal,3szqC0lxrJdhn3eW6FfFfo,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,48,GATO MALO,"KAROL G, NATHY PELUSO",7wy5kv4fYAsR9qFxKKZC5E,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,49,Angelito,"Bad Gyal, Trueno",1gRaHuKLW9Uo9qYkb7MvGP,NA,spotify,2026-12-12,FALSE,Serving 💋
+G05-P24,50,wiggy,Young Miko,1jwXn7H1UDANmEvw6bfDr6,NA,spotify,2026-12-12,TRUE,Serving 💋
+G05-P25,1,El Arca de Noé,Los Melódicos,0xloaiFdN6braFf4Nt26oU,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,2,Amparito,Los Melódicos,2bNLlMeRS4CTHUqj65aWzg,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,3,Jugo De Piña,El Super Show De Los Vaskez,1bpxGmisHNZpDSaGfdIcyi,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,4,Lucerito,Gabriel Mesa,4CsPOpiI6gGoc6xXbCzhhN,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,5,Cubita La Bella,Emir Boscán y los Tomasinos,6Nc7VYYybev1B7fS9XEWeF,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,6,La Casa De Fernando,Billo's Caracas Boys,1nvbESS1keAEEVL7SJjSH4,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,7,Nostalgia Campesina,Los Melódicos,4XBqhDhLJ0gXgc4AzXBCtl,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,8,Alegría Costeña,"Los Alegres Diablos, Ramón Vargas",1QhzoG7hbqQVbDBUjNJsrA,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,9,Cumbia Sampuesana,Aniceto Molina,1VyfOUsohJ0vCgCQp0BO2T,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,10,La Negra Caderona,Aniceto Molina,0REGjs3It72visxjrvspjz,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,11,La Danza de los Mirlos,Alma Africana,66Qpjfd2NZ32VEmhgNIbUg,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,12,Zúmbalo,Los Melódicos,7nhT7NOcyixKV17KLPAzdE,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,13,La Cachimba De San Juan,"Billo's Caracas Boys, Los Melódicos",6riMTa1FaTslNO1T06w264,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,14,Yo Quiero Verla Esta Noche,"Victor Pineiro, Los Melódicos",6VLPiZJnhXrxhENAFz0KLa,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,15,Cumbia Caletera,Billo's Caracas Boys,5t1feZXRvi9xSFNEEMuboe,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,16,Dame Cantinero,Los Blanco,7EB7tJtikYxg9dmO0w7RMO,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,17,Cumbia de mi Tierra,Los Blanco,2RAMc6wUzwG3613870GIHT,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,18,Palmira Señorial,Billo's Caracas Boys,4JX9XATVIwDWLVFDaFK4Lt,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,19,Tan Bella Y Tan Presumida,"Los Hispanos, Gustavo Quintero",1eejdXjJukymoY2ZuHnAzV,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,20,Arrivederci Lola,Super Combo Los Tropicales,5MofFr5FXbAjKbsXa6v67M,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,21,El Arenal,Super Combo Los Tropicales,3QOnWnlSsdfuLQqzODNFSo,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,22,Los Charcos,"Fruko Y Sus Tesos, Wilson Saoko",38Gn1XMhhRB9L0z506irRp,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,23,Sobre las Olas,The Latin Brothers,1omVicbAzUfEbWrkwgk9NC,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,24,Las Caleñas Son Como las Flores - Remix,"The Latin Brothers, Piper Pimienta Diaz",64kdMSlXxVxeY4U4u2A6Y6,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,25,Agüita e Coco,Afrosound,29iQ1FWpHoK081JhuTPhxY,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,26,La Danza de los Mirlos - Instrumental,Afrosound,1jdx8GWCUxCn4acRVIh1tN,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,27,Charanga Campesina,"Los Corraleros De Majagual, Calixto Ochoa",2bAgqC70E51Wg0usIsXuff,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,28,Mi Corazón,Los Melódicos,6l0xwRuI7LrQ7xfBx4YLwi,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,29,Confundido,El Combo De Las Estrellas,6rr0rn4s13gh6ZgfSlen9n,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,30,He Nacido para Amarte,"Hernán Rojas, Los Warahuaco",0Nivipd8YyxBgZdVZ5ivF3,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,31,Anhelos,"Alfredo Gutierrez, Calixto Ochoa",0WkSkuHCOF5sIRfhmYGs0J,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,32,Corazón Enamorado,Calixto Ochoa,0DgS1PsI0upqJrINFiuv21,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,33,Suéltala Pa Que Se Defienda,Los Corraleros De Majagual,2VaMpeSGfICqMpYexyvj68,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,34,Por Las Buenas,Billo's Caracas Boys,3k2qOgZygd9YxrYGqkK6Dj,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,35,Playas Marinas,Calixto Ochoa,3VhLBsQTK3PiDfX8GBlJ8K,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,36,Sonia,Billo's Caracas Boys,2sSlJ7aaeUErGe3dJxAujT,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,37,La Comparsa,"Billo's Caracas Boys, Felipe Pirela",3GrrB6izUPiQIvMfDiE1zX,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,38,Al Paso,Billo's Caracas Boys,5Ry5jkyZTXnT5L4TdbWeYV,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,39,Adiós Compay Gato,Trio La Rosa,0fOrvJJdL8eVpurfQuVbBf,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,40,Playas De Mi Tierra,Tania,3n2XR8lma4QS5IeoetP7d1,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,41,Mis Zapatos Viejos,"Rodolfo Aicardi, Los Hispanos",7zbNZ1X2C4tVTSpj5ej31f,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,42,Buscándote,"The Latin Brothers, Piper Pimienta Diaz",4zGB3vJgpzXTBpP0OOD9IL,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,43,Tan bella y tan presumida,Los Hispanos,1iD7PGq7tgAg2SBPDj1E53,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,44,Lupita,"Fruko Y Orquesta, Antonio González",7pNXHSfmmxCPnTtiHrwM6w,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,45,Penas Ocultas,"Fernando González, El Combo Que Nota",4ZM5EKyarH7E7muliQHedt,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,46,Los Cocacolos,Roberto de la Barrera,5FRD5tpzKjIv648gaBQEh3,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,47,Con la Punta del Pie,La Gloria Matancera,4rt2zpNhFBayp948Pi6liZ,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,48,Amarren las Perras,Joaquin Bedoya,0VC1YJTEHHxA1fCuL2uMjd,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,49,La Boquitrompona,Bernardo Sanchez,0TwUmpR1mu6F5ZAxdom67g,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P25,50,El Farol Borracho,Joaquin Bedoya,5Eb4Z669Iq4L3geEH1psE0,NA,spotify,2026-12-12,FALSE,Baldosa roja y amarilla
+G05-P26,1,Porcelain,The Agnes Circle,6RsVX0mODnStgYJAExJhW9,ITJ501602089,spotify,2026-12-12,NA,NA
+G05-P26,2,Collapse,Lobby,NA,QZES91856874,spotify,2026-12-12,NA,NA
+G05-P26,3,Avoiding The Light,Buzz Kull,6m2A48RA6vV5EHAa5TbZEr,USLZJ1883399,spotify,2026-12-12,NA,NA
+G05-P26,4,Alcoolémie,Blind Delon,0WC9pxvORGxcWieYKK6Eb4,TCAIC2438157,spotify,2026-12-12,NA,NA
+G05-P26,5,Lesson One,Figure Study,7orOfg3XCEffitynjBC8S8,USQY51741686,spotify,2026-12-12,NA,NA
+G05-P26,6,Elle,Blind Delon,7om9kO3jqzqhiAiFLuL7xw,FR9W12006138,spotify,2026-12-12,NA,NA
+G05-P26,7,People Ask My Age,Forever Grey,NA,USHM92146944,spotify,2026-12-12,NA,NA
+G05-P26,8,Στο Σκοτάδι - In the Darkness,Selofan,2fqeG3BDnzD1yvmQrFO4Jh,TCACL1626451,spotify,2026-12-12,NA,NA
+G05-P26,9,Covergirl,The Actor,6xYOdYMWnUCB6XlM0TRmhc,TCADS1807296,spotify,2026-12-12,NA,NA
+G05-P26,10,I Want To Live My Life,Free Weed,NA,QT6EY2602576,spotify,2026-12-12,NA,NA
+G05-P26,11,Doron Doron,Martin Dupont,0IsaTa6togMK3GHZnuklAm,QM4TW1994044,spotify,2026-12-12,NA,NA
+G05-P26,12,Native State,Kontravoid,7FQZJZqNmI7HmwOqZm45QC,TCABD1296038,spotify,2026-12-12,NA,NA
+G05-P26,13,Destination,Buzz Kull,5Mm2jeBNfT4QT8U6xixuxT,USLZJ1883395,spotify,2026-12-12,NA,NA
+G05-P26,14,Magic,November Növelet,NA,DELJ82011576,spotify,2026-12-12,NA,NA
+G05-P26,15,He Sabine,Guyer's Connection,00igiG0ZHpTy6TCS3zd9zE,CH4751200262,spotify,2026-12-12,NA,NA
+G05-P26,16,Minnie The Moocher,Brothers Moving,6kIm6NejP3hxeccPGTr1NY,DKH552100101,spotify,2026-12-12,NA,NA
+G05-P26,17,Clandestino,Manu Chao,51R2M1JgyFfRS3e6v5wCt3,FRZ189800011,spotify,2026-12-12,NA,NA
+G05-P26,18,Jazz Suite No. 2: VI. Waltz 2,Dmitri Shostakovich,4TVwFxja2yQIV2B6j3rXf2,GBF079110776,spotify,2026-12-12,NA,NA
+G05-P26,19,Don't Call My Name,Skinshape,2dXs6WlSVXJX3i99Xw4n2u,GBQW91700003,spotify,2026-12-12,NA,NA
+G05-P26,20,Whatcha Gonna Do,The Valdons,0aU10VlpxhIAuxGcGi87mB,FR6V82084014,spotify,2026-12-12,NA,NA
+G05-P26,21,"Paint It, Black",The Rolling Stones,1Xdhp215nsdETJ17AtC7ve,USA171010213,spotify,2026-12-12,NA,NA
+G05-P26,22,Time in a Bottle,Jim Croce,7uWFUpGuEfmxYeymkV95jn,GBAJE7200780,spotify,2026-12-12,NA,NA
+G05-P26,23,Un Nuevo Amor,Trio Los Jaibos,0uvsyaO00YHyr7LM9kzIKB,MX2620282655,spotify,2026-12-12,NA,NA
+G05-P26,24,Reina,Cejaz Negraz,0wWpNOMOgKtWodVZnGplJO,QZHN82049365,spotify,2026-12-12,NA,NA
+G05-P26,25,Give Me The Loop,No Rules Clan,18yXULXcGkyYD1cJjxVBuX,QZGLS1970916,spotify,2026-12-12,NA,NA
+G05-P26,26,Happy Together,The Turtles,1JO1xLtVc8mWhIoE3YaCL0,USA560587940,spotify,2026-12-12,NA,NA
+G05-P26,27,California Dreamin',The Mamas & The Papas,3i4t672vQ3jJ71ZLaJWI1p,USMC16532697,spotify,2026-12-12,NA,NA
+G05-P26,28,Enter Sandman,Metallica,NA,USEE10001992,spotify,2026-12-12,NA,NA
+G05-P26,29,Chicken In The Corn,Brushy One String,1jgRSOE7c3Sk60exh6BRsl,QMHN21300006,spotify,2026-12-12,NA,NA
+G05-P26,30,Stayin' Alive,Bee Gees,6QEOKUkv69Y46NKfvCNbRG,USRH10721057,spotify,2026-12-12,NA,NA
+G05-P27,1,Butterfly,UMI,4qkVALwOxCIEZ7I5gkZ3m4,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,2,Hookers,Tierra Whack,4kTkoT7mNXTJ21WwFTIDxA,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,3,Traingazing,"Sam Wills, Honey Mooncie",0edtKj1oW6rJ9f4wRtLPPH,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,4,Violet,Daniel Caesar,22jnEneSABg4vRCR1vow7F,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,5,Flight 99,"Ta-ku, Please Wait, matt mcwaters, Masego",7iwn9FANtRltiafratcH07,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,6,Went Away,The Maccabees,4Nxf1JvOOVDFa1ZTK9bDtw,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,7,Física Moderna,Carlos Sadness,2JXYt7cvHxewxiKp48naPn,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,8,Ciudad de las Luces,LATIN MAFIA,32u1f3KGImI15xe4B1eGuu,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,9,Caminito,Bomba Estéreo,7Dm3W7a8eWlzIyYbupCgPi,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,10,A Thing For Me,"Metronomy, Breakbot",3aunHlxc4A1qKJ6jRJDqdN,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,11,Fingerprints,Hiatus Kaiyote,3c7N2fCFB4JVKGF8cWfteh,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,12,Hu Man,Greentea Peng,2ZfVt2skRwfEq1Wb3D7GmP,NA,declarada,2026-12-12,TRUE,Tranquilandia  ✨
+G05-P27,13,Lady B. Goode,Chuck Berry,3mtry5ywMoh9yz388egZb9,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,14,Algo tiene que estar mal,Alejandro y Maria Laura,27YjMWjTzP09QVrkMIfFgX,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,15,Si Me Voy (with The Marías),"Cuco, The Marías",6GiCszfL4D2GlCU8tFU3sR,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,16,I Will Return,Ratatat,1UD1u6jf7p4Egb60JGNcZ3,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,17,LA Hex,The Kills,2J40ajaXq2hP9Z1xxwbad0,NA,declarada,2026-12-12,TRUE,Tranquilandia  ✨
+G05-P27,18,Dunes,Alabama Shakes,1AV9g4ulZgFjtJxopzTArI,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,19,Funky Fiesta,"Rawayana, Cheo",4K3q2eg4bffG1okOiTbXXA,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,20,Todo Me Habla De Ti,"BOH, Melissa Romero, Andy Rivero",3bRixUBZ5KZ5puYk4PmNpT,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,21,Lastimame,Azul de Viena,1vL8XJtYjGeiRMykn11UEI,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,22,El Brillo de Tu Ausencia,Azul de Viena,403xQfzzJoZo2n0Voe3ISd,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,23,"Si sobrevivo, nos vemos mañana","AKA Matador, Dromedarios Mágicos",3CjWDMSEd6xGw24gPF9lCQ,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,24,Placido Domingo,"Dromedarios Mágicos, Ivan Rodriguez",1I3njdwrk5zZSXKdUEdBF1,NA,declarada,2026-12-12,TRUE,Tranquilandia  ✨
+G05-P27,25,Loading,James Blake,2wueg8zb5SSaSxCyUpcKRJ,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,26,Cortes Modernos,CLUBZ,1haYL3OvJA7OCHnzMx5JlX,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,27,Popscuro,CLUBZ,3N0lemfma0XQAlkueBbwev,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,28,Dejar de Fumar,Nicolás y los Fumadores,44lSk8lwRqnOz4V4Hejci3,NA,declarada,2026-12-12,TRUE,Tranquilandia  ✨
+G05-P27,29,Visions of You,LEISURE,2tL6bwqZTn0lzvpOeI9Ghk,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P27,30,All the Good Times Never Die,"LEISURE, Night Tapes",0c8lmplaH3NgXWus2sVnpM,NA,declarada,2026-12-12,FALSE,Tranquilandia  ✨
+G05-P28,1,Día Tras Día,Andrés Cepeda,0gqpKsdwwTU6pi0sRREVH0,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,2,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,3vkQ5DAB1qQMYO4Mr9zJN6,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,3,Déjame Entrar,Rauw Alejandro,5tZgkV8FTe3rtl8OcSeQAb,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P28,4,Corny,Rema,45DflAgf5cA8pFRmwV3JMM,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,5,Yamore,"MoBlack, Salif Keita, Benja (NL), Franc Fala, Cesária Evora",480j122Gpi252OIfy4SNzm,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,6,Lluvia,Eddie Santiago,54vtEWLZyP51FGh9R585Zo,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,7,Move,"Adam Port, Stryv, Keinemusik, Orso, Malachiii",1BJJbSX6muJVF2AK7uH1x4,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,8,Julieta,LATIN MAFIA,4emEXP671dnpn1thHrogSe,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,9,Joaquín - versión Mar Adentro,Juliana,4XnewpLDxRZxJnt4S1w02j,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,10,Pra Nao Dizer,"HUGEL, Jude & Frank",3CjIlfHZ2Sd7Kczs5CN2qK,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,11,Brillo,"J Balvin, ROSALÍA",3vgiIJW3iSQRRvgYiW86i9,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,12,Las Hierbas,"La Muchacha, Santiago Navas",0UOai7VVRHNZwS3hmOWehN,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P28,13,Tu jardín con enanitos,Melendi,6yCjU5j6YHbux2VQCBTTE1,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,14,EoO,Bad Bunny,6J5kc12BW5HuP3d7C3vvx8,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P28,15,Juro Feat. Los Rumberos (Cap. 3),"Juliana, Los Rumberos",3VDRMczhOxenDb7GPYKy7i,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,16,Así de Rico (Va uno a ver y ve Remizzz),"Emyl Rusev, Juliana, Juan Duque",5Vv1JUpzsQYBQdRiRdi9EE,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,17,La Primera Vez,"Grupo Niche, Juliana",6dMGhnoZyPLbELETfiGGn1,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,18,PARACAÍDAS,"The Prodigiez, Juliana, Juan Duque",2Erg9cMQHdIXWBmhoSgiFl,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,19,Muchachitos Feat. Humbe,"Juliana, HUMBE",22D72L2NnJJkI5m1g3pXnj,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,20,Sálvame Otra Vez,Kany García,6WUxiNHMldVSzFhbTZRruA,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,21,PARADIXE - REMIX,"Feid, El Americano 4KT, Omar Courtz, Pirlo, Myke Towers",18YYddH2JVaiAGJ3y5BFh0,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P28,22,Tremendo Desastre,"Myke Towers, Rauw Alejandro",55iSVA6k6fDtFMK98XKy7w,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,23,Cuando Te Encuentre,Juliana,1rIezJH3NQpbKJBAxZlIKQ,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,24,Suave,"Kany García, Rauw Alejandro",7e1PsfiJBmPIkQnmSmtxkS,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,25,CANDELA,"YOVNGCHIMI, Rauw Alejandro",3Ax3SHv0xfaaB2pcwDxiVD,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P28,26,Committed,"Rauw Alejandro, Pharrell Williams",7xdRj1wA4XzYnXynPmtmnq,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P28,27,El AchanTAdo,Juliana,3fr52NaaVxb2UxPNxDtaQx,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,28,T'as peur,"Aya Nakamura, Myke Towers",0KERPiv5izyNsVcXYNEugE,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P28,29,Disco Inferno,50 Cent,69bHJ9qs5FrUJbKP8xU8uZ,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P28,30,Soliá,Bad Bunny,7sOfmPd18RWp3FoCzpa7Kw,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P29,1,Melatonin,Tinashe,09VMgxIhiWqEyI9JQQIr55,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P29,2,harvest sky,"Oklou, underscores",0HmF7RjPsMMijGxgPXLQqy,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,3,VOGUE (feat. Tame Impala & FKA Twigs),"Don Toliver, Tame Impala, FKA twigs",0KZi2EIPlUGzm75Mcp9MGo,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P29,4,Sushi,FKA twigs,0hHDMvLvoJh8gYbJIi182A,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,5,Andromeda,Weyes Blood,51EMSRpNm9Rg5rGViVCczv,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,6,Too Easy,Tinashe,3wKYDzdwr2ZylKUqVw6yXk,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,7,DANCE...,Slayyyter,6Xp2Zm2sJLdODReZWBBifO,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P29,8,Whispers,Erika de Casier,4JQbBJYPjnQjqmTeuNb4VK,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,9,Striptease,FKA twigs,5kILHrfMHQ4eFHZqnu4yY3,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,10,"About A Gemini, Pt. 3","ImaniCarolyn, SZA",5nsNIkhHNiatcdavaoGkly,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P29,11,On My Dick,Sophia Stel,4Ljvl2bral0qJrJAxPmA75,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P29,12,luther (with sza),"Kendrick Lamar, SZA",2CGNAOSuO1MEFCbBRgUzjd,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,13,meta angel,FKA twigs,6EeuY84I1Q3UJvpPN6iSzw,NA,spotify,2026-12-12,TRUE,On Repeat
+G05-P29,14,Sorbet,Kelela,6yLrQ7UEwIknRZNm7boKHV,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,15,I'll Walk,Sophia Stel,0iWnzPWL7aO7VCgFIti51O,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,16,Fame is a Gun,Addison Rae,7B3BwNecBhKvNwSMOOl7Gk,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,17,HARD,FKA twigs,5AzO8bswSqsYtJIfVA2BqX,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,18,All the Way Down,Kelela,3GZpSLgW7eaPzbJUFD7jfL,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,19,"Mind Loaded (feat. Caroline Polachek, Lorde & Mustafa)","Blood Orange, Caroline Polachek, Lorde, Mustafa",04KHyqdGs5sVEWX6UnukF2,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,20,Molly In The Club,Sophia Stel,7yF9lVGIUbSOLKIaERqsn3,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,21,Eusexua,FKA twigs,6TeKbncyK62smlAvPy1dNa,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,22,family and friends,Oklou,14sY4rMRMdIns7ZLRcpy54,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,23,Frontline,Kelela,51QgyO73gGeEIpG5SqoA6n,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,24,Sunglasses,Tinashe,2JXQjdWdKhpdYYs48QEc2j,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,25,Tonight,PinkPantheress,5QCfOMH5K7bS4dH7H7PNeI,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,26,Movies,Weyes Blood,6f4itfvWzS59Qu7JWorhxn,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,27,Where Is Gone?,"Fontaines D.C., ROSALÍA",79qjt8xBRaIZfBzthXsI4D,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,28,viscus,"Oklou, FKA twigs",4hH0vXAc1bfNjOwQa3OZDZ,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,29,Llora Llora,"Milo j, AKRIILA",3fgScn3fp098tqIVgVosd5,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P29,30,Object Permanence,Sophia Stel,4VuiAY5tY67krKYAAFimXi,NA,spotify,2026-12-12,FALSE,On Repeat
+G05-P30,1,Scary Love,The Neighbourhood,6TA5aymvVrtiPVbuAwmPIc,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,2,Stuck with Me,The Neighbourhood,6eMeqiSoQYtM8u3vvfth21,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,3,Nervous,The Neighbourhood,113xf7t4qNM7038YJvauik,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,4,Afraid,The Neighbourhood,7brQHA2CgQpcMBiOlfiXYb,NA,spotify,2026-12-12,TRUE,Desfase
+G05-P30,5,I Feel Like I'm Drowning,Two Feet,3aauaXWRgwCMoykMbI0Jq1,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,6,Sweater Weather,The Neighbourhood,2QjOHCTQ1Jl3zawyYOpxh6,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,7,W.D.Y.W.F.M?,The Neighbourhood,3vooOYHU0Fi3ViCG7Ozh0Y,NA,spotify,2026-12-12,TRUE,Desfase
+G05-P30,8,Daddy Issues,The Neighbourhood,5E30LdtzQTGqRvNd7l6kG5,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,9,R.I.P. 2 My Youth,The Neighbourhood,07VBqWH6NG8L2ad3l84UKk,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,10,You?,Two Feet,7aW115ZGsZcA0Y2HQxiUIU,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,11,Stargazing,The Neighbourhood,0VF7YLIxSQKyNiFL3X6MmN,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,12,Pretty Boy,The Neighbourhood,3cF2uv9ljbCiFHEGL23aNo,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,13,Lost in Translation,The Neighbourhood,7CUk9X9Qy2nGCNrHVkddiJ,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,14,Devil's Advocate,The Neighbourhood,6H4agRAgmEuVfuuqIWgAT2,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,15,Think I'm Crazy,Two Feet,1EVdko8pdCw73uDBrBMOTZ,NA,spotify,2026-12-12,TRUE,Desfase
+G05-P30,16,Fire,Two Feet,7HoHpJnNRqi8cdHJ0t3NTY,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,17,BBY,Two Feet,5nj7iytZfhPMn7hZ1Kzn00,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,18,Maria,Two Feet,02IzyNFIbOqr7HruSSPXuI,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,19,True,Rosenfeld,3AcAsRIeNoE6m2njlXCKnw,NA,spotify,2026-12-12,TRUE,Desfase
+G05-P30,20,What Am I Doing Wrong?,"Clasio, Rosenfeld",38fRlQN4qtC0KSiTrms3na,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,21,Kiss Me Harder,Jordan Fiction,5NqfUiAOI0jn2uLXgPMI3i,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,22,Apocalypse,Cigarettes After Sex,0yc6Gst2xkRu0eMLeRMGCX,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,23,Sweet,Cigarettes After Sex,6ilc4vQcwMPlvAHFfsTGng,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,24,You Know Me Too Well,Nothing But Thieves,1BpmL4NBhX2P7GxuoVtojI,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,25,Do It for Me,Rosenfeld,34vCWXqZ0NkVJEiBlbJHoA,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,26,like u,Rosenfeld,5V8QKyt40AbgQXIhGwhT5f,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,27,Devil,Two Feet,4zvRdQWreRSHm8siX9cvzO,NA,spotify,2026-12-12,TRUE,Desfase
+G05-P30,28,A Little Death,The Neighbourhood,0Ot6e3wYVQQ1Us9PM977jE,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,29,Tonight You Are Mine,The Technicolors,0Sjz8pTu8vcVvGP5rtyh3Q,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,30,I Want To,Rosenfeld,049YL0EGet7AfhyGboxvEo,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,31,Natural,THE DRIVER ERA,7x8VuwJGFtCL7e9XoveVEi,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,32,Woman,Harry Styles,33bURv895AN4FkBvgFo2dx,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,33,I Don't Need Your Name,Rosenfeld,1mBjgB3WsD1MeJeaEf7JOy,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,34,Dangerous Woman,Rosenfeld,0egrHpXZ4pSN6gi6bh3o2N,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,35,stfu,Rosenfeld,3YdPXnpfu4XunWPPOPOJDf,NA,spotify,2026-12-12,TRUE,Desfase
+G05-P30,36,Cherry Flavoured,The Neighbourhood,40iocOzytrqaRn5RbGPDNp,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,37,lost cause// (feat. Jesse),"KennyHoopla, Jesse®",3E4rKEdLtjQF9mfOhuAgSu,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,38,After Dark,Mr.Kitty,2LKOHdMsL0K9KwcPRlJK2v,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,39,She,Harry Styles,6SQLk9HSNketfgs2AyIiMs,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,40,Blame Me,Two Feet,07KeZ2KrduGIf2LUkjBbUW,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,41,Dancer in the Dark,Chase Atlantic,0ILIuCVbnekvEFpQCWhP8a,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,42,Body,Rosenfeld,656neoAxvwrA9812K99kTO,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,43,Die for You,BEAUTY SCHOOL DROPOUT,2lsWCkgPKHymTdGshVEYdt,NA,spotify,2026-12-12,TRUE,Desfase
+G05-P30,44,Tell Me The Truth,Two Feet,0hdiC2o5agqlpH9G9dqbGg,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,45,Never Enough,Two Feet,3Wp78TdHR5Llhw4k6FDGE8,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,46,Play The Part,Two Feet,5qPv6KjNYNQCoWXIPhRCUq,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,47,Till Death Do Us Part,Rosenfeld,5WdK7K6BB4oJmRO6CNdBwZ,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,48,You Say,Two Feet,7ERD3wzsj1VGhORdxamue7,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,49,Caviar,Two Feet,4wTK14JzE0JjHyASGHSZQR,NA,spotify,2026-12-12,FALSE,Desfase
+G05-P30,50,Ella,Two Feet,0HMmpOe7ep3BnUj5Wp0Prv,NA,spotify,2026-12-12,FALSE,Desfase

@@ -1,0 +1,99 @@
+---
+title: "05 - Tabla limpia por canción y completitud"
+format: html
+execute:
+  warning: false
+  message: false
+---
+
+## Paquetes
+
+```{r}
+library(dplyr)
+library(readr)
+library(stringr)
+library(tidyr)
+source("R/utilidades.R")
+```
+
+## Datos procesados
+
+```{r}
+leer <- function(f) read_csv(file.path(dir_proc, f), col_types = cols(.default = "c"))
+canciones <- leer("canciones.csv")
+audio <- leer("audio_reccobeats.csv") |> mutate(fuente_rasgos = if_else(is.na(energy), NA, "ReccoBeats (ID de Spotify)"))
+audio_isrc <- leer("audio_reccobeats_isrc.csv") |> filter(!is.na(energy)) |> mutate(fuente_rasgos = "ReccoBeats (ISRC de Deezer)")
+audio <- audio |> filter(!id_consulta %in% audio_isrc$id_consulta) |> bind_rows(audio_isrc)
+deezer <- leer("deezer.csv")
+generos <- leer("generos_artistas.csv")
+idioma <- read_csv("data/manual/idioma_canciones.csv", col_types = cols(.default = "c"))
+```
+
+## Unión
+
+```{r}
+rasgos <- c("acousticness", "danceability", "energy", "instrumentalness", "liveness",
+            "loudness", "speechiness", "tempo", "valence")
+
+canciones_limpia <- canciones |>
+  mutate(id_consulta = coalesce(spotify_id, isrc_busqueda),
+         artista_principal = str_trim(str_split_i(artista, ",", 1)),
+         posicion = as.integer(posicion)) |>
+  left_join(audio, by = "id_consulta") |>
+  left_join(deezer, by = "id_consulta") |>
+  left_join(generos |> select(artista_principal, pais_artista, genero, familia_genero, fuente_genero),
+            by = "artista_principal") |>
+  left_join(idioma |> select(codigo, posicion, idioma) |> mutate(posicion = as.integer(posicion)),
+            by = c("codigo", "posicion")) |>
+  mutate(
+    across(all_of(c(rasgos, "key", "mode", "popularidad_deezer", "bpm_deezer", "duracion_s")), as.numeric),
+    bpm_deezer = na_if(bpm_deezer, 0),
+    fecha_lanzamiento = na_if(fecha_lanzamiento, "0000-00-00"),
+    anio_lanzamiento = as.integer(substr(coalesce(fecha_lanzamiento, fecha_album), 1, 4)),
+    antiguedad = as.integer(format(fecha_extraccion |> as.Date(), "%Y")) - anio_lanzamiento,
+    explicito = as.logical(explicito_deezer),
+    modo_menor = mode == 0
+  ) |>
+  rowwise() |>
+  mutate(familia_deezer = asignar_familia(generos_deezer)[2]) |>
+  ungroup() |>
+  mutate(fuente_genero = if_else(is.na(familia_genero) & !is.na(familia_deezer), "deezer (álbum)", fuente_genero),
+         familia_genero = coalesce(familia_genero, familia_deezer))
+
+write_csv(canciones_limpia, file.path(dir_proc, "canciones_limpia.csv"))
+nrow(canciones_limpia)
+```
+
+## Completitud por fuente
+
+```{r}
+completitud <- canciones_limpia |>
+  summarise(
+    `ReccoBeats (rasgos de audio)` = mean(!is.na(energy)),
+    `Deezer (popularidad)` = mean(!is.na(popularidad_deezer)),
+    `Deezer (fecha de lanzamiento)` = mean(!is.na(anio_lanzamiento)),
+    `Deezer (BPM)` = mean(!is.na(bpm_deezer)),
+    `Género del artista (Last.fm o MusicBrainz)` = mean(fuente_genero %in% c("lastfm", "musicbrainz")),
+    `Género (incluye respaldo con géneros del álbum en Deezer)` = mean(!is.na(familia_genero)),
+    `MusicBrainz (país del artista)` = mean(!is.na(pais_artista)),
+    `Codificación del grupo (idioma)` = mean(!is.na(idioma))
+  ) |>
+  pivot_longer(everything(), names_to = "fuente", values_to = "proporcion_completa") |>
+  mutate(porcentaje = round(100 * proporcion_completa, 1))
+
+write_csv(completitud, file.path(dir_proc, "completitud_fuentes.csv"))
+completitud
+```
+
+## Completitud por persona
+
+```{r}
+completitud_persona <- canciones_limpia |>
+  group_by(codigo) |>
+  summarise(n_canciones = n(),
+            con_rasgos = sum(!is.na(energy)),
+            con_popularidad = sum(!is.na(popularidad_deezer)),
+            con_genero = sum(!is.na(familia_genero)))
+write_csv(completitud_persona, file.path(dir_proc, "completitud_persona.csv"))
+completitud_persona
+```
